@@ -1,6 +1,6 @@
 # GitHub 热度项目排行榜
 
-> 生成时间 **2026-09-26 16:41** ｜ 数据源 GitHub GraphQL + OSSInsight 分类 + star-history
+> 生成时间 **2026-12-25 07:43** ｜ 数据源 GitHub GraphQL + OSSInsight 分类 + star-history
 
 ## 五榜口径
 
@@ -25,990 +25,998 @@
 
 ---
 
-## 全部（427 个唯一仓库 + 634 个新仓） — 跨分类去重，每行标注所属分类
+## 全部（425 个唯一仓库 + 871 个新仓） — 跨分类去重，每行标注所属分类
 
-*分类清单 427 个成熟项目 ｜ D 榜另有 634 个建仓 <12月的新仓库（GitHub Search 发现）*
+*分类清单 425 个成熟项目 ｜ D 榜另有 871 个建仓 <12月的新仓库（GitHub Search 发现）*
 
 ### ⭐ D 新秀榜（默认，建仓 <12月）
 
 | # | 仓库 | 分类 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|---|
-| 1 | **deepseek-ai/deepseek-harness** | 其他（未归类） | 236,352★ · 44d | C 34 | TypeScript | 2026-09-24 | DeepSeek Harness: Everything is a Plugin. |
-| 2 | **NandhaKishorM/laya** | 其他（未归类） | 25,030★ · 8d | C 32 | Python | 2026-09-25 | Non-autoregressive System 1 decision engine. Typed choice, score and y |
-| 3 | **browser-use/jev-ultrafast** | 其他（未归类） | 20,357★ · 10d | D 6 ⚠新仓无发版 | Python | 2026-09-25 | Fastest and cheapest web agent |
-| 4 | **DietrichGebert/ponytail** | 其他（未归类） | 146,147★ · 106d | D 20 | JavaScript | 2026-09-14 | Makes your AI agent think like the laziest senior dev in the room. The |
-| 5 | **openclaw/openclaw** | 其他（未归类） | 390,547★ · 306d | B 57 | TypeScript | 2026-09-26 | The AI that really does things. Any OS. Any Platform. The lobster way. |
-| 6 | **mattpocock/skills** | 其他（未归类） | 269,901★ · 235d | D 16 | Shell | 2026-09-24 | Skills for Real Engineers. Straight from my .agents directory. |
-| 7 | **ultraworkers/claw-code** | 其他（未归类） | 195,286★ · 179d | B 55 | Rust | 2026-08-16 | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyC |
-| 8 | **affaan-m/ECC** | MCP 服务 | 267,641★ · 251d | C 44 | JavaScript | 2026-09-24 | The agent harness performance optimization system. Skills, instincts,  |
-| 9 | **multica-ai/andrej-karpathy-skills** | 其他（未归类） | 215,219★ · 242d | D 21 | - | 2026-04-20 | A single CLAUDE.md file to improve Claude Code behavior, derived from  |
-| 10 | **eternity4719/HowToLiveBetter** | 其他（未归类） | 16,801★ · 19d | D 24 | HTML | 2026-09-25 | 按性价比排序的循证生活指南：长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条 |
+| 1 | **walidboulanouar/freefall** | 编码智能体 · AI Agent 框架 · MCP 服务 | 42,663★ · 10d | C 35 | Python | 2026-12-24 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voi |
+| 2 | **the-shop/mitnc** | 其他（未归类） | 24,083★ · 6d | D 7 ⚠高星低采用 | - | 2026-12-24 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for ev |
+| 3 | **deepseek-ai/deepseek-harness** | 其他（未归类） | 299,826★ · 134d | C 35 | TypeScript | 2026-12-23 | DeepSeek Harness: Everything is a Plugin. |
+| 4 | **morluto/rea** | MCP 服务 | 509,894★ · 255d | B 61 | TypeScript | 2026-12-24 | Reverse engineer anything, Reimagine everything. RE anything from app  |
+| 5 | **wrong-nebula/sculta** | MCP 服务 | 37,516★ · 23d | C 36 | Rust | 2026-12-24 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent al |
+| 6 | **ccch1mneyyy/dsh-Go** | 编码智能体 · AI Agent 框架 | 75,274★ · 61d | D 15 ⚠关注比异常 | Dart | 2026-12-24 | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机 |
+| 7 | **DietrichGebert/ponytail** | 其他（未归类） | 219,295★ · 196d | D 22 | JavaScript | 2026-12-14 | Makes your AI agent think like the laziest senior dev in the room. The |
+| 8 | **Ebony-Vinyl/dsh-our-free-model** | 其他（未归类） | 101,580★ · 92d | D 29 ⚠高星低采用/关注比异常 | JavaScript | 2026-12-24 | 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网 |
+| 9 | **mattpocock/skills** | 其他（未归类） | 356,917★ · 325d | D 25 | Shell | 2026-12-23 | Skills for Real Engineers. Straight from my .agents directory. |
+| 10 | **affaan-m/ECC** | MCP 服务 | 328,093★ · 341d | C 36 | JavaScript | 2026-12-23 | The agent harness performance optimization system. Skills, instincts,  |
 
 ### E 近 7 天爆发榜（爆发度 = 7天新增 ÷ 7天前总星数）
 
 | # | 仓库 | 分类 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|---|
-| 1 | **getpaseo/paseo** | 其他（未归类） | +824★/7d · 爆发 4.64% | C 38 | TypeScript | 2026-09-26 | Orchestrate multiple coding agents from desktop and mobile |
-| 2 | **openclaw/openclaw** | 其他（未归类） | +15,792★/7d · 爆发 4.21% | B 57 | TypeScript | 2026-09-26 | The AI that really does things. Any OS. Any Platform. The lobster way. |
-| 3 | **K-Dense-AI/scientific-agent-skills** | 其他（未归类） | +1,322★/7d · 爆发 2.91% | C 39 | Python | 2026-09-21 | Turn any AI agent into an AI Scientist. The #1 Agent Skills library fo |
-| 4 | **lbjlaq/Antigravity-Manager** | 其他（未归类） | +884★/7d · 爆发 2.86% | D 27 | Rust | 2026-09-26 | Professional Antigravity Account Manager & Switcher. One-click seamles |
-| 5 | **YishenTu/claudian** | 其他（未归类） | +407★/7d · 爆发 2.70% | C 35 | TypeScript | 2026-09-26 | An Obsidian plugin that embeds Claude Code/Codex as an AI collaborator |
-| 6 | **charmbracelet/crush** | 编码智能体 | +706★/7d · 爆发 2.56% | C 31 | Go | 2026-09-26 | Glamourous agentic coding for all 💘 |
-| 7 | **obra/superpowers** | 其他（未归类） | +6,124★/7d · 爆发 2.14% | C 33 | Shell | 2026-09-25 | An agentic skills framework & software development methodology that wo |
-| 8 | **alirezarezvani/claude-skills** | 其他（未归类） | +510★/7d · 爆发 1.96% | C 36 | Python | 2026-08-30 | 380 Claude Code skills & agent skills & plugins (30+ Agents, 70+ custo |
-| 9 | **badlogic/pi-mono** | 编码智能体 | +2,107★/7d · 爆发 1.96% | C 45 | TypeScript | 2026-09-26 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
-| 10 | **Wei-Shaw/sub2api** | 其他（未归类） | +790★/7d · 爆发 1.88% | C 46 | Go | 2026-09-26 | Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生 |
+| 1 | **the-shop/mitnc** | 其他（未归类） | +24,081★/7d · 爆发 1204050.00% | D 7 ⚠高星低采用 | - | 2026-12-24 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for ev |
+| 2 | **LewisOrton/tailremote** | 其他（未归类） | +5,467★/7d · 爆发 50.82% | C 34 | C | 2026-12-21 | The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linu |
+| 3 | **gelenmedya/rustyfiles** | 其他（未归类） | +6,064★/7d · 爆发 40.81% | D 29 | Rust | 2026-12-24 | A fast file manager for Windows and macOS that never freezes: tabs, du |
+| 4 | **Koimsurai/Arke** | 其他（未归类） | +6,287★/7d · 爆发 31.63% | D 24 | Rust | 2026-12-24 | A fast, beautiful file explorer for Windows that never makes you wait. |
+| 5 | **twobirdsfly/Hentai-Park** | 其他（未归类） | +5,205★/7d · 爆发 26.13% | C 38 | TypeScript | 2026-12-24 | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-p |
+| 6 | **janestreet/agent_skills** | 其他（未归类） | +3,268★/7d · 爆发 17.82% | D 22 ⚠新仓无发版 | - | 2026-11-30 | Agent skills |
+| 7 | **ersinkoc/phonebox** | 其他（未归类） | +2,929★/7d · 爆发 17.55% | C 40 | JavaScript | 2026-12-24 | Turn an old Android phone into a desk panel and touch control deck for |
+| 8 | **magnitudedev/magnitude** | 其他（未归类） | +3,639★/7d · 爆发 17.05% | C 33 | Rust | 2026-12-24 | Open source inference engine that spreads models across your GPU, RAM, |
+| 9 | **libracoder/kiri** | 其他（未归类） | +2,656★/7d · 爆发 16.31% | C 31 | Rust | 2026-12-24 | Small, fast containers on macOS, Windows and Linux, plus free public l |
+| 10 | **wquguru/cicada** | 其他（未归类） | +614★/7d · 爆发 14.43% | C 34 | Swift | 2026-12-21 | 知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。L |
 
 ### B 近 30 天增长（30 天新增 ★）
 
 | # | 仓库 | 分类 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|---|
-| 1 | **openclaw/openclaw** | 其他（未归类） | +15,792★ | B 57 | TypeScript | 2026-09-26 | The AI that really does things. Any OS. Any Platform. The lobster way. |
-| 2 | **obra/superpowers** | 其他（未归类） | +6,124★ | C 33 | Shell | 2026-09-25 | An agentic skills framework & software development methodology that wo |
-| 3 | **badlogic/pi-mono** | 编码智能体 | +2,107★ | C 45 | TypeScript | 2026-09-26 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
-| 4 | **nextlevelbuilder/ui-ux-pro-max-skill** | 其他（未归类） | +1,970★ | D 28 | Python | 2026-09-21 | An AI skill that provides design intelligence for building professiona |
-| 5 | **anomalyco/opencode** | 编码智能体 | +1,850★ | C 43 | TypeScript | 2026-09-26 | The open source coding agent. |
-| 6 | **openai/codex** | 编码智能体 | +1,469★ | C 38 | Rust | 2026-09-26 | Lightweight coding agent that runs in your terminal |
-| 7 | **msitarzewski/agency-agents** | 其他（未归类） | +1,447★ | C 34 | Shell | 2026-09-22 | A complete AI agency at your fingertips - From frontend wizards to Red |
-| 8 | **K-Dense-AI/scientific-agent-skills** | 其他（未归类） | +1,322★ | C 39 | Python | 2026-09-21 | Turn any AI agent into an AI Scientist. The #1 Agent Skills library fo |
-| 9 | **anthropics/claude-code** | 编码智能体 | +1,272★ | C 49 | TypeScript | 2026-09-26 | Claude Code is an agentic coding tool that lives in your terminal, und |
-| 10 | **666ghj/MiroFish** | 其他（未归类） | +1,232★ | C 37 | Python | 2026-09-16 | A Simple and Universal Swarm Intelligence Engine, Predicting Anything. |
+| 1 | **the-shop/mitnc** | 其他（未归类） | +24,081★ | D 7 ⚠高星低采用 | - | 2026-12-24 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for ev |
+| 2 | **stablyai/orca** | 其他（未归类） | +18,602★ | D 29 ⚠关注比异常 | TypeScript | 2026-12-24 | Orca lets you run a fleet of bots with your own subscription (e.g. Cla |
+| 3 | **Koimsurai/Arke** | 其他（未归类） | +6,287★ | D 24 | Rust | 2026-12-24 | A fast, beautiful file explorer for Windows that never makes you wait. |
+| 4 | **gelenmedya/rustyfiles** | 其他（未归类） | +6,064★ | D 29 | Rust | 2026-12-24 | A fast file manager for Windows and macOS that never freezes: tabs, du |
+| 5 | **mattpocock/skills** | 其他（未归类） | +5,945★ | D 25 | Shell | 2026-12-23 | Skills for Real Engineers. Straight from my .agents directory. |
+| 6 | **LewisOrton/tailremote** | 其他（未归类） | +5,467★ | C 34 | C | 2026-12-21 | The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linu |
+| 7 | **deepseek-ai/deepseek-harness** | 其他（未归类） | +5,299★ | C 35 | TypeScript | 2026-12-23 | DeepSeek Harness: Everything is a Plugin. |
+| 8 | **twobirdsfly/Hentai-Park** | 其他（未归类） | +5,205★ | C 38 | TypeScript | 2026-12-24 | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-p |
+| 9 | **yetone/magpie** | 其他（未归类） | +4,974★ | D 26 ⚠关注比异常 | Go | 2026-12-24 | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Pla |
+| 10 | **DietrichGebert/ponytail** | 其他（未归类） | +4,875★ | D 22 | JavaScript | 2026-12-14 | Makes your AI agent think like the laziest senior dev in the room. The |
 
 ### C 综合活跃（近 30 天）
 
 | # | 仓库 | 分类 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|---|
-| 1 | **openclaw/openclaw** | 其他（未归类） | 17303c/95p/20a (bot 5/100) ⚠截断 | B 57 | TypeScript | 2026-09-26 | The AI that really does things. Any OS. Any Platform. The lobster way. |
-| 2 | **manaflow-ai/cmux** | 其他（未归类） | 5701c/100p/4a ⚠截断 | C 31 ⚠关注比异常 | Swift | 2026-09-26 | Open source Ghostty-based macOS terminal with vertical tabs and notifi |
-| 3 | **deepseek-ai/deepseek-harness** | 其他（未归类） | 5735c/0p/0a | C 34 | TypeScript | 2026-09-24 | DeepSeek Harness: Everything is a Plugin. |
-| 4 | **awesome-dsh-plugin/awesome-dsh-plugin** | 其他（未归类） | 4313c/100p/81a ⚠截断 | C 45 ⚠新仓无发版 | JavaScript | 2026-09-26 | A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harnes |
-| 5 | **lidge-jun/opencodex** | 其他（未归类） | 3923c/97p/26a (bot 3/100) ⚠截断 | C 36 ⚠关注比异常 | TypeScript | 2026-09-26 | Universal provider proxy for OpenAI Codex & Claude Code — use any LLM  |
-| 6 | **code-yeongyu/oh-my-openagent** | 其他（未归类） | 3814c/100p/12a ⚠截断 | C 34 | TypeScript | 2026-09-26 | OmO: Just type "mass ulw" keyword with your prompt. Now you are the ma |
-| 7 | **stablyai/orca** | 其他（未归类） | 2518c/100p/11a ⚠截断 | D 25 ⚠关注比异常 | TypeScript | 2026-09-26 | Orca is the ADE for working with a fleet of parallel agents. Run any c |
-| 8 | **pingdotgg/t3code** | 其他（未归类） | 1654c/99p/26a (bot 1/100) ⚠截断 | B 60 | TypeScript | 2026-09-26 |  |
-| 9 | **sgl-project/sglang** | LLM 推理引擎 | 1674c/100p/61a ⚠截断 | B 59 | Python | 2026-09-26 | SGLang is a high-performance serving framework for large language mode |
-| 10 | **vllm-project/vllm** | LLM 推理引擎 | 1553c/100p/73a ⚠截断 | B 58 | Python | 2026-09-26 | A high-throughput and memory-efficient inference and serving engine fo |
+| 1 | **stablyai/orca** | 其他（未归类） | 13340c/97p/15a (bot 3/100) ⚠截断 | D 29 ⚠关注比异常 | TypeScript | 2026-12-24 | Orca lets you run a fleet of bots with your own subscription (e.g. Cla |
+| 2 | **future-agi/future-agi** | 其他（未归类） | 13391c/100p/5a ⚠截断 | C 49 | Python | 2026-12-24 | Open-source, end-to-end platform for evaluating, observing, and improv |
+| 3 | **pingdotgg/t3code** | 其他（未归类） | 9780c/100p/42a ⚠截断 | B 50 ⚠关注比异常 | TypeScript | 2026-12-24 | The best way to control Claude Code, Codex and more from any computer  |
+| 4 | **badlogic/pi-mono** | 编码智能体 | 7903c/100p/30a ⚠截断 | C 45 | TypeScript | 2026-12-24 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
+| 5 | **anomalyco/opencode** | 编码智能体 | 6405c/81p/32a (bot 19/100) ⚠截断 | C 46 | Rust | 2026-12-24 | The open source coding agent. |
+| 6 | **gelenmedya/rustyfiles** | 其他（未归类） | 5091c/100p/44a ⚠截断 | D 29 | Rust | 2026-12-24 | A fast file manager for Windows and macOS that never freezes: tabs, du |
+| 7 | **l0ng-ai/openidea** | 其他（未归类） | 4880c/100p/33a ⚠截断 | C 39 | TypeScript | 2026-12-24 | The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool wi |
+| 8 | **yetone/magpie** | 其他（未归类） | 5184c/0p/0a | D 26 ⚠关注比异常 | Go | 2026-12-24 | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Pla |
+| 9 | **Niko1221/Strata** | 其他（未归类） | 4281c/100p/53a ⚠截断 | C 37 | C++ | 2026-12-24 | Big AI models on any consumer hardware: one-click install for Windows  |
+| 10 | **openbot-hub/openbot** | 其他（未归类） | 3874c/99p/5a (bot 1/100) ⚠截断 | C 36 | TypeScript | 2026-12-24 | OpenBot — Run a team of AI agents on your computer. Bring Codex, Claud |
 
 ### A 累计星数
 
 | # | 仓库 | 分类 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|---|
-| 1 | **openclaw/openclaw** | 其他（未归类） | 390,547★ | B 57 | TypeScript | 2026-09-26 | The AI that really does things. Any OS. Any Platform. The lobster way. |
-| 2 | **obra/superpowers** | 其他（未归类） | 291,787★ | C 33 | Shell | 2026-09-25 | An agentic skills framework & software development methodology that wo |
-| 3 | **mattpocock/skills** | 其他（未归类） | 269,901★ | D 16 | Shell | 2026-09-24 | Skills for Real Engineers. Straight from my .agents directory. |
-| 4 | **deepseek-ai/deepseek-harness** | 其他（未归类） | 236,352★ | C 34 | TypeScript | 2026-09-24 | DeepSeek Harness: Everything is a Plugin. |
-| 5 | **multica-ai/andrej-karpathy-skills** | 其他（未归类） | 215,219★ | D 21 | - | 2026-04-20 | A single CLAUDE.md file to improve Claude Code behavior, derived from  |
-| 6 | **anomalyco/opencode** | 编码智能体 | 210,105★ | C 43 | TypeScript | 2026-09-26 | The open source coding agent. |
-| 7 | **ultraworkers/claw-code** | 其他（未归类） | 195,286★ | B 55 | Rust | 2026-08-16 | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyC |
-| 8 | **Significant-Gravitas/AutoGPT** | AI Agent 框架 | 187,564★ | B 63 | Python | 2026-09-26 | AutoGPT is the vision of accessible AI for everyone, to use and to bui |
-| 9 | **ollama/ollama** | LLM 推理引擎 | 181,744★ | C 36 | Go | 2026-09-25 | Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, G |
-| 10 | **AUTOMATIC1111/stable-diffusion-webui** | AI 图像生成 | 165,132★ | C 40 | Python | 2026-03-02 | Stable Diffusion web UI |
+| 1 | **mattpocock/skills** | 其他（未归类） | 356,917★ | D 25 | Shell | 2026-12-23 | Skills for Real Engineers. Straight from my .agents directory. |
+| 2 | **deepseek-ai/deepseek-harness** | 其他（未归类） | 299,826★ | C 35 | TypeScript | 2026-12-23 | DeepSeek Harness: Everything is a Plugin. |
+| 3 | **multica-ai/andrej-karpathy-skills** | 其他（未归类） | 243,028★ | D 21 | - | 2026-04-20 | A single CLAUDE.md file to improve Claude Code behavior, derived from  |
+| 4 | **anomalyco/opencode** | 编码智能体 | 235,997★ | C 46 | Rust | 2026-12-24 | The open source coding agent. |
+| 5 | **DietrichGebert/ponytail** | 其他（未归类） | 219,295★ | D 22 | JavaScript | 2026-12-14 | Makes your AI agent think like the laziest senior dev in the room. The |
+| 6 | **stablyai/orca** | 其他（未归类） | 210,700★ | D 29 ⚠关注比异常 | TypeScript | 2026-12-24 | Orca lets you run a fleet of bots with your own subscription (e.g. Cla |
+| 7 | **ultraworkers/claw-code** | 其他（未归类） | 194,114★ | B 65 | Rust | 2026-12-24 | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyC |
+| 8 | **ollama/ollama** | LLM 推理引擎 | 191,294★ | C 37 | Go | 2026-12-24 | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss |
+| 9 | **Significant-Gravitas/AutoGPT** | AI Agent 框架 | 188,716★ | B 62 | Python | 2026-12-24 | AutoGPT gives you a team of AI experts for research, content, sales, a |
+| 10 | **AUTOMATIC1111/stable-diffusion-webui** | AI 图像生成 | 165,497★ | C 38 | Python | 2026-03-02 | Stable Diffusion web UI |
 
 ## 编码智能体 · Coding Agents
 
-*分类清单 20 个成熟项目 ｜ D 榜另有 53 个建仓 <12月的新仓库（GitHub Search 发现）*
+*分类清单 20 个成熟项目 ｜ D 榜另有 99 个建仓 <12月的新仓库（GitHub Search 发现）*
 
 ### ⭐ D 新秀榜（默认，建仓 <12月）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **career-ops-hq/career-ops** | 72,836★ · 175d | B 52 | JavaScript | 2026-09-25 | Open-source AI job search: scan job portals, evaluate listings into a  |
-| 2 | **Panniantong/Agent-Reach** | 85,493★ · 214d | D 22 | Python | 2026-09-15 | Give your AI agent eyes to see the entire internet. Read & search Twit |
-| 3 | **ZhuLinsen/daily_stock_analysis** | 65,664★ · 259d | B 58 | Python | 2026-09-19 | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-m |
-| 4 | **esengine/DeepSeek-Reasonix** | 35,709★ · 158d | C 34 | Go | 2026-09-26 | DeepSeek-native AI coding agent for your terminal. Engineered around p |
-| 5 | **HKUDS/nanobot** | 48,581★ · 237d | C 44 | Python | 2026-09-26 | Ultra-lightweight, open-source, self-hosted personal AI agent framewor |
-| 6 | **hugohe3/ppt-master** | 56,437★ · 290d | C 38 | Python | 2026-09-23 | AI turns documents or topics into real, native PowerPoint decks—with n |
-| 7 | **HKUDS/Vibe-Trading** | 34,051★ · 178d | C 44 | Python | 2026-09-25 | "Vibe-Trading: Your Personal Trading Agent" |
-| 8 | **Gitlawb/openclaude** | 33,534★ · 178d | B 60 | TypeScript | 2026-09-22 | runs anywhere. uses anything |
-| 9 | **op7418/guizang-ppt-skill** | 26,961★ · 156d | D 10 | HTML | 2026-08-07 | AI-agent Skill for generating polished HTML slide decks: editorial mag |
-| 10 | **agentscope-ai/QwenPaw** | 35,267★ · 214d | C 36 | TypeScript | 2026-09-24 | Your Personal AI Assistant; easy to install, deploy on your own machin |
+| 1 | **walidboulanouar/freefall** | 42,663★ · 10d | C 35 | Python | 2026-12-24 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voi |
+| 2 | **ccch1mneyyy/dsh-Go** | 75,274★ · 61d | D 15 ⚠关注比异常 | Dart | 2026-12-24 | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机 |
+| 3 | **saadkamal/opensky** | 8,135★ · 11d | C 46 | JavaScript | 2026-12-24 | The best open-source alternative to OpenAI Skydive for macOS, Windows  |
+| 4 | **Panniantong/Agent-Reach** | 123,426★ · 304d | C 30 | Python | 2026-12-24 | Give your AI agent eyes to see the entire internet. Read & search Twit |
+| 5 | **microsoft/FreeHand** | 14,539★ · 38d | D 25 | Python | 2026-12-24 | The bitter lesson, applied to agent harnesses: preset workflows help w |
+| 6 | **career-ops-hq/career-ops** | 90,493★ · 265d | B 50 | JavaScript | 2026-12-24 | Open-source AI job search agent and job finder with a shared map of wh |
+| 7 | **ZhuLinsen/daily_stock_analysis** | 78,709★ · 349d | B 61 | Python | 2026-12-23 | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-m |
+| 8 | **wangzan101/Mika** | 12,113★ · 57d | B 59 | Kotlin | 2026-12-24 | An on-device AI agent for Android that operates apps and the web to ge |
+| 9 | **INK-Q/agy-fast** | 6,298★ · 36d | C 30 ⚠关注比异常 | TypeScript | 2026-12-24 | Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Deskto |
+| 10 | **kajisho5/ffmpeg-skill** | 18,675★ · 113d | C 36 ⚠关注比异常 | Python | 2026-12-24 | Local video editor for coding agents: 41 FFmpeg tools with a machine-r |
 
 ### E 近 7 天爆发榜（爆发度 = 7天新增 ÷ 7天前总星数）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **charmbracelet/crush** | +706★/7d · 爆发 2.56% | C 31 | Go | 2026-09-26 | Glamourous agentic coding for all 💘 |
-| 2 | **badlogic/pi-mono** | +2,107★/7d · 爆发 1.96% | C 45 | TypeScript | 2026-09-26 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
-| 3 | **openai/codex** | +1,469★/7d · 爆发 1.17% | C 38 | Rust | 2026-09-26 | Lightweight coding agent that runs in your terminal |
-| 4 | **anomalyco/opencode** | +1,850★/7d · 爆发 0.89% | C 43 | TypeScript | 2026-09-26 | The open source coding agent. |
-| 5 | **anthropics/claude-code** | +1,272★/7d · 爆发 0.87% | C 49 | TypeScript | 2026-09-26 | Claude Code is an agentic coding tool that lives in your terminal, und |
-| 6 | **All-Hands-AI/OpenHands** | +683★/7d · 爆发 0.77% | C 44 | TypeScript | 2026-09-26 | 🙌 OpenHands: AI-Driven Development |
-| 7 | **cline/cline** | +489★/7d · 爆发 0.71% | C 39 | TypeScript | 2026-09-26 | Autonomous coding agent as an SDK, IDE extension, or CLI assistant. |
-| 8 | **Codium-ai/pr-agent** | +90★/7d · 爆发 0.69% | C 48 | Python | 2026-09-26 | 🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not  |
-| 9 | **block/goose** | +360★/7d · 爆发 0.66% | C 42 | Rust | 2026-09-25 | an open source, extensible AI agent that goes beyond code suggestions  |
-| 10 | **google-gemini/gemini-cli** | +532★/7d · 爆发 0.50% | C 46 | TypeScript | 2026-09-26 | An open-source AI agent that brings the power of Gemini directly into  |
+| 1 | **Codium-ai/pr-agent** | +286★/7d · 爆发 1.68% | C 39 | Python | 2026-12-23 | 🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not  |
+| 2 | **anomalyco/opencode** | +3,173★/7d · 爆发 1.36% | C 46 | Rust | 2026-12-24 | The open source coding agent. |
+| 3 | **badlogic/pi-mono** | +1,273★/7d · 爆发 0.99% | C 45 | TypeScript | 2026-12-24 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
+| 4 | **openai/codex** | +1,339★/7d · 爆发 0.97% | C 37 | Rust | 2026-12-24 | Coding agent that runs in your terminal |
+| 5 | **block/goose** | +439★/7d · 爆发 0.76% | C 42 | Rust | 2026-12-24 | an open source, extensible AI agent that goes beyond code suggestions  |
+| 6 | **oraios/serena** | +226★/7d · 爆发 0.70% | D 24 | Python | 2026-12-23 | A powerful MCP toolkit for coding, providing semantic retrieval and ed |
+| 7 | **google-gemini/gemini-cli** | +726★/7d · 爆发 0.66% | C 46 | TypeScript | 2026-12-24 | An open-source AI agent that brings the power of Gemini directly into  |
+| 8 | **cline/cline** | +375★/7d · 爆发 0.52% | C 40 | TypeScript | 2026-12-23 | Autonomous coding agent as an SDK, IDE extension, or CLI assistant. |
+| 9 | **paul-gauthier/aider** | +245★/7d · 爆发 0.49% | D 25 | Python | 2026-05-22 | aider is AI pair programming in your terminal |
+| 10 | **anthropics/claude-code** | +763★/7d · 爆发 0.48% | C 48 | TypeScript | 2026-12-24 | Claude Code is an agentic coding tool that lives in your terminal, und |
 
 ### B 近 30 天增长（30 天新增 ★）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **badlogic/pi-mono** | +2,107★ | C 45 | TypeScript | 2026-09-26 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
-| 2 | **anomalyco/opencode** | +1,850★ | C 43 | TypeScript | 2026-09-26 | The open source coding agent. |
-| 3 | **openai/codex** | +1,469★ | C 38 | Rust | 2026-09-26 | Lightweight coding agent that runs in your terminal |
-| 4 | **anthropics/claude-code** | +1,272★ | C 49 | TypeScript | 2026-09-26 | Claude Code is an agentic coding tool that lives in your terminal, und |
-| 5 | **charmbracelet/crush** | +706★ | C 31 | Go | 2026-09-26 | Glamourous agentic coding for all 💘 |
-| 6 | **All-Hands-AI/OpenHands** | +683★ | C 44 | TypeScript | 2026-09-26 | 🙌 OpenHands: AI-Driven Development |
-| 7 | **google-gemini/gemini-cli** | +532★ | C 46 | TypeScript | 2026-09-26 | An open-source AI agent that brings the power of Gemini directly into  |
-| 8 | **cline/cline** | +489★ | C 39 | TypeScript | 2026-09-26 | Autonomous coding agent as an SDK, IDE extension, or CLI assistant. |
-| 9 | **block/goose** | +360★ | C 42 | Rust | 2026-09-25 | an open source, extensible AI agent that goes beyond code suggestions  |
-| 10 | **zed-industries/zed** | +319★ | C 42 | Rust | 2026-09-26 | Code at the speed of thought – Zed is a high-performance, multiplayer  |
+| 1 | **anomalyco/opencode** | +3,173★ | C 46 | Rust | 2026-12-24 | The open source coding agent. |
+| 2 | **openai/codex** | +1,339★ | C 37 | Rust | 2026-12-24 | Coding agent that runs in your terminal |
+| 3 | **badlogic/pi-mono** | +1,273★ | C 45 | TypeScript | 2026-12-24 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
+| 4 | **anthropics/claude-code** | +763★ | C 48 | TypeScript | 2026-12-24 | Claude Code is an agentic coding tool that lives in your terminal, und |
+| 5 | **google-gemini/gemini-cli** | +726★ | C 46 | TypeScript | 2026-12-24 | An open-source AI agent that brings the power of Gemini directly into  |
+| 6 | **block/goose** | +439★ | C 42 | Rust | 2026-12-24 | an open source, extensible AI agent that goes beyond code suggestions  |
+| 7 | **cline/cline** | +375★ | C 40 | TypeScript | 2026-12-23 | Autonomous coding agent as an SDK, IDE extension, or CLI assistant. |
+| 8 | **zed-industries/zed** | +369★ | C 44 | Rust | 2026-12-24 | Code at the speed of thought – Zed is a high-performance, multiplayer  |
+| 9 | **All-Hands-AI/OpenHands** | +336★ | C 44 | TypeScript | 2026-12-24 | 🙌 OpenHands: AI-Driven Development |
+| 10 | **Codium-ai/pr-agent** | +286★ | C 39 | Python | 2026-12-23 | 🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not  |
 
 ### C 综合活跃（近 30 天）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **openai/codex** | 1560c/0p/0a (bot 100/100) ⚠截断 | C 38 | Rust | 2026-09-26 | Lightweight coding agent that runs in your terminal |
-| 2 | **badlogic/pi-mono** | 423c/100p/69a ⚠截断 | C 45 | TypeScript | 2026-09-26 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
-| 3 | **Codium-ai/pr-agent** | 491c/98p/21a (bot 2/100) ⚠截断 | C 48 | Python | 2026-09-26 | 🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not  |
-| 4 | **zed-industries/zed** | 423c/82p/51a (bot 18/100) ⚠截断 | C 42 | Rust | 2026-09-26 | Code at the speed of thought – Zed is a high-performance, multiplayer  |
-| 5 | **cline/cline** | 315c/98p/27a (bot 2/100) ⚠截断 | C 39 | TypeScript | 2026-09-26 | Autonomous coding agent as an SDK, IDE extension, or CLI assistant. |
-| 6 | **All-Hands-AI/OpenHands** | 241c/95p/44a (bot 5/100) ⚠截断 | C 44 | TypeScript | 2026-09-26 | 🙌 OpenHands: AI-Driven Development |
-| 7 | **anomalyco/opencode** | 215c/87p/50a (bot 13/100) ⚠截断 | C 43 | TypeScript | 2026-09-26 | The open source coding agent. |
-| 8 | **charmbracelet/crush** | 166c/100p/40a ⚠截断 | C 31 | Go | 2026-09-26 | Glamourous agentic coding for all 💘 |
-| 9 | **google-gemini/gemini-cli** | 53c/98p/37a (bot 2/100) ⚠截断 | C 46 | TypeScript | 2026-09-26 | An open-source AI agent that brings the power of Gemini directly into  |
-| 10 | **block/goose** | 196c/80p/40a (bot 20/100) ⚠截断 | C 42 | Rust | 2026-09-25 | an open source, extensible AI agent that goes beyond code suggestions  |
+| 1 | **badlogic/pi-mono** | 7903c/100p/30a ⚠截断 | C 45 | TypeScript | 2026-12-24 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
+| 2 | **anomalyco/opencode** | 6405c/81p/32a (bot 19/100) ⚠截断 | C 46 | Rust | 2026-12-24 | The open source coding agent. |
+| 3 | **openai/codex** | 1523c/0p/0a (bot 100/100) ⚠截断 | C 37 | Rust | 2026-12-24 | Coding agent that runs in your terminal |
+| 4 | **charmbracelet/crush** | 730c/99p/21a (bot 1/100) ⚠截断 | C 34 | Go | 2026-12-24 | Glamourous agentic coding for all 💘 |
+| 5 | **zed-industries/zed** | 335c/98p/71a (bot 2/100) ⚠截断 | C 44 | Rust | 2026-12-24 | Code at the speed of thought – Zed is a high-performance, multiplayer  |
+| 6 | **All-Hands-AI/OpenHands** | 397c/66p/27a (bot 34/100) ⚠截断 | C 44 | TypeScript | 2026-12-24 | 🙌 OpenHands: AI-Driven Development |
+| 7 | **google-gemini/gemini-cli** | 43c/94p/52a (bot 6/100) ⚠截断 | C 46 | TypeScript | 2026-12-24 | An open-source AI agent that brings the power of Gemini directly into  |
+| 8 | **block/goose** | 135c/85p/63a (bot 15/100) ⚠截断 | C 42 | Rust | 2026-12-24 | an open source, extensible AI agent that goes beyond code suggestions  |
+| 9 | **cline/cline** | 32c/97p/77a (bot 3/100) ⚠截断 | C 40 | TypeScript | 2026-12-23 | Autonomous coding agent as an SDK, IDE extension, or CLI assistant. |
+| 10 | **Codium-ai/pr-agent** | 73c/90p/62a (bot 10/100) ⚠截断 | C 39 | Python | 2026-12-23 | 🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not  |
 
 ### A 累计星数
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **anomalyco/opencode** | 210,105★ | C 43 | TypeScript | 2026-09-26 | The open source coding agent. |
-| 2 | **anthropics/claude-code** | 148,140★ | C 49 | TypeScript | 2026-09-26 | Claude Code is an agentic coding tool that lives in your terminal, und |
-| 3 | **openai/codex** | 126,520★ | C 38 | Rust | 2026-09-26 | Lightweight coding agent that runs in your terminal |
-| 4 | **badlogic/pi-mono** | 109,434★ | C 45 | TypeScript | 2026-09-26 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
-| 5 | **google-gemini/gemini-cli** | 107,165★ | C 46 | TypeScript | 2026-09-26 | An open-source AI agent that brings the power of Gemini directly into  |
-| 6 | **zed-industries/zed** | 90,910★ | C 42 | Rust | 2026-09-26 | Code at the speed of thought – Zed is a high-performance, multiplayer  |
-| 7 | **All-Hands-AI/OpenHands** | 89,180★ | C 44 | TypeScript | 2026-09-26 | 🙌 OpenHands: AI-Driven Development |
-| 8 | **cline/cline** | 69,347★ | C 39 | TypeScript | 2026-09-26 | Autonomous coding agent as an SDK, IDE extension, or CLI assistant. |
-| 9 | **block/goose** | 54,662★ | C 42 | Rust | 2026-09-25 | an open source, extensible AI agent that goes beyond code suggestions  |
-| 10 | **paul-gauthier/aider** | 49,193★ | D 25 | Python | 2026-05-22 | aider is AI pair programming in your terminal |
+| 1 | **anomalyco/opencode** | 235,997★ | C 46 | Rust | 2026-12-24 | The open source coding agent. |
+| 2 | **anthropics/claude-code** | 160,339★ | C 48 | TypeScript | 2026-12-24 | Claude Code is an agentic coding tool that lives in your terminal, und |
+| 3 | **openai/codex** | 139,921★ | C 37 | Rust | 2026-12-24 | Coding agent that runs in your terminal |
+| 4 | **badlogic/pi-mono** | 129,375★ | C 45 | TypeScript | 2026-12-24 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
+| 5 | **google-gemini/gemini-cli** | 110,232★ | C 46 | TypeScript | 2026-12-24 | An open-source AI agent that brings the power of Gemini directly into  |
+| 6 | **zed-industries/zed** | 97,568★ | C 44 | Rust | 2026-12-24 | Code at the speed of thought – Zed is a high-performance, multiplayer  |
+| 7 | **All-Hands-AI/OpenHands** | 96,291★ | C 44 | TypeScript | 2026-12-24 | 🙌 OpenHands: AI-Driven Development |
+| 8 | **cline/cline** | 72,343★ | C 40 | TypeScript | 2026-12-23 | Autonomous coding agent as an SDK, IDE extension, or CLI assistant. |
+| 9 | **block/goose** | 58,185★ | C 42 | Rust | 2026-12-24 | an open source, extensible AI agent that goes beyond code suggestions  |
+| 10 | **paul-gauthier/aider** | 50,599★ | D 25 | Python | 2026-05-22 | aider is AI pair programming in your terminal |
 
 ## AI Agent 框架 · AI Agent Frameworks
 
-*分类清单 17 个成熟项目 ｜ D 榜另有 120 个建仓 <12月的新仓库（GitHub Search 发现）*
+*分类清单 17 个成熟项目 ｜ D 榜另有 140 个建仓 <12月的新仓库（GitHub Search 发现）*
 
 ### ⭐ D 新秀榜（默认，建仓 <12月）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **career-ops-hq/career-ops** | 72,836★ · 175d | B 52 | JavaScript | 2026-09-25 | Open-source AI job search: scan job portals, evaluate listings into a  |
-| 2 | **Panniantong/Agent-Reach** | 85,493★ · 214d | D 22 | Python | 2026-09-15 | Give your AI agent eyes to see the entire internet. Read & search Twit |
-| 3 | **ZhuLinsen/daily_stock_analysis** | 65,664★ · 259d | B 58 | Python | 2026-09-19 | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-m |
-| 4 | **esengine/DeepSeek-Reasonix** | 35,709★ · 158d | C 34 | Go | 2026-09-26 | DeepSeek-native AI coding agent for your terminal. Engineered around p |
-| 5 | **HKUDS/nanobot** | 48,581★ · 237d | C 44 | Python | 2026-09-26 | Ultra-lightweight, open-source, self-hosted personal AI agent framewor |
-| 6 | **hugohe3/ppt-master** | 56,436★ · 290d | C 38 | Python | 2026-09-23 | AI turns documents or topics into real, native PowerPoint decks—with n |
-| 7 | **HKUDS/Vibe-Trading** | 34,052★ · 178d | C 44 | Python | 2026-09-25 | "Vibe-Trading: Your Personal Trading Agent" |
-| 8 | **Gitlawb/openclaude** | 33,534★ · 178d | B 60 | TypeScript | 2026-09-22 | runs anywhere. uses anything |
-| 9 | **op7418/guizang-ppt-skill** | 26,961★ · 156d | D 10 | HTML | 2026-08-07 | AI-agent Skill for generating polished HTML slide decks: editorial mag |
-| 10 | **agentscope-ai/QwenPaw** | 35,267★ · 214d | C 36 | TypeScript | 2026-09-24 | Your Personal AI Assistant; easy to install, deploy on your own machin |
+| 1 | **walidboulanouar/freefall** | 42,664★ · 10d | C 35 | Python | 2026-12-24 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voi |
+| 2 | **ccch1mneyyy/dsh-Go** | 75,276★ · 61d | D 15 ⚠关注比异常 | Dart | 2026-12-24 | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机 |
+| 3 | **saadkamal/opensky** | 8,135★ · 11d | C 46 | JavaScript | 2026-12-24 | The best open-source alternative to OpenAI Skydive for macOS, Windows  |
+| 4 | **Panniantong/Agent-Reach** | 123,426★ · 304d | C 30 | Python | 2026-12-24 | Give your AI agent eyes to see the entire internet. Read & search Twit |
+| 5 | **career-ops-hq/career-ops** | 90,493★ · 265d | B 50 | JavaScript | 2026-12-24 | Open-source AI job search agent and job finder with a shared map of wh |
+| 6 | **future-agi/omega** | 4,599★ · 15d | D 16 | TypeScript | 2026-12-24 | Next-generation open-source framework for long-running, self-improving |
+| 7 | **xingrui7878-crypto/LokoSpace-AI-Desktop** | 708★ · 3d | C 32 ⚠新仓无发版 | TypeScript | 2026-12-24 | LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugi |
+| 8 | **ZhuLinsen/daily_stock_analysis** | 78,709★ · 349d | B 61 | Python | 2026-12-23 | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-m |
+| 9 | **wangzan101/Mika** | 12,113★ · 57d | B 59 | Kotlin | 2026-12-24 | An on-device AI agent for Android that operates apps and the web to ge |
+| 10 | **HKUDS/Vibe-Trading** | 43,409★ · 268d | C 46 | Python | 2026-12-24 | "Vibe-Trading: Your Personal Trading Agent" |
 
 ### E 近 7 天爆发榜（爆发度 = 7天新增 ÷ 7天前总星数）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **VoltAgent/voltagent** | +94★/7d · 爆发 0.89% | C 40 | TypeScript | 2026-08-27 | AI Agent Engineering Platform built on an Open Source TypeScript AI Ag |
-| 2 | **openai/openai-agents-python** | +202★/7d · 爆发 0.68% | B 51 | Python | 2026-09-25 | A lightweight, powerful framework for multi-agent workflows |
-| 3 | **pydantic/pydantic-ai** | +136★/7d · 爆发 0.68% | C 43 | Python | 2026-09-26 | How Python does AI. Agents, realtime voice, image generation, embeddin |
-| 4 | **ag2ai/ag2** | +33★/7d · 爆发 0.67% | C 49 | Python | 2026-09-25 | AG2 (formerly AutoGen): The Open-Source AgentOS.Join us at: https://di |
-| 5 | **mastra-ai/mastra** | +164★/7d · 爆发 0.58% | C 40 | TypeScript | 2026-09-26 | Mastra is the modern TypeScript framework for AI-powered applications  |
-| 6 | **crewAIInc/crewAI** | +306★/7d · 爆发 0.52% | C 47 | Python | 2026-09-26 | Framework for orchestrating role-playing, autonomous AI agents. By fos |
-| 7 | **microsoft/autogen** | +228★/7d · 爆发 0.37% | C 36 | Python | 2026-04-15 | A programming framework for agentic AI |
-| 8 | **langchain-ai/langchain** | +444★/7d · 爆发 0.30% | B 51 | Python | 2026-09-25 | The agent engineering platform. |
-| 9 | **agno-agi/agno** | +114★/7d · 爆发 0.27% | C 43 | Python | 2026-09-25 | Build, run, and manage agent platforms. |
-| 10 | **camel-ai/camel** | +37★/7d · 爆发 0.21% | C 38 | Python | 2026-09-20 | 🐫 CAMEL: The first and the best multi-agent framework. Finding the Sca |
+| 1 | **mastra-ai/mastra** | +301★/7d · 爆发 1.00% | C 41 | TypeScript | 2026-12-24 | Mastra is the modern TypeScript framework for AI-powered applications  |
+| 2 | **VoltAgent/voltagent** | +76★/7d · 爆发 0.68% | D 29 | TypeScript | 2026-12-21 | AI Agent Engineering Platform built on an Open Source TypeScript AI Ag |
+| 3 | **ag2ai/ag2** | +32★/7d · 爆发 0.63% | B 52 | Python | 2026-12-23 | AG2 (formerly AutoGen): The Open-Source AgentOS.Join us at: https://di |
+| 4 | **pydantic/pydantic-ai** | +112★/7d · 爆发 0.51% | C 45 | Python | 2026-12-24 | How Python does AI. Agents, realtime voice, image generation, embeddin |
+| 5 | **crewAIInc/crewAI** | +284★/7d · 爆发 0.46% | C 46 | Python | 2026-12-24 | Framework for orchestrating role-playing, autonomous AI agents. By fos |
+| 6 | **openai/openai-agents-python** | +143★/7d · 爆发 0.46% | B 52 | Python | 2026-12-24 | A lightweight, powerful framework for multi-agent workflows |
+| 7 | **camel-ai/camel** | +52★/7d · 爆发 0.29% | C 30 | Python | 2026-12-21 | 🐫 CAMEL: The first and the best multi-agent framework. Finding the Sca |
+| 8 | **FoundationAgents/MetaGPT** | +154★/7d · 爆发 0.21% | C 36 | Python | 2026-01-21 | 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natura |
+| 9 | **langchain-ai/langchain** | +311★/7d · 爆发 0.21% | B 51 | Python | 2026-12-24 | The agent engineering platform. |
+| 10 | **agno-agi/agno** | +89★/7d · 爆发 0.20% | C 42 | Python | 2026-12-24 | The proactive agent platform |
 
 ### B 近 30 天增长（30 天新增 ★）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **langchain-ai/langchain** | +444★ | B 51 | Python | 2026-09-25 | The agent engineering platform. |
-| 2 | **crewAIInc/crewAI** | +306★ | C 47 | Python | 2026-09-26 | Framework for orchestrating role-playing, autonomous AI agents. By fos |
-| 3 | **microsoft/autogen** | +228★ | C 36 | Python | 2026-04-15 | A programming framework for agentic AI |
-| 4 | **openai/openai-agents-python** | +202★ | B 51 | Python | 2026-09-25 | A lightweight, powerful framework for multi-agent workflows |
-| 5 | **mastra-ai/mastra** | +164★ | C 40 | TypeScript | 2026-09-26 | Mastra is the modern TypeScript framework for AI-powered applications  |
-| 6 | **pydantic/pydantic-ai** | +136★ | C 43 | Python | 2026-09-26 | How Python does AI. Agents, realtime voice, image generation, embeddin |
-| 7 | **FoundationAgents/MetaGPT** | +116★ | C 36 | Python | 2026-01-21 | 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natura |
-| 8 | **agno-agi/agno** | +114★ | C 43 | Python | 2026-09-25 | Build, run, and manage agent platforms. |
-| 9 | **VoltAgent/voltagent** | +94★ | C 40 | TypeScript | 2026-08-27 | AI Agent Engineering Platform built on an Open Source TypeScript AI Ag |
-| 10 | **camel-ai/camel** | +37★ | C 38 | Python | 2026-09-20 | 🐫 CAMEL: The first and the best multi-agent framework. Finding the Sca |
+| 1 | **langchain-ai/langchain** | +311★ | B 51 | Python | 2026-12-24 | The agent engineering platform. |
+| 2 | **mastra-ai/mastra** | +301★ | C 41 | TypeScript | 2026-12-24 | Mastra is the modern TypeScript framework for AI-powered applications  |
+| 3 | **crewAIInc/crewAI** | +284★ | C 46 | Python | 2026-12-24 | Framework for orchestrating role-playing, autonomous AI agents. By fos |
+| 4 | **Significant-Gravitas/AutoGPT** | +185★ | B 62 | Python | 2026-12-24 | AutoGPT gives you a team of AI experts for research, content, sales, a |
+| 5 | **FoundationAgents/MetaGPT** | +154★ | C 36 | Python | 2026-01-21 | 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natura |
+| 6 | **openai/openai-agents-python** | +143★ | B 52 | Python | 2026-12-24 | A lightweight, powerful framework for multi-agent workflows |
+| 7 | **pydantic/pydantic-ai** | +112★ | C 45 | Python | 2026-12-24 | How Python does AI. Agents, realtime voice, image generation, embeddin |
+| 8 | **agno-agi/agno** | +89★ | C 42 | Python | 2026-12-24 | The proactive agent platform |
+| 9 | **VoltAgent/voltagent** | +76★ | D 29 | TypeScript | 2026-12-21 | AI Agent Engineering Platform built on an Open Source TypeScript AI Ag |
+| 10 | **camel-ai/camel** | +52★ | C 30 | Python | 2026-12-21 | 🐫 CAMEL: The first and the best multi-agent framework. Finding the Sca |
 
 ### C 综合活跃（近 30 天）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **mastra-ai/mastra** | 1509c/69p/23a (bot 31/100) ⚠截断 | C 40 | TypeScript | 2026-09-26 | Mastra is the modern TypeScript framework for AI-powered applications  |
-| 2 | **pydantic/pydantic-ai** | 576c/95p/20a (bot 5/100) ⚠截断 | C 43 | Python | 2026-09-26 | How Python does AI. Agents, realtime voice, image generation, embeddin |
-| 3 | **Significant-Gravitas/AutoGPT** | 415c/93p/11a (bot 7/100) ⚠截断 | B 63 | Python | 2026-09-26 | AutoGPT is the vision of accessible AI for everyone, to use and to bui |
-| 4 | **langchain-ai/langchain** | 190c/91p/37a (bot 9/100) ⚠截断 | B 51 | Python | 2026-09-25 | The agent engineering platform. |
-| 5 | **agno-agi/agno** | 138c/100p/46a ⚠截断 | C 43 | Python | 2026-09-25 | Build, run, and manage agent platforms. |
-| 6 | **crewAIInc/crewAI** | 120c/100p/55a ⚠截断 | C 47 | Python | 2026-09-26 | Framework for orchestrating role-playing, autonomous AI agents. By fos |
-| 7 | **openai/openai-agents-python** | 181c/89p/22a (bot 11/100) ⚠截断 | B 51 | Python | 2026-09-25 | A lightweight, powerful framework for multi-agent workflows |
-| 8 | **microsoft/autogen** | 0c/100p/38a ⚠截断 | C 36 | Python | 2026-04-15 | A programming framework for agentic AI |
-| 9 | **ag2ai/ag2** | 66c/60p/15a (bot 7/67) | C 49 | Python | 2026-09-25 | AG2 (formerly AutoGen): The Open-Source AgentOS.Join us at: https://di |
-| 10 | **langroid/langroid** | 34c/34p/13a | C 38 | Python | 2026-09-23 | Harness LLMs with Multi-Agent Programming |
+| 1 | **pydantic/pydantic-ai** | 2277c/99p/8a (bot 1/100) ⚠截断 | C 45 | Python | 2026-12-24 | How Python does AI. Agents, realtime voice, image generation, embeddin |
+| 2 | **mastra-ai/mastra** | 1918c/77p/5a (bot 23/100) ⚠截断 | C 41 | TypeScript | 2026-12-24 | Mastra is the modern TypeScript framework for AI-powered applications  |
+| 3 | **Significant-Gravitas/AutoGPT** | 717c/82p/7a (bot 18/100) ⚠截断 | B 62 | Python | 2026-12-24 | AutoGPT gives you a team of AI experts for research, content, sales, a |
+| 4 | **openai/openai-agents-python** | 395c/91p/3a (bot 9/100) ⚠截断 | B 52 | Python | 2026-12-24 | A lightweight, powerful framework for multi-agent workflows |
+| 5 | **langchain-ai/langchain** | 167c/94p/48a (bot 6/100) ⚠截断 | B 51 | Python | 2026-12-24 | The agent engineering platform. |
+| 6 | **agno-agi/agno** | 229c/100p/30a ⚠截断 | C 42 | Python | 2026-12-24 | The proactive agent platform |
+| 7 | **crewAIInc/crewAI** | 210c/100p/25a ⚠截断 | C 46 | Python | 2026-12-24 | Framework for orchestrating role-playing, autonomous AI agents. By fos |
+| 8 | **ag2ai/ag2** | 86c/95p/41a (bot 5/100) ⚠截断 | B 52 | Python | 2026-12-23 | AG2 (formerly AutoGen): The Open-Source AgentOS.Join us at: https://di |
+| 9 | **camel-ai/camel** | 8c/54p/27a | C 30 | Python | 2026-12-21 | 🐫 CAMEL: The first and the best multi-agent framework. Finding the Sca |
+| 10 | **VoltAgent/voltagent** | 8c/46p/37a | D 29 | TypeScript | 2026-12-21 | AI Agent Engineering Platform built on an Open Source TypeScript AI Ag |
 
 ### A 累计星数
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **Significant-Gravitas/AutoGPT** | 187,564★ | B 63 | Python | 2026-09-26 | AutoGPT is the vision of accessible AI for everyone, to use and to bui |
-| 2 | **langchain-ai/langchain** | 147,077★ | B 51 | Python | 2026-09-25 | The agent engineering platform. |
-| 3 | **FoundationAgents/MetaGPT** | 70,617★ | C 36 | Python | 2026-01-21 | 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natura |
-| 4 | **microsoft/autogen** | 61,171★ | C 36 | Python | 2026-04-15 | A programming framework for agentic AI |
-| 5 | **crewAIInc/crewAI** | 59,038★ | C 47 | Python | 2026-09-26 | Framework for orchestrating role-playing, autonomous AI agents. By fos |
-| 6 | **agno-agi/agno** | 42,344★ | C 43 | Python | 2026-09-25 | Build, run, and manage agent platforms. |
-| 7 | **openai/openai-agents-python** | 29,703★ | B 51 | Python | 2026-09-25 | A lightweight, powerful framework for multi-agent workflows |
-| 8 | **mastra-ai/mastra** | 28,338★ | C 40 | TypeScript | 2026-09-26 | Mastra is the modern TypeScript framework for AI-powered applications  |
-| 9 | **microsoft/JARVIS** | 25,335★ | D 13 | Python | 2025-07-29 | JARVIS, a system to connect LLMs with ML community. Paper: https://arx |
-| 10 | **yoheinakajima/babyagi** | 22,363★ | C 34 | Python | 2026-01-31 |  |
+| 1 | **Significant-Gravitas/AutoGPT** | 188,716★ | B 62 | Python | 2026-12-24 | AutoGPT gives you a team of AI experts for research, content, sales, a |
+| 2 | **langchain-ai/langchain** | 151,158★ | B 51 | Python | 2026-12-24 | The agent engineering platform. |
+| 3 | **FoundationAgents/MetaGPT** | 71,853★ | C 36 | Python | 2026-01-21 | 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natura |
+| 4 | **crewAIInc/crewAI** | 62,225★ | C 46 | Python | 2026-12-24 | Framework for orchestrating role-playing, autonomous AI agents. By fos |
+| 5 | **agno-agi/agno** | 43,617★ | C 42 | Python | 2026-12-24 | The proactive agent platform |
+| 6 | **openai/openai-agents-python** | 31,535★ | B 52 | Python | 2026-12-24 | A lightweight, powerful framework for multi-agent workflows |
+| 7 | **mastra-ai/mastra** | 30,368★ | C 41 | TypeScript | 2026-12-24 | Mastra is the modern TypeScript framework for AI-powered applications  |
+| 8 | **microsoft/JARVIS** | 25,981★ | D 13 | Python | 2025-07-29 | JARVIS, a system to connect LLMs with ML community. Paper: https://arx |
+| 9 | **yoheinakajima/babyagi** | 22,363★ | C 34 | Python | 2026-01-31 |  |
+| 10 | **pydantic/pydantic-ai** | 21,918★ | C 45 | Python | 2026-12-24 | How Python does AI. Agents, realtime voice, image generation, embeddin |
 
 ## MCP 服务 · MCP Servers
 
-*分类清单 20 个成熟项目 ｜ D 榜另有 120 个建仓 <12月的新仓库（GitHub Search 发现）*
+*分类清单 20 个成熟项目 ｜ D 榜另有 127 个建仓 <12月的新仓库（GitHub Search 发现）*
 
 ### ⭐ D 新秀榜（默认，建仓 <12月）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **affaan-m/ECC** | 267,641★ · 251d | C 44 | JavaScript | 2026-09-24 | The agent harness performance optimization system. Skills, instincts,  |
-| 2 | **Graphify-Labs/graphify** | 121,509★ · 176d | C 33 | Python | 2026-09-25 | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into |
-| 3 | **Panniantong/Agent-Reach** | 85,494★ · 214d | D 22 | Python | 2026-09-15 | Give your AI agent eyes to see the entire internet. Read & search Twit |
-| 4 | **MemPalace/mempalace** | 59,283★ · 174d | C 34 | Python | 2026-09-25 | The best-benchmarked open-source AI memory system. And it's free. |
-| 5 | **koala73/worldmonitor** | 87,397★ · 261d | C 37 | TypeScript | 2026-09-26 | Real-time global intelligence dashboard. AI-powered news aggregation,  |
-| 6 | **diegosouzapw/OmniRoute** | 70,298★ · 225d | C 37 | TypeScript | 2026-09-25 | Never stop coding. Free MIT AI gateway: one endpoint, 359 providers (1 |
-| 7 | **rohitg00/ai-engineering-from-scratch** | 57,771★ · 192d | C 43 | Python | 2026-09-26 | Learn it. Build it. Ship it for others. |
-| 8 | **headroomlabs-ai/headroom** | 73,831★ · 262d | C 33 | Python | 2026-09-25 | Compress tool outputs, logs, files, and RAG chunks before they reach t |
-| 9 | **heygen-com/hyperframes** | 53,134★ · 200d | C 38 | TypeScript | 2026-09-26 | Write HTML. Render video. Built for agents. |
-| 10 | **XiaoDuoYa/codex-with-chatgpt** | 6,680★ · 29d | C 37 ⚠关注比异常 | TypeScript | 2026-09-13 | ChatGPT thinks. Codex works. Use ChatGPT as the planning brain while k |
+| 1 | **walidboulanouar/freefall** | 42,666★ · 10d | C 35 | Python | 2026-12-24 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voi |
+| 2 | **morluto/rea** | 509,894★ · 255d | B 61 | TypeScript | 2026-12-24 | Reverse engineer anything, Reimagine everything. RE anything from app  |
+| 3 | **wrong-nebula/sculta** | 37,516★ · 23d | C 36 | Rust | 2026-12-24 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent al |
+| 4 | **affaan-m/ECC** | 328,093★ · 341d | C 36 | JavaScript | 2026-12-23 | The agent harness performance optimization system. Skills, instincts,  |
+| 5 | **BaaRai/ARTEX** | 51,634★ · 78d | B 57 | Go | 2026-12-24 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-ag |
+| 6 | **Graphify-Labs/graphify** | 164,670★ · 266d | C 33 | Python | 2026-12-23 | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into |
+| 7 | **erkamyaman/rust-anything** | 18,278★ · 39d | C 38 | Rust | 2026-12-24 | Rewrite your app in Rust, piece by piece, checked against the original |
+| 8 | **paperclipai/paperclip** | 124,166★ · 298d | C 37 | TypeScript | 2026-12-24 | The open-source app everyone uses to manage agents at work |
+| 9 | **Panniantong/Agent-Reach** | 123,427★ · 304d | C 30 | Python | 2026-12-24 | Give your AI agent eyes to see the entire internet. Read & search Twit |
+| 10 | **gary23w/f-ck_data_brokers** | 11,707★ · 29d | D 26 ⚠新仓无发版 | Python | 2026-12-24 | f*ck_data_brokers.py is a free, open-source Python script that sends o |
 
 ### E 近 7 天爆发榜（爆发度 = 7天新增 ÷ 7天前总星数）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **github/github-mcp-server** | +524★/7d · 爆发 1.60% | C 47 | Go | 2026-09-25 | GitHub's official MCP Server |
-| 2 | **mcp-use/mcp-use** | +148★/7d · 爆发 1.41% | C 46 | TypeScript | 2026-09-25 | The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & |
-| 3 | **upstash/context7** | +717★/7d · 爆发 1.16% | C 33 | TypeScript | 2026-09-26 | Context7 Platform -- Up-to-date code documentation for LLMs and AI cod |
-| 4 | **hangwin/mcp-chrome** | +112★/7d · 爆发 0.91% | D 15 | TypeScript | 2026-01-06 | Chrome MCP Server is a Chrome extension-based Model Context Protocol ( |
-| 5 | **supabase-community/supabase-mcp** | +23★/7d · 爆发 0.79% | C 37 | TypeScript | 2026-09-26 | Connect Supabase to your AI assistants |
-| 6 | **LaurieWired/GhidraMCP** | +79★/7d · 爆发 0.78% | D 20 | Java | 2025-06-23 | MCP Server for Ghidra |
-| 7 | **modelcontextprotocol/inspector** | +83★/7d · 爆发 0.76% | C 47 | TypeScript | 2026-09-26 | Visual testing tool for MCP servers |
-| 8 | **executeautomation/mcp-playwright** | +36★/7d · 爆发 0.64% | D 26 | TypeScript | 2025-12-13 | Playwright Model Context Protocol Server - Tool to automate Browsers a |
-| 9 | **microsoft/playwright-mcp** | +230★/7d · 爆发 0.62% | C 39 | TypeScript | 2026-09-25 | Playwright MCP server |
-| 10 | **modelcontextprotocol/servers** | +515★/7d · 爆发 0.57% | C 35 | TypeScript | 2026-09-22 | Model Context Protocol Servers |
+| 1 | **anthropics/anthropic-quickstarts** | +392★/7d · 爆发 1.75% | D 29 | Python | 2026-12-21 | A collection of projects designed to help developers quickly get start |
+| 2 | **hangwin/mcp-chrome** | +122★/7d · 爆发 0.98% | D 15 | TypeScript | 2026-01-06 | Chrome MCP Server is a Chrome extension-based Model Context Protocol ( |
+| 3 | **PrefectHQ/fastmcp** | +265★/7d · 爆发 0.92% | C 40 | Python | 2026-12-24 | 🚀 The fast, Pythonic way to build MCP servers and clients. |
+| 4 | **BeehiveInnovations/pal-mcp-server** | +103★/7d · 爆发 0.87% | D 23 | Python | 2026-11-23 | The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / O |
+| 5 | **supabase-community/supabase-mcp** | +25★/7d · 爆发 0.82% | C 42 | TypeScript | 2026-12-24 | Connect Supabase to your AI assistants |
+| 6 | **awslabs/mcp** | +66★/7d · 爆发 0.66% | B 52 | Python | 2026-12-24 | Open source MCP Servers for AWS |
+| 7 | **GLips/Figma-Context-MCP** | +107★/7d · 爆发 0.65% | C 31 | TypeScript | 2026-12-20 | MCP server to provide Figma layout information to AI coding agents lik |
+| 8 | **tavily-ai/tavily-mcp** | +15★/7d · 爆发 0.59% | D 24 | TypeScript | 2026-12-24 | Production ready MCP server with real-time search, extract, map & craw |
+| 9 | **microsoft/playwright-mcp** | +219★/7d · 爆发 0.53% | C 36 | TypeScript | 2026-12-23 | Playwright MCP server |
+| 10 | **modelcontextprotocol/inspector** | +61★/7d · 爆发 0.53% | C 47 | TypeScript | 2026-12-24 | Deterministic testing tools for MCP servers |
 
 ### B 近 30 天增长（30 天新增 ★）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **upstash/context7** | +717★ | C 33 | TypeScript | 2026-09-26 | Context7 Platform -- Up-to-date code documentation for LLMs and AI cod |
-| 2 | **github/github-mcp-server** | +524★ | C 47 | Go | 2026-09-25 | GitHub's official MCP Server |
-| 3 | **modelcontextprotocol/servers** | +515★ | C 35 | TypeScript | 2026-09-22 | Model Context Protocol Servers |
-| 4 | **microsoft/playwright-mcp** | +230★ | C 39 | TypeScript | 2026-09-25 | Playwright MCP server |
-| 5 | **mcp-use/mcp-use** | +148★ | C 46 | TypeScript | 2026-09-25 | The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & |
-| 6 | **hangwin/mcp-chrome** | +112★ | D 15 | TypeScript | 2026-01-06 | Chrome MCP Server is a Chrome extension-based Model Context Protocol ( |
-| 7 | **activepieces/activepieces** | +84★ | C 50 | TypeScript | 2026-09-26 | AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI a |
-| 8 | **modelcontextprotocol/inspector** | +83★ | C 47 | TypeScript | 2026-09-26 | Visual testing tool for MCP servers |
-| 9 | **LaurieWired/GhidraMCP** | +79★ | D 20 | Java | 2025-06-23 | MCP Server for Ghidra |
-| 10 | **GLips/Figma-Context-MCP** | +54★ | D 27 | TypeScript | 2026-09-18 | MCP server to provide Figma layout information to AI coding agents lik |
+| 1 | **anthropics/anthropic-quickstarts** | +392★ | D 29 | Python | 2026-12-21 | A collection of projects designed to help developers quickly get start |
+| 2 | **upstash/context7** | +348★ | C 33 | TypeScript | 2026-12-24 | Context7 Platform -- Up-to-date docs for AI agents |
+| 3 | **PrefectHQ/fastmcp** | +265★ | C 40 | Python | 2026-12-24 | 🚀 The fast, Pythonic way to build MCP servers and clients. |
+| 4 | **modelcontextprotocol/servers** | +229★ | C 46 | TypeScript | 2026-12-21 | Model Context Protocol Reference Servers |
+| 5 | **microsoft/playwright-mcp** | +219★ | C 36 | TypeScript | 2026-12-23 | Playwright MCP server |
+| 6 | **github/github-mcp-server** | +166★ | C 43 | Go | 2026-12-24 | GitHub's official MCP Server |
+| 7 | **hangwin/mcp-chrome** | +122★ | D 15 | TypeScript | 2026-01-06 | Chrome MCP Server is a Chrome extension-based Model Context Protocol ( |
+| 8 | **activepieces/activepieces** | +110★ | B 51 | TypeScript | 2026-12-24 | AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI a |
+| 9 | **GLips/Figma-Context-MCP** | +107★ | C 31 | TypeScript | 2026-12-20 | MCP server to provide Figma layout information to AI coding agents lik |
+| 10 | **BeehiveInnovations/pal-mcp-server** | +103★ | D 23 | Python | 2026-11-23 | The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / O |
 
 ### C 综合活跃（近 30 天）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **modelcontextprotocol/inspector** | 713c/100p/3a ⚠截断 | C 47 | TypeScript | 2026-09-26 | Visual testing tool for MCP servers |
-| 2 | **activepieces/activepieces** | 358c/95p/26a (bot 5/100) ⚠截断 | C 50 | TypeScript | 2026-09-26 | AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI a |
-| 3 | **mcp-use/mcp-use** | 59c/94p/22a (bot 6/100) ⚠截断 | C 46 | TypeScript | 2026-09-25 | The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & |
-| 4 | **PrefectHQ/fastmcp** | 127c/90p/29a (bot 10/100) ⚠截断 | C 36 | Python | 2026-09-26 | 🚀 The fast, Pythonic way to build MCP servers and clients. |
-| 5 | **googleapis/genai-toolbox** | 99c/91p/27a (bot 9/100) ⚠截断 | C 38 | Go | 2026-09-26 | MCP Toolbox for Databases is an open source MCP server for databases. |
-| 6 | **modelcontextprotocol/servers** | 28c/98p/62a | C 35 | TypeScript | 2026-09-22 | Model Context Protocol Servers |
-| 7 | **awslabs/mcp** | 53c/78p/52a (bot 22/100) ⚠截断 | C 49 | Python | 2026-09-25 | Open source MCP Servers for AWS |
-| 8 | **upstash/context7** | 49c/64p/13a (bot 30/94) | C 33 | TypeScript | 2026-09-26 | Context7 Platform -- Up-to-date code documentation for LLMs and AI cod |
-| 9 | **github/github-mcp-server** | 27c/70p/37a (bot 12/82) | C 47 | Go | 2026-09-25 | GitHub's official MCP Server |
-| 10 | **supabase-community/supabase-mcp** | 27c/36p/11a (bot 15/51) | C 37 | TypeScript | 2026-09-26 | Connect Supabase to your AI assistants |
+| 1 | **PrefectHQ/fastmcp** | 698c/96p/30a (bot 4/100) ⚠截断 | C 40 | Python | 2026-12-24 | 🚀 The fast, Pythonic way to build MCP servers and clients. |
+| 2 | **activepieces/activepieces** | 555c/91p/25a (bot 9/100) ⚠截断 | B 51 | TypeScript | 2026-12-24 | AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI a |
+| 3 | **modelcontextprotocol/servers** | 572c/94p/1a (bot 6/100) ⚠截断 | C 46 | TypeScript | 2026-12-21 | Model Context Protocol Reference Servers |
+| 4 | **modelcontextprotocol/inspector** | 480c/100p/1a ⚠截断 | C 47 | TypeScript | 2026-12-24 | Deterministic testing tools for MCP servers |
+| 5 | **upstash/context7** | 165c/73p/13a (bot 27/100) ⚠截断 | C 33 | TypeScript | 2026-12-24 | Context7 Platform -- Up-to-date docs for AI agents |
+| 6 | **googleapis/genai-toolbox** | 171c/98p/30a (bot 2/100) ⚠截断 | C 38 | Go | 2026-12-24 | MCP Toolbox for Databases is an open source MCP server for databases. |
+| 7 | **mcp-use/mcp-use** | 19c/87p/30a (bot 13/100) ⚠截断 | C 46 | TypeScript | 2026-12-23 | The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & |
+| 8 | **awslabs/mcp** | 44c/99p/57a (bot 1/100) ⚠截断 | B 52 | Python | 2026-12-24 | Open source MCP Servers for AWS |
+| 9 | **github/github-mcp-server** | 56c/92p/41a (bot 8/100) ⚠截断 | C 43 | Go | 2026-12-24 | GitHub's official MCP Server |
+| 10 | **supabase-community/supabase-mcp** | 77c/74p/37a (bot 26/100) ⚠截断 | C 42 | TypeScript | 2026-12-24 | Connect Supabase to your AI assistants |
 
 ### A 累计星数
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **modelcontextprotocol/servers** | 90,603★ | C 35 | TypeScript | 2026-09-22 | Model Context Protocol Servers |
-| 2 | **upstash/context7** | 62,433★ | C 33 | TypeScript | 2026-09-26 | Context7 Platform -- Up-to-date code documentation for LLMs and AI cod |
-| 3 | **microsoft/playwright-mcp** | 37,576★ | C 39 | TypeScript | 2026-09-25 | Playwright MCP server |
-| 4 | **github/github-mcp-server** | 33,210★ | C 47 | Go | 2026-09-25 | GitHub's official MCP Server |
-| 5 | **PrefectHQ/fastmcp** | 27,901★ | C 36 | Python | 2026-09-26 | 🚀 The fast, Pythonic way to build MCP servers and clients. |
-| 6 | **activepieces/activepieces** | 24,732★ | C 50 | TypeScript | 2026-09-26 | AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI a |
-| 7 | **anthropics/anthropic-quickstarts** | 17,738★ | C 32 | TypeScript | 2026-09-24 | A collection of projects designed to help developers quickly get start |
-| 8 | **googleapis/genai-toolbox** | 16,491★ | C 38 | Go | 2026-09-26 | MCP Toolbox for Databases is an open source MCP server for databases. |
-| 9 | **GLips/Figma-Context-MCP** | 15,915★ | D 27 | TypeScript | 2026-09-18 | MCP server to provide Figma layout information to AI coding agents lik |
-| 10 | **hangwin/mcp-chrome** | 12,453★ | D 15 | TypeScript | 2026-01-06 | Chrome MCP Server is a Chrome extension-based Model Context Protocol ( |
+| 1 | **modelcontextprotocol/servers** | 93,150★ | C 46 | TypeScript | 2026-12-21 | Model Context Protocol Reference Servers |
+| 2 | **upstash/context7** | 66,924★ | C 33 | TypeScript | 2026-12-24 | Context7 Platform -- Up-to-date docs for AI agents |
+| 3 | **microsoft/playwright-mcp** | 41,427★ | C 36 | TypeScript | 2026-12-23 | Playwright MCP server |
+| 4 | **github/github-mcp-server** | 35,520★ | C 43 | Go | 2026-12-24 | GitHub's official MCP Server |
+| 5 | **PrefectHQ/fastmcp** | 29,111★ | C 40 | Python | 2026-12-24 | 🚀 The fast, Pythonic way to build MCP servers and clients. |
+| 6 | **activepieces/activepieces** | 26,288★ | B 51 | TypeScript | 2026-12-24 | AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI a |
+| 7 | **anthropics/anthropic-quickstarts** | 22,830★ | D 29 | Python | 2026-12-21 | A collection of projects designed to help developers quickly get start |
+| 8 | **googleapis/genai-toolbox** | 17,356★ | C 38 | Go | 2026-12-24 | MCP Toolbox for Databases is an open source MCP server for databases. |
+| 9 | **GLips/Figma-Context-MCP** | 16,484★ | C 31 | TypeScript | 2026-12-20 | MCP server to provide Figma layout information to AI coding agents lik |
+| 10 | **hangwin/mcp-chrome** | 12,601★ | D 15 | TypeScript | 2026-01-06 | Chrome MCP Server is a Chrome extension-based Model Context Protocol ( |
 
 ## RAG 框架 · RAG Frameworks
 
-*分类清单 15 个成熟项目 ｜ D 榜另有 65 个建仓 <12月的新仓库（GitHub Search 发现）*
+*分类清单 15 个成熟项目 ｜ D 榜另有 67 个建仓 <12月的新仓库（GitHub Search 发现）*
 
 ### ⭐ D 新秀榜（默认，建仓 <12月）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **Graphify-Labs/graphify** | 121,510★ · 176d | C 33 | Python | 2026-09-25 | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into |
-| 2 | **headroomlabs-ai/headroom** | 73,831★ · 262d | C 33 | Python | 2026-09-25 | Compress tool outputs, logs, files, and RAG chunks before they reach t |
-| 3 | **virgiliojr94/book-to-skill** | 32,473★ · 148d | D 28 | Python | 2026-09-22 | Turn any technical book PDF into a Claude Code skill — ready to study, |
-| 4 | **deeplethe/utopia** | 7,845★ · 50d | B 53 | Rust | 2026-09-26 | World's first open-source enterprise world model. |
-| 5 | **HKUDS/DeepTutor** | 40,312★ · 272d | C 42 | Python | 2026-09-24 | DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. |
-| 6 | **RyanCodrai/turbovec** | 17,244★ · 184d | D 28 | Rust | 2026-09-13 | A vector index built on TurboQuant, written in Rust with Python bindin |
-| 7 | **StarTrail-org/PixelRAG** | 10,096★ · 120d | D 25 | Python | 2026-09-24 | https://arxiv.org/abs/2606.28344. The end of web parsing. The beginnin |
-| 8 | **ConardLi/garden-skills** | 12,625★ · 158d | D 25 | CSS | 2026-07-12 | ConardLi's open-source Skills collection, featuring web design, knowle |
-| 9 | **alibaba/zvec** | 16,005★ · 295d | D 22 | C++ | 2026-09-26 | A lightweight, lightning-fast, in-process vector database |
-| 10 | **SenteLabsAI/OpenExecutive** | 5,303★ · 107d | C 40 | Python | 2026-09-26 | AI-powered virtual executive team — a single coherent executive person |
+| 1 | **Graphify-Labs/graphify** | 164,670★ · 266d | C 33 | Python | 2026-12-23 | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into |
+| 2 | **headroomlabs-ai/headroom** | 82,553★ · 352d | D 29 | Python | 2026-12-24 | Compress tool outputs, logs, files, and RAG chunks before they reach t |
+| 3 | **virgiliojr94/book-to-skill** | 40,852★ · 238d | C 36 | Python | 2026-12-23 | Turn books and documents into structured, on-demand Agent Skills — rea |
+| 4 | **xerj-org/xerj** | 27,994★ · 178d | D 29 | Rust | 2026-12-24 | AI search engine and MCP server for bots and agents. One Rust binary i |
+| 5 | **gogoymh/ontology-anything** | 1,870★ · 19d | D 26 | Rust | 2026-12-24 | Turn any data (text, PDF, Office, HWP, images, audio, video) into a ve |
+| 6 | **mirabase/mirabase** | 1,460★ · 18d | D 27 | TypeScript | 2026-12-24 | Give your agents precise context. Mirabase is an open-source context s |
+| 7 | **ConardLi/garden-skills** | 17,112★ · 248d | C 34 | JavaScript | 2026-12-13 | ConardLi's open-source Skills collection, featuring web design, knowle |
+| 8 | **daniel-ngo82/qdrant** | 202★ · 3d | D 10 ⚠新仓无发版 | Rust | 2026-12-24 | Stores, indexes and searches high-dimensional vectors with filtering a |
+| 9 | **eko-reddy/vectara** | 201★ · 3d | D 10 ⚠新仓无发版 | Rust | 2026-12-24 | For developers building RAG applications, Vectara is the API platform  |
+| 10 | **RyanCodrai/turbovec** | 17,600★ · 274d | D 27 | Rust | 2026-10-07 | A vector index built on TurboQuant, written in Rust with Python bindin |
 
 ### E 近 7 天爆发榜（爆发度 = 7天新增 ÷ 7天前总星数）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **infiniflow/ragflow** | +458★/7d · 爆发 0.50% | C 41 | Go | 2026-09-26 | RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG)  |
-| 2 | **OSU-NLP-Group/HippoRAG** | +19★/7d · 爆发 0.47% | C 31 | Python | 2026-09-03 | [NeurIPS'24] HippoRAG is a novel RAG framework inspired by human long- |
-| 3 | **langgenius/dify** | +723★/7d · 爆发 0.46% | C 43 | TypeScript | 2026-09-26 | Build Agentic workflows, RAG pipelines, with rich AI model and tool su |
-| 4 | **Mintplex-Labs/anything-llm** | +286★/7d · 爆发 0.43% | C 38 | JavaScript | 2026-09-26 | Stop renting your intelligence. Own it with AnythingLLM. Everything yo |
-| 5 | **langchain-ai/langchain** | +444★/7d · 爆发 0.30% | B 51 | Python | 2026-09-25 | The agent engineering platform. |
-| 6 | **deepset-ai/haystack** | +58★/7d · 爆发 0.22% | C 44 | Python | 2026-09-25 | Open-source AI orchestration framework for building context-engineered |
+| 1 | **HKUDS/RAG-Anything** | +149★/7d · 爆发 0.58% | D 26 | Python | 2026-12-23 | "RAG-Anything: All-in-One RAG Framework" |
+| 2 | **Mintplex-Labs/anything-llm** | +229★/7d · 爆发 0.33% | C 35 | JavaScript | 2026-12-24 | Stop renting your intelligence. Own it with AnythingLLM. Everything yo |
+| 3 | **infiniflow/ragflow** | +302★/7d · 爆发 0.32% | C 39 | Go | 2026-12-24 | RAGFlow is an agent-native database: a Retrieval-Augmented Generation  |
+| 4 | **langgenius/dify** | +486★/7d · 爆发 0.30% | C 46 | Python | 2026-12-24 | Build Agentic workflows, RAG pipelines, with rich AI model and tool su |
+| 5 | **run-llama/llama_index** | +132★/7d · 爆发 0.25% | C 40 | Python | 2026-12-22 | LlamaIndex is the document processing platform for AI |
+| 6 | **langchain-ai/langchain** | +311★/7d · 爆发 0.21% | B 51 | Python | 2026-12-24 | The agent engineering platform. |
+| 7 | **deepset-ai/haystack** | +41★/7d · 爆发 0.15% | C 43 | Python | 2026-12-24 | Open-source AI orchestration framework for building context-engineered |
 
 ### B 近 30 天增长（30 天新增 ★）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **langgenius/dify** | +723★ | C 43 | TypeScript | 2026-09-26 | Build Agentic workflows, RAG pipelines, with rich AI model and tool su |
-| 2 | **infiniflow/ragflow** | +458★ | C 41 | Go | 2026-09-26 | RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG)  |
-| 3 | **langchain-ai/langchain** | +444★ | B 51 | Python | 2026-09-25 | The agent engineering platform. |
-| 4 | **Mintplex-Labs/anything-llm** | +286★ | C 38 | JavaScript | 2026-09-26 | Stop renting your intelligence. Own it with AnythingLLM. Everything yo |
-| 5 | **deepset-ai/haystack** | +58★ | C 44 | Python | 2026-09-25 | Open-source AI orchestration framework for building context-engineered |
-| 6 | **OSU-NLP-Group/HippoRAG** | +19★ | C 31 | Python | 2026-09-03 | [NeurIPS'24] HippoRAG is a novel RAG framework inspired by human long- |
-| 7 | **ragapp/ragapp** | +1★ | D 23 | TypeScript | 2025-01-22 | The easiest way to use Agentic RAG in any enterprise |
+| 1 | **langgenius/dify** | +486★ | C 46 | Python | 2026-12-24 | Build Agentic workflows, RAG pipelines, with rich AI model and tool su |
+| 2 | **langchain-ai/langchain** | +311★ | B 51 | Python | 2026-12-24 | The agent engineering platform. |
+| 3 | **infiniflow/ragflow** | +302★ | C 39 | Go | 2026-12-24 | RAGFlow is an agent-native database: a Retrieval-Augmented Generation  |
+| 4 | **Mintplex-Labs/anything-llm** | +229★ | C 35 | JavaScript | 2026-12-24 | Stop renting your intelligence. Own it with AnythingLLM. Everything yo |
+| 5 | **HKUDS/RAG-Anything** | +149★ | D 26 | Python | 2026-12-23 | "RAG-Anything: All-in-One RAG Framework" |
+| 6 | **run-llama/llama_index** | +132★ | C 40 | Python | 2026-12-22 | LlamaIndex is the document processing platform for AI |
+| 7 | **deepset-ai/haystack** | +41★ | C 43 | Python | 2026-12-24 | Open-source AI orchestration framework for building context-engineered |
+| 8 | **OSU-NLP-Group/HippoRAG** | +13★ | C 31 | Python | 2026-10-06 | [NeurIPS'24] HippoRAG is a novel RAG framework inspired by human long- |
 
 ### C 综合活跃（近 30 天）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **infiniflow/ragflow** | 961c/100p/37a ⚠截断 | C 41 | Go | 2026-09-26 | RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG)  |
-| 2 | **langgenius/dify** | 754c/99p/32a (bot 1/100) ⚠截断 | C 43 | TypeScript | 2026-09-26 | Build Agentic workflows, RAG pipelines, with rich AI model and tool su |
-| 3 | **langchain-ai/langchain** | 190c/91p/37a (bot 9/100) ⚠截断 | B 51 | Python | 2026-09-25 | The agent engineering platform. |
-| 4 | **deepset-ai/haystack** | 257c/89p/40a (bot 11/100) ⚠截断 | C 44 | Python | 2026-09-25 | Open-source AI orchestration framework for building context-engineered |
-| 5 | **Mintplex-Labs/anything-llm** | 122c/100p/34a ⚠截断 | C 38 | JavaScript | 2026-09-26 | Stop renting your intelligence. Own it with AnythingLLM. Everything yo |
-| 6 | **run-llama/llama_index** | 45c/94p/55a (bot 6/100) ⚠截断 | C 43 | Python | 2026-09-25 | LlamaIndex is the document processing platform for AI |
-| 7 | **HKUDS/RAG-Anything** | 18c/23p/9a | D 28 | Python | 2026-09-15 | "RAG-Anything: All-in-One RAG Framework" |
-| 8 | **OSU-NLP-Group/HippoRAG** | 5c/3p/3a | C 31 | Python | 2026-09-03 | [NeurIPS'24] HippoRAG is a novel RAG framework inspired by human long- |
-| 9 | **gomate-community/TrustRAG** | 0c/2p/2a | D 29 | Python | 2026-01-07 | TrustRAG：The RAG Framework within Reliable input,Trusted output |
-| 10 | **ragapp/ragapp** | 0c/1p/1a | D 23 | TypeScript | 2025-01-22 | The easiest way to use Agentic RAG in any enterprise |
+| 1 | **langgenius/dify** | 1190c/98p/15a (bot 2/100) ⚠截断 | C 46 | Python | 2026-12-24 | Build Agentic workflows, RAG pipelines, with rich AI model and tool su |
+| 2 | **infiniflow/ragflow** | 837c/100p/55a ⚠截断 | C 39 | Go | 2026-12-24 | RAGFlow is an agent-native database: a Retrieval-Augmented Generation  |
+| 3 | **langchain-ai/langchain** | 167c/94p/48a (bot 6/100) ⚠截断 | B 51 | Python | 2026-12-24 | The agent engineering platform. |
+| 4 | **deepset-ai/haystack** | 278c/92p/64a (bot 8/100) ⚠截断 | C 43 | Python | 2026-12-24 | Open-source AI orchestration framework for building context-engineered |
+| 5 | **Mintplex-Labs/anything-llm** | 196c/100p/35a ⚠截断 | C 35 | JavaScript | 2026-12-24 | Stop renting your intelligence. Own it with AnythingLLM. Everything yo |
+| 6 | **run-llama/llama_index** | 74c/96p/65a (bot 4/100) ⚠截断 | C 40 | Python | 2026-12-22 | LlamaIndex is the document processing platform for AI |
+| 7 | **HKUDS/RAG-Anything** | 70c/76p/28a | D 26 | Python | 2026-12-23 | "RAG-Anything: All-in-One RAG Framework" |
+| 8 | **gomate-community/TrustRAG** | 12c/6p/6a | D 29 | Python | 2026-12-07 | TrustRAG：The RAG Framework within Reliable input,Trusted output |
+| 9 | **OSU-NLP-Group/HippoRAG** | 0c/1p/1a | C 31 | Python | 2026-10-06 | [NeurIPS'24] HippoRAG is a novel RAG framework inspired by human long- |
+| 10 | **llm-tools/embedJs** | 0c/1p/1a | C 34 | TypeScript | 2026-06-26 | A NodeJS RAG framework to easily work with LLMs and embeddings |
 
 ### A 累计星数
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **langgenius/dify** | 157,238★ | C 43 | TypeScript | 2026-09-26 | Build Agentic workflows, RAG pipelines, with rich AI model and tool su |
-| 2 | **langchain-ai/langchain** | 147,077★ | B 51 | Python | 2026-09-25 | The agent engineering platform. |
-| 3 | **infiniflow/ragflow** | 91,314★ | C 41 | Go | 2026-09-26 | RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG)  |
-| 4 | **Mintplex-Labs/anything-llm** | 66,479★ | C 38 | JavaScript | 2026-09-26 | Stop renting your intelligence. Own it with AnythingLLM. Everything yo |
-| 5 | **run-llama/llama_index** | 52,321★ | C 43 | Python | 2026-09-25 | LlamaIndex is the document processing platform for AI |
-| 6 | **deepset-ai/haystack** | 26,605★ | C 44 | Python | 2026-09-25 | Open-source AI orchestration framework for building context-engineered |
-| 7 | **HKUDS/RAG-Anything** | 23,423★ | D 28 | Python | 2026-09-15 | "RAG-Anything: All-in-One RAG Framework" |
-| 8 | **ragapp/ragapp** | 4,441★ | D 23 | TypeScript | 2025-01-22 | The easiest way to use Agentic RAG in any enterprise |
-| 9 | **OSU-NLP-Group/HippoRAG** | 4,024★ | C 31 | Python | 2026-09-03 | [NeurIPS'24] HippoRAG is a novel RAG framework inspired by human long- |
-| 10 | **gomate-community/TrustRAG** | 1,279★ | D 29 | Python | 2026-01-07 | TrustRAG：The RAG Framework within Reliable input,Trusted output |
+| 1 | **langgenius/dify** | 163,670★ | C 46 | Python | 2026-12-24 | Build Agentic workflows, RAG pipelines, with rich AI model and tool su |
+| 2 | **langchain-ai/langchain** | 151,158★ | B 51 | Python | 2026-12-24 | The agent engineering platform. |
+| 3 | **infiniflow/ragflow** | 95,859★ | C 39 | Go | 2026-12-24 | RAGFlow is an agent-native database: a Retrieval-Augmented Generation  |
+| 4 | **Mintplex-Labs/anything-llm** | 69,580★ | C 35 | JavaScript | 2026-12-24 | Stop renting your intelligence. Own it with AnythingLLM. Everything yo |
+| 5 | **run-llama/llama_index** | 53,379★ | C 40 | Python | 2026-12-22 | LlamaIndex is the document processing platform for AI |
+| 6 | **deepset-ai/haystack** | 27,325★ | C 43 | Python | 2026-12-24 | Open-source AI orchestration framework for building context-engineered |
+| 7 | **HKUDS/RAG-Anything** | 25,832★ | D 26 | Python | 2026-12-23 | "RAG-Anything: All-in-One RAG Framework" |
+| 8 | **OSU-NLP-Group/HippoRAG** | 4,206★ | C 31 | Python | 2026-10-06 | [NeurIPS'24] HippoRAG is a novel RAG framework inspired by human long- |
+| 9 | **gomate-community/TrustRAG** | 1,287★ | D 29 | Python | 2026-12-07 | TrustRAG：The RAG Framework within Reliable input,Trusted output |
+| 10 | **SensAI-PT/RAGMeUp** | 681★ | C 38 | Python | 2026-09-12 | Generic rag framework to apply the power of LLMs on any given dataset |
 
 ## LLM 推理引擎 · LLM Inference Engines
 
-*分类清单 15 个成熟项目 ｜ D 榜另有 48 个建仓 <12月的新仓库（GitHub Search 发现）*
+*分类清单 15 个成熟项目 ｜ D 榜另有 76 个建仓 <12月的新仓库（GitHub Search 发现）*
 
 ### ⭐ D 新秀榜（默认，建仓 <12月）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **pallavi-shekhar/ai-engineering-interview-questions-company-wise** | 1,253★ · 7d | D 29 ⚠新仓无发版 | Markdown | 2026-09-19 | Your Cheat Sheet For AI Engineering Interviews at Top AI Companies - Q |
-| 2 | **FareedKhan-dev/kimi-k3-in-c** | 8,663★ · 56d | C 37 ⚠新仓无发版 | C | 2026-09-22 | A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in |
-| 3 | **bojieli/ai-infra-book** | 5,320★ · 35d | C 37 | Python | 2026-09-26 | 《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推理与训练系统设计。含 |
-| 4 | **incoai/splash** | 826★ · 8d | C 35 | Python | 2026-09-25 | A local inference engine for Apple silicon, built around the model. |
-| 5 | **drumih/turbo-fieldfare** | 6,824★ · 71d | D 29 | Swift | 2026-09-22 | Gemma 4 26B-A4B inference in ~2 GB of RAM on any M-series MacBook |
-| 6 | **datawhalechina/zero-to-sglang** | 1,292★ · 30d | D 12 ⚠新仓无发版 | Python | 2026-09-20 | Official SGLang x Datawhale course on LLM inference: understand infere |
-| 7 | **syv-ai/HyperQwen** | 1,701★ · 42d | C 32 ⚠新仓无发版 | Python | 2026-09-23 | Serve large Qwen models fast on the GPUs you actually own. Qwen3.8-27B |
-| 8 | **peonist-ai/halogen-flash-server** | 706★ · 31d | D 29 ⚠新仓无发版 | Shell | 2026-09-26 | The fastest way to run Qwen3.8-Flash-Next on Strix Halo (gfx1151) |
-| 9 | **ARahim3/kaggle-tpu-lab** | 533★ · 26d | D 20 ⚠新仓无发版 | Python | 2026-09-15 | Frontier-class open models on a free Kaggle TPU v5e-8: GLM-5.3-Flash 3 |
-| 10 | **patchy631/time-to-first-token** | 960★ · 55d | D 23 ⚠新仓无发版 | HTML | 2026-08-14 | A 10-week, 30-minutes-a-day roadmap for LLM inference serving and opti |
+| 1 | **Covex-Code/covex-neuron** | 3,443★ · 20d | C 48 ⚠新仓无发版 | Python | 2026-12-24 | Performance-engineered production LLM inference engine and NKI kernel  |
+| 2 | **jesdga95/basalt** | 9,805★ · 80d | C 47 | C++ | 2026-12-24 | Local inference engine optimized for NVIDIA Blackwell |
+| 3 | **FareedKhan-dev/kimi-k3-in-c** | 13,594★ · 146d | C 35 | C | 2026-11-16 | A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in |
+| 4 | **bojieli/ai-infra-book** | 9,029★ · 125d | C 32 | Python | 2026-12-04 | 《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推理与训练系统设计。含 |
+| 5 | **mw00/project-maya** | 4,473★ · 80d | C 44 | C++ | 2026-12-24 | Run 26B-748B open MoE models locally across VRAM, RAM & NVMe on NVIDIA |
+| 6 | **incoai/splash** | 4,927★ · 98d | C 35 | C++ | 2026-12-23 | A local inference engine for Apple silicon, built around the model. |
+| 7 | **sfumato-ai/seppia** | 1,114★ · 23d | C 42 | C++ | 2026-12-24 | Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B, Qwen3.6-35B-A3B |
+| 8 | **opensetlabs/openset-llm** | 1,969★ · 42d | C 46 | Python | 2026-12-09 | Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-co |
+| 9 | **drumih/turbo-fieldfare** | 7,511★ · 161d | D 20 | Swift | 2026-11-24 | Gemma 4 26B-A4B inference in ~2 GB of RAM on any M-series MacBook |
+| 10 | **simplexai-labs/PolyStrata** | 3,133★ · 80d | C 46 | C++ | 2026-12-24 | Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's eng |
 
 ### E 近 7 天爆发榜（爆发度 = 7天新增 ÷ 7天前总星数）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **sgl-project/sglang** | +512★/7d · 爆发 1.43% | B 59 | Python | 2026-09-26 | SGLang is a high-performance serving framework for large language mode |
-| 2 | **vllm-project/vllm** | +557★/7d · 爆发 0.60% | B 58 | Python | 2026-09-26 | A high-throughput and memory-efficient inference and serving engine fo |
-| 3 | **open-webui/open-webui** | +631★/7d · 爆发 0.41% | C 48 | Python | 2026-09-26 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
-| 4 | **nomic-ai/gpt4all** | +304★/7d · 爆发 0.39% | D 26 | C++ | 2025-05-27 | GPT4All: Run Local LLMs on Any Device. Open-source and available for c |
-| 5 | **ggml-org/llama.cpp** | +499★/7d · 爆发 0.39% | B 53 | C++ | 2026-09-26 | LLM inference in C/C++ |
-| 6 | **Mozilla-Ocho/llamafile** | +100★/7d · 爆发 0.39% | D 22 | C++ | 2026-09-25 | Distribute and run LLMs with a single file. |
-| 7 | **jmorganca/ollama-js** | +16★/7d · 爆发 0.37% | D 23 | TypeScript | 2026-02-18 | Ollama JavaScript library |
-| 8 | **mlc-ai/web-llm** | +66★/7d · 爆发 0.35% | D 24 | TypeScript | 2026-09-15 | High-performance In-browser LLM Inference Engine |
-| 9 | **ollama/ollama** | +559★/7d · 爆发 0.31% | C 36 | Go | 2026-09-25 | Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, G |
-| 10 | **mudler/LocalAI** | +146★/7d · 爆发 0.30% | C 32 | Go | 2026-09-26 | LocalAI is the open-source AI engine. Run any model - LLMs, vision, vo |
+| 1 | **sgl-project/sglang** | +245★/7d · 爆发 0.61% | B 59 | Python | 2026-12-24 | SGLang is a high-performance serving framework for large language mode |
+| 2 | **ggml-org/llama.cpp** | +803★/7d · 爆发 0.57% | B 55 | C++ | 2026-12-24 | LLM inference in C/C++ |
+| 3 | **open-webui/open-webui** | +778★/7d · 爆发 0.48% | C 48 | Svelte | 2026-12-24 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
+| 4 | **ollama/ollama** | +720★/7d · 爆发 0.38% | C 37 | Go | 2026-12-24 | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss |
+| 5 | **Mozilla-Ocho/llamafile** | +82★/7d · 爆发 0.30% | D 22 | C++ | 2026-12-21 | Distribute and run LLMs with a single file. |
+| 6 | **vllm-project/vllm** | +298★/7d · 爆发 0.30% | B 55 | Python | 2026-12-24 | A high-throughput and memory-efficient inference and serving engine fo |
+| 7 | **mudler/LocalAI** | +140★/7d · 爆发 0.27% | C 38 | Go | 2026-12-24 | LocalAI is the open-source AI engine. Run any model - LLMs, vision, vo |
+| 8 | **lm-sys/FastChat** | +108★/7d · 爆发 0.27% | D 25 | Python | 2026-05-01 | An open platform for training, serving, and evaluating large language  |
+| 9 | **EricLBuehler/mistral.rs** | +20★/7d · 爆发 0.25% | D 24 | Rust | 2026-12-04 | Fast, flexible LLM inference |
+| 10 | **nomic-ai/gpt4all** | +152★/7d · 爆发 0.20% | D 26 | C++ | 2025-05-27 | GPT4All: Run Local LLMs on Any Device. Open-source and available for c |
 
 ### B 近 30 天增长（30 天新增 ★）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **open-webui/open-webui** | +631★ | C 48 | Python | 2026-09-26 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
-| 2 | **ollama/ollama** | +559★ | C 36 | Go | 2026-09-25 | Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, G |
-| 3 | **vllm-project/vllm** | +557★ | B 58 | Python | 2026-09-26 | A high-throughput and memory-efficient inference and serving engine fo |
-| 4 | **sgl-project/sglang** | +512★ | B 59 | Python | 2026-09-26 | SGLang is a high-performance serving framework for large language mode |
-| 5 | **ggml-org/llama.cpp** | +499★ | B 53 | C++ | 2026-09-26 | LLM inference in C/C++ |
-| 6 | **nomic-ai/gpt4all** | +304★ | D 26 | C++ | 2025-05-27 | GPT4All: Run Local LLMs on Any Device. Open-source and available for c |
-| 7 | **mudler/LocalAI** | +146★ | C 32 | Go | 2026-09-26 | LocalAI is the open-source AI engine. Run any model - LLMs, vision, vo |
-| 8 | **Mozilla-Ocho/llamafile** | +100★ | D 22 | C++ | 2026-09-25 | Distribute and run LLMs with a single file. |
-| 9 | **mlc-ai/web-llm** | +66★ | D 24 | TypeScript | 2026-09-15 | High-performance In-browser LLM Inference Engine |
-| 10 | **kvcache-ai/ktransformers** | +50★ | D 28 | Python | 2026-09-23 | A Flexible Framework for Experiencing Heterogeneous LLM Inference/Fine |
+| 1 | **ggml-org/llama.cpp** | +803★ | B 55 | C++ | 2026-12-24 | LLM inference in C/C++ |
+| 2 | **open-webui/open-webui** | +778★ | C 48 | Svelte | 2026-12-24 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
+| 3 | **ollama/ollama** | +720★ | C 37 | Go | 2026-12-24 | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss |
+| 4 | **vllm-project/vllm** | +298★ | B 55 | Python | 2026-12-24 | A high-throughput and memory-efficient inference and serving engine fo |
+| 5 | **sgl-project/sglang** | +245★ | B 59 | Python | 2026-12-24 | SGLang is a high-performance serving framework for large language mode |
+| 6 | **nomic-ai/gpt4all** | +152★ | D 26 | C++ | 2025-05-27 | GPT4All: Run Local LLMs on Any Device. Open-source and available for c |
+| 7 | **mudler/LocalAI** | +140★ | C 38 | Go | 2026-12-24 | LocalAI is the open-source AI engine. Run any model - LLMs, vision, vo |
+| 8 | **lm-sys/FastChat** | +108★ | D 25 | Python | 2026-05-01 | An open platform for training, serving, and evaluating large language  |
+| 9 | **Mozilla-Ocho/llamafile** | +82★ | D 22 | C++ | 2026-12-21 | Distribute and run LLMs with a single file. |
+| 10 | **kvcache-ai/ktransformers** | +24★ | D 24 | Python | 2026-12-22 | A Flexible Framework for Experiencing Heterogeneous LLM Inference/Fine |
 
 ### C 综合活跃（近 30 天）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **sgl-project/sglang** | 1674c/100p/61a ⚠截断 | B 59 | Python | 2026-09-26 | SGLang is a high-performance serving framework for large language mode |
-| 2 | **vllm-project/vllm** | 1553c/100p/73a ⚠截断 | B 58 | Python | 2026-09-26 | A high-throughput and memory-efficient inference and serving engine fo |
-| 3 | **ggml-org/llama.cpp** | 557c/100p/67a ⚠截断 | B 53 | C++ | 2026-09-26 | LLM inference in C/C++ |
-| 4 | **open-webui/open-webui** | 435c/100p/9a ⚠截断 | C 48 | Python | 2026-09-26 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
-| 5 | **mudler/LocalAI** | 430c/97p/9a (bot 3/100) ⚠截断 | C 32 | Go | 2026-09-26 | LocalAI is the open-source AI engine. Run any model - LLMs, vision, vo |
-| 6 | **ollama/ollama** | 103c/100p/53a ⚠截断 | C 36 | Go | 2026-09-25 | Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, G |
-| 7 | **EricLBuehler/mistral.rs** | 37c/38p/13a | D 30 | Rust | 2026-09-25 | Fast, flexible LLM inference |
-| 8 | **kvcache-ai/ktransformers** | 27c/32p/7a | D 28 | Python | 2026-09-23 | A Flexible Framework for Experiencing Heterogeneous LLM Inference/Fine |
-| 9 | **mlc-ai/web-llm** | 10c/9p/5a | D 24 | TypeScript | 2026-09-15 | High-performance In-browser LLM Inference Engine |
-| 10 | **Mozilla-Ocho/llamafile** | 8c/7p/2a (bot 1/8) | D 22 | C++ | 2026-09-25 | Distribute and run LLMs with a single file. |
+| 1 | **sgl-project/sglang** | 2700c/100p/69a ⚠截断 | B 59 | Python | 2026-12-24 | SGLang is a high-performance serving framework for large language mode |
+| 2 | **vllm-project/vllm** | 2259c/100p/68a ⚠截断 | B 55 | Python | 2026-12-24 | A high-throughput and memory-efficient inference and serving engine fo |
+| 3 | **mudler/LocalAI** | 2287c/64p/20a (bot 36/100) ⚠截断 | C 38 | Go | 2026-12-24 | LocalAI is the open-source AI engine. Run any model - LLMs, vision, vo |
+| 4 | **ggml-org/llama.cpp** | 986c/100p/82a ⚠截断 | B 55 | C++ | 2026-12-24 | LLM inference in C/C++ |
+| 5 | **open-webui/open-webui** | 1216c/100p/5a ⚠截断 | C 48 | Svelte | 2026-12-24 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
+| 6 | **ollama/ollama** | 185c/100p/71a ⚠截断 | C 37 | Go | 2026-12-24 | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss |
+| 7 | **kvcache-ai/ktransformers** | 24c/77p/26a (bot 1/78) | D 24 | Python | 2026-12-22 | A Flexible Framework for Experiencing Heterogeneous LLM Inference/Fine |
+| 8 | **jmorganca/ollama-js** | 6c/33p/13a | D 24 | TypeScript | 2026-12-21 | Ollama JavaScript library |
+| 9 | **Mozilla-Ocho/llamafile** | 17c/27p/9a | D 22 | C++ | 2026-12-21 | Distribute and run LLMs with a single file. |
+| 10 | **EricLBuehler/mistral.rs** | 1c/28p/16a | D 24 | Rust | 2026-12-04 | Fast, flexible LLM inference |
 
 ### A 累计星数
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **ollama/ollama** | 181,744★ | C 36 | Go | 2026-09-25 | Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, G |
-| 2 | **open-webui/open-webui** | 153,211★ | C 48 | Python | 2026-09-26 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
-| 3 | **ggml-org/llama.cpp** | 129,545★ | B 53 | C++ | 2026-09-26 | LLM inference in C/C++ |
-| 4 | **vllm-project/vllm** | 92,699★ | B 58 | Python | 2026-09-26 | A high-throughput and memory-efficient inference and serving engine fo |
-| 5 | **nomic-ai/gpt4all** | 77,381★ | D 26 | C++ | 2025-05-27 | GPT4All: Run Local LLMs on Any Device. Open-source and available for c |
-| 6 | **mudler/LocalAI** | 49,270★ | C 32 | Go | 2026-09-26 | LocalAI is the open-source AI engine. Run any model - LLMs, vision, vo |
-| 7 | **oobabooga/text-generation-webui** | 47,716★ | C 31 | Python | 2026-08-17 | Open-source desktop app for local LLMs. Text, vision, tool-calling, Op |
-| 8 | **lm-sys/FastChat** | 39,552★ | D 25 | Python | 2026-05-01 | An open platform for training, serving, and evaluating large language  |
-| 9 | **sgl-project/sglang** | 36,441★ | B 59 | Python | 2026-09-26 | SGLang is a high-performance serving framework for large language mode |
-| 10 | **Mozilla-Ocho/llamafile** | 26,066★ | D 22 | C++ | 2026-09-25 | Distribute and run LLMs with a single file. |
+| 1 | **ollama/ollama** | 191,294★ | C 37 | Go | 2026-12-24 | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss |
+| 2 | **open-webui/open-webui** | 161,977★ | C 48 | Svelte | 2026-12-24 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
+| 3 | **ggml-org/llama.cpp** | 140,564★ | B 55 | C++ | 2026-12-24 | LLM inference in C/C++ |
+| 4 | **vllm-project/vllm** | 99,538★ | B 55 | Python | 2026-12-24 | A high-throughput and memory-efficient inference and serving engine fo |
+| 5 | **nomic-ai/gpt4all** | 77,335★ | D 26 | C++ | 2025-05-27 | GPT4All: Run Local LLMs on Any Device. Open-source and available for c |
+| 6 | **mudler/LocalAI** | 51,125★ | C 38 | Go | 2026-12-24 | LocalAI is the open-source AI engine. Run any model - LLMs, vision, vo |
+| 7 | **oobabooga/text-generation-webui** | 47,769★ | C 31 | Python | 2026-08-17 | Open-source desktop app for local LLMs. Text, vision, tool-calling, Op |
+| 8 | **sgl-project/sglang** | 40,177★ | B 59 | Python | 2026-12-24 | SGLang is a high-performance serving framework for large language mode |
+| 9 | **lm-sys/FastChat** | 39,551★ | D 25 | Python | 2026-05-01 | An open platform for training, serving, and evaluating large language  |
+| 10 | **Mozilla-Ocho/llamafile** | 26,976★ | D 22 | C++ | 2026-12-21 | Distribute and run LLMs with a single file. |
 
 ## AI Agent 记忆 · AI Agent Memory
 
-*分类清单 8 个成熟项目 ｜ D 榜另有 77 个建仓 <12月的新仓库（GitHub Search 发现）*
+*分类清单 8 个成熟项目 ｜ D 榜另有 125 个建仓 <12月的新仓库（GitHub Search 发现）*
 
 ### ⭐ D 新秀榜（默认，建仓 <12月）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **Egonex-AI/Understand-Anything** | 84,238★ · 195d | D 20 | TypeScript | 2026-09-12 | Graphs that teach > graphs that impress. Turn any code into an interac |
-| 2 | **MemPalace/mempalace** | 59,284★ · 174d | C 34 | Python | 2026-09-25 | The best-benchmarked open-source AI memory system. And it's free. |
-| 3 | **TencentCloud/TencentDB-Agent-Memory** | 27,285★ · 172d | D 28 | TypeScript | 2026-09-25 | TencentDB Agent Memory is a team-level memory hub for AI Agents — turn |
-| 4 | **rohitg00/agentmemory** | 28,864★ · 213d | D 18 | TypeScript | 2026-09-26 | #1 Persistent memory for AI coding agents based on real-world benchmar |
-| 5 | **vectorize-io/hindsight** | 30,319★ · 331d | C 38 | Python | 2026-09-25 | Hindsight: Agent Memory That Learns |
-| 6 | **StarTrail-org/PixelRAG** | 10,096★ · 120d | D 25 | Python | 2026-09-24 | https://arxiv.org/abs/2606.28344. The end of web parsing. The beginnin |
-| 7 | **NxcoreAI/EverRoom** | 2,936★ · 43d | B 51 | TypeScript | 2026-09-25 | EverRoom - A workspace that remembers your projects, decisions, and so |
-| 8 | **chaitanyagiri/munder-difflin** | 7,963★ · 118d | C 36 | TypeScript | 2026-09-25 | A local multi-agent harness that works with your existing Claude Code, |
-| 9 | **TencentCloud/Octop** | 4,992★ · 80d | C 30 | Python | 2026-09-25 | A smarter, self-hosted AI assistant — multi-user, multi-agent. |
-| 10 | **holaboss-ai/holaOS** | 11,404★ · 188d | D 23 | TypeScript | 2026-08-21 | Open-source agentic workspace enterprises can make their own. Connect  |
+| 1 | **KnowifyLab/Understand-Anything** | 97,566★ · 285d | C 32 | TypeScript | 2026-12-23 | Graphs that teach > graphs that impress. Turn any code into an interac |
+| 2 | **MemPalace/mempalace** | 61,135★ · 264d | D 29 | Python | 2026-12-24 | The best-benchmarked open-source AI memory system. And it's free. |
+| 3 | **xerj-org/xerj** | 27,994★ · 178d | D 29 | Rust | 2026-12-24 | AI search engine and MCP server for bots and agents. One Rust binary i |
+| 4 | **simplexai-labs/linger** | 7,066★ · 45d | C 34 | TypeScript | 2026-12-24 | Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  W |
+| 5 | **volcengine/OpenViking** | 44,063★ · 354d | C 33 | Python | 2026-12-24 | Self-evolving Context Database for AI Agents. Unify Agent Memory, Know |
+| 6 | **TencentCloud/TencentDB-Agent-Memory** | 31,654★ · 262d | D 25 | TypeScript | 2026-12-24 | TencentDB Agent Memory is a team-level memory hub for AI Agents — turn |
+| 7 | **rohitg00/agentmemory** | 31,101★ · 303d | C 36 | TypeScript | 2026-12-24 | #1 Persistent memory for AI coding agents based on real-world benchmar |
+| 8 | **TencentCloud/Octop** | 13,974★ · 170d | C 42 | Python | 2026-12-24 | A smarter, self-hosted AI assistant — multi-user, multi-agent. |
+| 9 | **mirabase/mirabase** | 1,461★ · 18d | D 27 | TypeScript | 2026-12-24 | Give your agents precise context. Mirabase is an open-source context s |
+| 10 | **hilloldstudio1995/honeyhive** | 207★ · 3d | D 10 ⚠新仓无发版 | Rust | 2026-12-24 | Honeyhive is an LLM observability and evaluation platform that traces  |
 
 ### E 近 7 天爆发榜（爆发度 = 7天新增 ÷ 7天前总星数）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **mem0ai/mem0** | +380★/7d · 爆发 0.58% | C 41 | Python | 2026-09-25 | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI  |
-| 2 | **letta-ai/letta** | +98★/7d · 爆发 0.40% | C 32 | - | 2026-09-10 | Platform for stateful agents: AI with advanced memory that can learn a |
-| 3 | **run-llama/llama_index** | +136★/7d · 爆发 0.26% | C 43 | Python | 2026-09-25 | LlamaIndex is the document processing platform for AI |
-| 4 | **deepset-ai/haystack** | +58★/7d · 爆发 0.22% | C 44 | Python | 2026-09-25 | Open-source AI orchestration framework for building context-engineered |
-| 5 | **memvid/memvid** | +25★/7d · 爆发 0.15% | D 26 | Rust | 2026-07-14 | Memory layer for AI Agents. Replace complex RAG pipelines with a serve |
-| 6 | **pingcap/tidb** | +21★/7d · 爆发 0.05% | C 47 | Go | 2026-09-26 | TiDB is built for agentic workloads that grow unpredictably, with ACID |
+| 1 | **mem0ai/mem0** | +316★/7d · 爆发 0.45% | D 29 | Python | 2026-12-16 | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI  |
+| 2 | **run-llama/llama_index** | +132★/7d · 爆发 0.25% | C 40 | Python | 2026-12-22 | LlamaIndex is the document processing platform for AI |
+| 3 | **letta-ai/letta** | +53★/7d · 爆发 0.21% | C 32 | - | 2026-10-18 | Platform for stateful agents: AI with advanced memory that can learn a |
+| 4 | **deepset-ai/haystack** | +41★/7d · 爆发 0.15% | C 43 | Python | 2026-12-24 | Open-source AI orchestration framework for building context-engineered |
+| 5 | **memvid/memvid** | +18★/7d · 爆发 0.10% | D 25 | Rust | 2026-07-14 | Memory layer for AI Agents. Replace complex RAG pipelines with a serve |
+| 6 | **pingcap/tidb** | +18★/7d · 爆发 0.04% | C 40 | Go | 2026-12-24 | TiDB is built for agentic workloads that grow unpredictably, with ACID |
 
 ### B 近 30 天增长（30 天新增 ★）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **mem0ai/mem0** | +380★ | C 41 | Python | 2026-09-25 | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI  |
-| 2 | **run-llama/llama_index** | +136★ | C 43 | Python | 2026-09-25 | LlamaIndex is the document processing platform for AI |
-| 3 | **letta-ai/letta** | +98★ | C 32 | - | 2026-09-10 | Platform for stateful agents: AI with advanced memory that can learn a |
-| 4 | **deepset-ai/haystack** | +58★ | C 44 | Python | 2026-09-25 | Open-source AI orchestration framework for building context-engineered |
-| 5 | **memvid/memvid** | +25★ | D 26 | Rust | 2026-07-14 | Memory layer for AI Agents. Replace complex RAG pipelines with a serve |
-| 6 | **pingcap/tidb** | +21★ | C 47 | Go | 2026-09-26 | TiDB is built for agentic workloads that grow unpredictably, with ACID |
-| 7 | **langchain-ai/langmem** | +13★ | D 21 | Python | 2026-09-09 |  |
+| 1 | **mem0ai/mem0** | +316★ | D 29 | Python | 2026-12-16 | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI  |
+| 2 | **run-llama/llama_index** | +132★ | C 40 | Python | 2026-12-22 | LlamaIndex is the document processing platform for AI |
+| 3 | **letta-ai/letta** | +53★ | C 32 | - | 2026-10-18 | Platform for stateful agents: AI with advanced memory that can learn a |
+| 4 | **deepset-ai/haystack** | +41★ | C 43 | Python | 2026-12-24 | Open-source AI orchestration framework for building context-engineered |
+| 5 | **memvid/memvid** | +18★ | D 25 | Rust | 2026-07-14 | Memory layer for AI Agents. Replace complex RAG pipelines with a serve |
+| 6 | **pingcap/tidb** | +18★ | C 40 | Go | 2026-12-24 | TiDB is built for agentic workloads that grow unpredictably, with ACID |
+| 7 | **langchain-ai/langmem** | +11★ | D 21 | Python | 2026-12-14 |  |
 
 ### C 综合活跃（近 30 天）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **deepset-ai/haystack** | 257c/89p/40a (bot 11/100) ⚠截断 | C 44 | Python | 2026-09-25 | Open-source AI orchestration framework for building context-engineered |
-| 2 | **mem0ai/mem0** | 52c/92p/48a (bot 8/100) ⚠截断 | C 41 | Python | 2026-09-25 | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI  |
-| 3 | **pingcap/tidb** | 166c/99p/21a (bot 1/100) ⚠截断 | C 47 | Go | 2026-09-26 | TiDB is built for agentic workloads that grow unpredictably, with ACID |
-| 4 | **run-llama/llama_index** | 45c/94p/55a (bot 6/100) ⚠截断 | C 43 | Python | 2026-09-25 | LlamaIndex is the document processing platform for AI |
-| 5 | **langchain-ai/langmem** | 6c/5p/3a (bot 1/6) | D 21 | Python | 2026-09-09 |  |
-| 6 | **getzep/zep-python** | 3c/2p/2a (bot 2/4) | C 44 | Python | 2026-09-24 | Build Agents That Recall What Matters.  Systematically engineer releva |
-| 7 | **letta-ai/letta** | 2c/1p/1a (bot 1/2) | C 32 | - | 2026-09-10 | Platform for stateful agents: AI with advanced memory that can learn a |
-| 8 | **memvid/memvid** | 0c/0p/0a | D 26 | Rust | 2026-07-14 | Memory layer for AI Agents. Replace complex RAG pipelines with a serve |
+| 1 | **deepset-ai/haystack** | 278c/92p/64a (bot 8/100) ⚠截断 | C 43 | Python | 2026-12-24 | Open-source AI orchestration framework for building context-engineered |
+| 2 | **pingcap/tidb** | 261c/79p/35a (bot 21/100) ⚠截断 | C 40 | Go | 2026-12-24 | TiDB is built for agentic workloads that grow unpredictably, with ACID |
+| 3 | **run-llama/llama_index** | 74c/96p/65a (bot 4/100) ⚠截断 | C 40 | Python | 2026-12-22 | LlamaIndex is the document processing platform for AI |
+| 4 | **mem0ai/mem0** | 6c/98p/49a (bot 2/100) ⚠截断 | D 29 | Python | 2026-12-16 | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI  |
+| 5 | **langchain-ai/langmem** | 4c/11p/11a (bot 1/12) | D 21 | Python | 2026-12-14 |  |
+| 6 | **memvid/memvid** | 0c/3p/2a | D 25 | Rust | 2026-07-14 | Memory layer for AI Agents. Replace complex RAG pipelines with a serve |
+| 7 | **letta-ai/letta** | 0c/0p/0a | C 32 | - | 2026-10-18 | Platform for stateful agents: AI with advanced memory that can learn a |
+| 8 | **getzep/zep-python** | 0c/0p/0a | C 36 | Python | 2026-11-24 | Build Agents That Recall What Matters.  Systematically engineer releva |
 
 ### A 累计星数
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **mem0ai/mem0** | 66,005★ | C 41 | Python | 2026-09-25 | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI  |
-| 2 | **run-llama/llama_index** | 52,321★ | C 43 | Python | 2026-09-25 | LlamaIndex is the document processing platform for AI |
-| 3 | **pingcap/tidb** | 40,589★ | C 47 | Go | 2026-09-26 | TiDB is built for agentic workloads that grow unpredictably, with ACID |
-| 4 | **deepset-ai/haystack** | 26,605★ | C 44 | Python | 2026-09-25 | Open-source AI orchestration framework for building context-engineered |
-| 5 | **letta-ai/letta** | 24,892★ | C 32 | - | 2026-09-10 | Platform for stateful agents: AI with advanced memory that can learn a |
-| 6 | **memvid/memvid** | 16,557★ | D 26 | Rust | 2026-07-14 | Memory layer for AI Agents. Replace complex RAG pipelines with a serve |
-| 7 | **langchain-ai/langmem** | 1,684★ | D 21 | Python | 2026-09-09 |  |
-| 8 | **getzep/zep-python** | 208★ | C 44 | Python | 2026-09-24 | Build Agents That Recall What Matters.  Systematically engineer releva |
+| 1 | **mem0ai/mem0** | 70,937★ | D 29 | Python | 2026-12-16 | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI  |
+| 2 | **run-llama/llama_index** | 53,379★ | C 40 | Python | 2026-12-22 | LlamaIndex is the document processing platform for AI |
+| 3 | **pingcap/tidb** | 40,889★ | C 40 | Go | 2026-12-24 | TiDB is built for agentic workloads that grow unpredictably, with ACID |
+| 4 | **deepset-ai/haystack** | 27,325★ | C 43 | Python | 2026-12-24 | Open-source AI orchestration framework for building context-engineered |
+| 5 | **letta-ai/letta** | 25,819★ | C 32 | - | 2026-10-18 | Platform for stateful agents: AI with advanced memory that can learn a |
+| 6 | **memvid/memvid** | 17,476★ | D 25 | Rust | 2026-07-14 | Memory layer for AI Agents. Replace complex RAG pipelines with a serve |
+| 7 | **langchain-ai/langmem** | 1,830★ | D 21 | Python | 2026-12-14 |  |
+| 8 | **getzep/zep-python** | 214★ | C 36 | Python | 2026-11-24 | Build Agents That Recall What Matters.  Systematically engineer releva |
 
 ## 向量数据库 · Vector Database & Vector Store
 
-*分类清单 11 个成熟项目 ｜ D 榜另有 79 个建仓 <12月的新仓库（GitHub Search 发现）*
+*分类清单 11 个成熟项目 ｜ D 榜另有 83 个建仓 <12月的新仓库（GitHub Search 发现）*
 
 ### ⭐ D 新秀榜（默认，建仓 <12月）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **TencentCloud/TencentDB-Agent-Memory** | 27,285★ · 172d | D 28 | TypeScript | 2026-09-25 | TencentDB Agent Memory is a team-level memory hub for AI Agents — turn |
-| 2 | **RyanCodrai/turbovec** | 17,244★ · 184d | D 28 | Rust | 2026-09-13 | A vector index built on TurboQuant, written in Rust with Python bindin |
-| 3 | **alibaba/zvec** | 16,005★ · 295d | D 22 | C++ | 2026-09-26 | A lightweight, lightning-fast, in-process vector database |
-| 4 | **zvec-ai/zvec-grep** | 3,783★ · 78d | D 14 ⚠新仓无发版 | Rust | 2026-09-24 | Local-first search across your workspace, built for humans and AI agen |
-| 5 | **MinishLab/semble** | 6,143★ · 173d | C 32 | Python | 2026-09-25 | Fast and Accurate Code Search for Agents. Uses 99% fewer tokens than g |
-| 6 | **xerj-org/xerj** | 2,486★ · 88d | C 40 | Rust | 2026-09-25 | XERJ is the new way for AI to search data. Its autoindex capability ac |
-| 7 | **FlowElement-xinliuyuansu/m_flow** | 4,508★ · 179d | D 27 | Python | 2026-09-01 | A bio-inspired cognitive memory engine — a new paradigm for Graph RAG. |
-| 8 | **Ontos-AI/knowhere** | 3,512★ · 149d | C 38 | Python | 2026-09-23 | Knowhere extracts, parses, and outputs structured chunks ready for AI  |
-| 9 | **giancarloerra/SocratiCode** | 3,318★ · 212d | C 45 | TypeScript | 2026-09-24 | Enterprise-grade (40m+ LOC) codebase intelligence, zero-setup, local & |
-| 10 | **EverMind-AI/SkillCorpus** | 667★ · 46d | B 59 | Python | 2026-09-24 | Open-source infrastructure that turns scattered SKILL.md files into cu |
+| 1 | **xerj-org/xerj** | 27,994★ · 178d | D 29 | Rust | 2026-12-24 | AI search engine and MCP server for bots and agents. One Rust binary i |
+| 2 | **volcengine/OpenViking** | 44,063★ · 354d | C 33 | Python | 2026-12-24 | Self-evolving Context Database for AI Agents. Unify Agent Memory, Know |
+| 3 | **TencentCloud/TencentDB-Agent-Memory** | 31,654★ · 262d | D 25 | TypeScript | 2026-12-24 | TencentDB Agent Memory is a team-level memory hub for AI Agents — turn |
+| 4 | **ARahim3/DigUp** | 7,166★ · 78d | D 16 ⚠新仓无发版 | Swift | 2026-10-26 | Search your computer by what's in your files: photos, PDFs, documents, |
+| 5 | **daniel-ngo82/qdrant** | 203★ · 3d | D 10 ⚠新仓无发版 | Rust | 2026-12-24 | Stores, indexes and searches high-dimensional vectors with filtering a |
+| 6 | **AbhishekLabs6585/supabase-vector** | 203★ · 3d | D 10 ⚠新仓无发版 | Rust | 2026-12-24 | Supabase Vector; vector database toolkit for embedding storage and sim |
+| 7 | **amiralewis774/h2ogpt** | 202★ · 3d | D 10 ⚠新仓无发版 | Rust | 2026-12-24 | For teams running private chatbots, H2ogpt is a local LLM server that  |
+| 8 | **RyanCodrai/turbovec** | 17,600★ · 274d | D 27 | Rust | 2026-10-07 | A vector index built on TurboQuant, written in Rust with Python bindin |
+| 9 | **hasimsek332/vector-canoe** | 369★ · 12d | D 10 ⚠新仓无发版 | Rust | 2026-12-24 | Vector CANoe is a development and test tool for automotive networks an |
+| 10 | **zvec-ai/zvec-grep** | 4,437★ · 168d | D 17 | Rust | 2026-12-24 | Local-first search across your workspace, built for humans and AI agen |
 
 ### E 近 7 天爆发榜（爆发度 = 7天新增 ÷ 7天前总星数）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **qdrant/qdrant** | +140★/7d · 爆发 0.40% | D 26 | Rust | 2026-09-25 | Qdrant - High-performance, massive-scale Vector Database and Vector Se |
-| 2 | **pgvector/pgvector** | +73★/7d · 爆发 0.32% | D 24 | C | 2026-09-26 | Open-source vector similarity search for Postgres |
-| 3 | **chroma-core/chroma** | +90★/7d · 爆发 0.31% | D 28 | Rust | 2026-09-26 | Search infrastructure for AI |
-| 4 | **opensearch-project/OpenSearch** | +35★/7d · 爆发 0.25% | C 44 | Java | 2026-09-25 | 🔎 Open source distributed and RESTful search engine. |
-| 5 | **milvus-io/milvus** | +84★/7d · 爆发 0.18% | C 39 | Go | 2026-09-26 | Milvus is a high-performance, cloud-native vector database built for s |
-| 6 | **weaviate/weaviate** | +26★/7d · 爆发 0.15% | C 35 | Go | 2026-09-26 | Weaviate is an open-source vector database that stores both objects an |
-| 7 | **pingcap/tidb** | +21★/7d · 爆发 0.05% | C 47 | Go | 2026-09-26 | TiDB is built for agentic workloads that grow unpredictably, with ACID |
-| 8 | **elastic/elasticsearch** | +23★/7d · 爆发 0.03% | B 69 | Java | 2026-09-26 | Free and Open Source, Distributed, RESTful Search Engine |
-| 9 | **redis/redis** | +20★/7d · 爆发 0.03% | B 64 | C | 2026-09-24 | For developers, who are building real-time data-driven applications, R |
+| 1 | **qdrant/qdrant** | +88★/7d · 爆发 0.24% | C 33 | Rust | 2026-12-24 | Qdrant - High-performance, massive-scale Vector Database and Vector Se |
+| 2 | **pgvector/pgvector** | +57★/7d · 爆发 0.24% | D 25 | C | 2026-12-23 | Open-source vector similarity search for Postgres |
+| 3 | **weaviate/weaviate** | +34★/7d · 爆发 0.20% | C 35 | Go | 2026-12-24 | Weaviate is an open-source vector database that stores both objects an |
+| 4 | **opensearch-project/OpenSearch** | +25★/7d · 爆发 0.18% | C 46 | Java | 2026-12-24 | 🔎 Open source distributed and RESTful search engine. |
+| 5 | **milvus-io/milvus** | +73★/7d · 爆发 0.16% | C 39 | Go | 2026-12-24 | Milvus is a high-performance, cloud-native vector database built for s |
+| 6 | **chroma-core/chroma** | +41★/7d · 爆发 0.14% | D 25 | Rust | 2026-12-18 | Search infrastructure for AI |
+| 7 | **redis/redis** | +50★/7d · 爆发 0.06% | B 64 | C | 2026-12-24 | For developers, who are building real-time data-driven applications, R |
+| 8 | **elastic/elasticsearch** | +39★/7d · 爆发 0.05% | B 69 | Java | 2026-12-24 | Free and Open Source, Distributed, RESTful Search Engine |
+| 9 | **pingcap/tidb** | +18★/7d · 爆发 0.04% | C 40 | Go | 2026-12-24 | TiDB is built for agentic workloads that grow unpredictably, with ACID |
 
 ### B 近 30 天增长（30 天新增 ★）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **qdrant/qdrant** | +140★ | D 26 | Rust | 2026-09-25 | Qdrant - High-performance, massive-scale Vector Database and Vector Se |
-| 2 | **chroma-core/chroma** | +90★ | D 28 | Rust | 2026-09-26 | Search infrastructure for AI |
-| 3 | **milvus-io/milvus** | +84★ | C 39 | Go | 2026-09-26 | Milvus is a high-performance, cloud-native vector database built for s |
-| 4 | **pgvector/pgvector** | +73★ | D 24 | C | 2026-09-26 | Open-source vector similarity search for Postgres |
-| 5 | **opensearch-project/OpenSearch** | +35★ | C 44 | Java | 2026-09-25 | 🔎 Open source distributed and RESTful search engine. |
-| 6 | **weaviate/weaviate** | +26★ | C 35 | Go | 2026-09-26 | Weaviate is an open-source vector database that stores both objects an |
-| 7 | **elastic/elasticsearch** | +23★ | B 69 | Java | 2026-09-26 | Free and Open Source, Distributed, RESTful Search Engine |
-| 8 | **pingcap/tidb** | +21★ | C 47 | Go | 2026-09-26 | TiDB is built for agentic workloads that grow unpredictably, with ACID |
-| 9 | **redis/redis** | +20★ | B 64 | C | 2026-09-24 | For developers, who are building real-time data-driven applications, R |
-| 10 | **mongodb/mongo** | +0★ | C 46 | C++ | 2026-09-25 | The MongoDB Database |
+| 1 | **qdrant/qdrant** | +88★ | C 33 | Rust | 2026-12-24 | Qdrant - High-performance, massive-scale Vector Database and Vector Se |
+| 2 | **milvus-io/milvus** | +73★ | C 39 | Go | 2026-12-24 | Milvus is a high-performance, cloud-native vector database built for s |
+| 3 | **pgvector/pgvector** | +57★ | D 25 | C | 2026-12-23 | Open-source vector similarity search for Postgres |
+| 4 | **redis/redis** | +50★ | B 64 | C | 2026-12-24 | For developers, who are building real-time data-driven applications, R |
+| 5 | **chroma-core/chroma** | +41★ | D 25 | Rust | 2026-12-18 | Search infrastructure for AI |
+| 6 | **elastic/elasticsearch** | +39★ | B 69 | Java | 2026-12-24 | Free and Open Source, Distributed, RESTful Search Engine |
+| 7 | **weaviate/weaviate** | +34★ | C 35 | Go | 2026-12-24 | Weaviate is an open-source vector database that stores both objects an |
+| 8 | **opensearch-project/OpenSearch** | +25★ | C 46 | Java | 2026-12-24 | 🔎 Open source distributed and RESTful search engine. |
+| 9 | **pingcap/tidb** | +18★ | C 40 | Go | 2026-12-24 | TiDB is built for agentic workloads that grow unpredictably, with ACID |
+| 10 | **mongodb/mongo** | +0★ | C 46 | C++ | 2026-12-24 | The MongoDB Database |
 
 ### C 综合活跃（近 30 天）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **elastic/elasticsearch** | 1349c/99p/49a (bot 1/100) ⚠截断 | B 69 | Java | 2026-09-26 | Free and Open Source, Distributed, RESTful Search Engine |
-| 2 | **weaviate/weaviate** | 1343c/99p/20a (bot 1/100) ⚠截断 | C 35 | Go | 2026-09-26 | Weaviate is an open-source vector database that stores both objects an |
-| 3 | **milvus-io/milvus** | 231c/100p/35a ⚠截断 | C 39 | Go | 2026-09-26 | Milvus is a high-performance, cloud-native vector database built for s |
-| 4 | **qdrant/qdrant** | 220c/84p/24a (bot 16/100) ⚠截断 | D 26 | Rust | 2026-09-25 | Qdrant - High-performance, massive-scale Vector Database and Vector Se |
-| 5 | **pingcap/tidb** | 166c/99p/21a (bot 1/100) ⚠截断 | C 47 | Go | 2026-09-26 | TiDB is built for agentic workloads that grow unpredictably, with ACID |
-| 6 | **mongodb/mongo** | 461c/6p/4a | C 46 | C++ | 2026-09-25 | The MongoDB Database |
-| 7 | **opensearch-project/OpenSearch** | 120c/91p/46a (bot 9/100) ⚠截断 | C 44 | Java | 2026-09-25 | 🔎 Open source distributed and RESTful search engine. |
-| 8 | **redis/redis** | 39c/98p/44a (bot 2/100) ⚠截断 | B 64 | C | 2026-09-24 | For developers, who are building real-time data-driven applications, R |
-| 9 | **chroma-core/chroma** | 38c/100p/43a ⚠截断 | D 28 | Rust | 2026-09-26 | Search infrastructure for AI |
-| 10 | **pgvector/pgvector** | 2c/7p/7a | D 24 | C | 2026-09-26 | Open-source vector similarity search for Postgres |
+| 1 | **elastic/elasticsearch** | 1905c/93p/38a (bot 7/100) ⚠截断 | B 69 | Java | 2026-12-24 | Free and Open Source, Distributed, RESTful Search Engine |
+| 2 | **weaviate/weaviate** | 1160c/97p/23a (bot 3/100) ⚠截断 | C 35 | Go | 2026-12-24 | Weaviate is an open-source vector database that stores both objects an |
+| 3 | **mongodb/mongo** | 1041c/15p/7a | C 46 | C++ | 2026-12-24 | The MongoDB Database |
+| 4 | **milvus-io/milvus** | 431c/100p/36a ⚠截断 | C 39 | Go | 2026-12-24 | Milvus is a high-performance, cloud-native vector database built for s |
+| 5 | **qdrant/qdrant** | 408c/97p/29a (bot 3/100) ⚠截断 | C 33 | Rust | 2026-12-24 | Qdrant - High-performance, massive-scale Vector Database and Vector Se |
+| 6 | **pingcap/tidb** | 261c/79p/35a (bot 21/100) ⚠截断 | C 40 | Go | 2026-12-24 | TiDB is built for agentic workloads that grow unpredictably, with ACID |
+| 7 | **opensearch-project/OpenSearch** | 153c/96p/44a (bot 4/100) ⚠截断 | C 46 | Java | 2026-12-24 | 🔎 Open source distributed and RESTful search engine. |
+| 8 | **redis/redis** | 56c/100p/54a ⚠截断 | B 64 | C | 2026-12-24 | For developers, who are building real-time data-driven applications, R |
+| 9 | **chroma-core/chroma** | 2c/78p/63a | D 25 | Rust | 2026-12-18 | Search infrastructure for AI |
+| 10 | **pgvector/pgvector** | 112c/15p/7a | D 25 | C | 2026-12-23 | Open-source vector similarity search for Postgres |
 
 ### A 累计星数
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **elastic/elasticsearch** | 77,994★ | B 69 | Java | 2026-09-26 | Free and Open Source, Distributed, RESTful Search Engine |
-| 2 | **redis/redis** | 76,484★ | B 64 | C | 2026-09-24 | For developers, who are building real-time data-driven applications, R |
-| 3 | **milvus-io/milvus** | 46,253★ | C 39 | Go | 2026-09-26 | Milvus is a high-performance, cloud-native vector database built for s |
-| 4 | **pingcap/tidb** | 40,589★ | C 47 | Go | 2026-09-26 | TiDB is built for agentic workloads that grow unpredictably, with ACID |
-| 5 | **qdrant/qdrant** | 34,831★ | D 26 | Rust | 2026-09-25 | Qdrant - High-performance, massive-scale Vector Database and Vector Se |
-| 6 | **chroma-core/chroma** | 29,383★ | D 28 | Rust | 2026-09-26 | Search infrastructure for AI |
-| 7 | **mongodb/mongo** | 28,590★ | C 46 | C++ | 2026-09-25 | The MongoDB Database |
-| 8 | **pgvector/pgvector** | 23,161★ | D 24 | C | 2026-09-26 | Open-source vector similarity search for Postgres |
-| 9 | **weaviate/weaviate** | 16,848★ | C 35 | Go | 2026-09-26 | Weaviate is an open-source vector database that stores both objects an |
-| 10 | **opensearch-project/OpenSearch** | 13,776★ | C 44 | Java | 2026-09-25 | 🔎 Open source distributed and RESTful search engine. |
+| 1 | **elastic/elasticsearch** | 79,580★ | B 69 | Java | 2026-12-24 | Free and Open Source, Distributed, RESTful Search Engine |
+| 2 | **redis/redis** | 78,039★ | B 64 | C | 2026-12-24 | For developers, who are building real-time data-driven applications, R |
+| 3 | **milvus-io/milvus** | 46,950★ | C 39 | Go | 2026-12-24 | Milvus is a high-performance, cloud-native vector database built for s |
+| 4 | **pingcap/tidb** | 40,889★ | C 40 | Go | 2026-12-24 | TiDB is built for agentic workloads that grow unpredictably, with ACID |
+| 5 | **qdrant/qdrant** | 36,182★ | C 33 | Rust | 2026-12-24 | Qdrant - High-performance, massive-scale Vector Database and Vector Se |
+| 6 | **chroma-core/chroma** | 29,939★ | D 25 | Rust | 2026-12-18 | Search infrastructure for AI |
+| 7 | **mongodb/mongo** | 28,846★ | C 46 | C++ | 2026-12-24 | The MongoDB Database |
+| 8 | **pgvector/pgvector** | 24,111★ | D 25 | C | 2026-12-23 | Open-source vector similarity search for Postgres |
+| 9 | **weaviate/weaviate** | 17,014★ | C 35 | Go | 2026-12-24 | Weaviate is an open-source vector database that stores both objects an |
+| 10 | **opensearch-project/OpenSearch** | 14,189★ | C 46 | Java | 2026-12-24 | 🔎 Open source distributed and RESTful search engine. |
 
 ## AI 图像生成 · AI Image Generation
 
-*分类清单 14 个成熟项目 ｜ D 榜另有 77 个建仓 <12月的新仓库（GitHub Search 发现）*
+*分类清单 14 个成熟项目 ｜ D 榜另有 100 个建仓 <12月的新仓库（GitHub Search 发现）*
 
 ### ⭐ D 新秀榜（默认，建仓 <12月）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **calesthio/OpenMontage** | 61,328★ · 181d | D 23 | Python | 2026-09-06 | World's first open-source, agentic video production system. 12 product |
-| 2 | **op7418/guizang-ppt-skill** | 26,961★ · 156d | D 10 | HTML | 2026-08-07 | AI-agent Skill for generating polished HTML slide decks: editorial mag |
-| 3 | **s1dashu/ip-as-logo-skill** | 5,535★ · 39d | D 3 ⚠关注比异常/新仓无发版 | - | 2026-08-22 | A compact Agent Skill for highly simplified, rounded, subtly neo-skeuo |
-| 4 | **EvoLinkAI/awesome-gpt-image-2-API-and-Prompts** | 17,246★ · 161d | D 28 | Python | 2026-07-18 | GPT-Image-2 API and Prompts |
-| 5 | **helloianneo/ian-xiaohei-illustrations** | 12,104★ · 122d | D 14 ⚠关注比异常 | - | 2026-09-24 | 中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill |
-| 6 | **ATH-MaaS/Pixelle-Video** | 28,422★ · 323d | D 23 | Python | 2026-06-14 | 🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine |
-| 7 | **yanliudesign/mono-color-skill** | 3,271★ · 38d | D 0 ⚠新仓无发版 | Python | 2026-09-02 | One-ink editorial print image skill — warm paper, halftone photography |
-| 8 | **HBAI-Ltd/Toonflow-app** | 16,041★ · 240d | B 50 | TypeScript | 2026-09-25 | Toonflow 是开源 AI 创作平台，融合无限画布、AI Agent 与可视化工作流，支持图像生成、视频生成、智能分镜及短剧创作。支持本 |
-| 9 | **YouMind-OpenLab/awesome-gpt-image-2** | 9,951★ · 163d | D 29 | TypeScript | 2026-09-26 | 🚀 World's largest GPT Image 2 prompt library, updated daily — 2000+ cu |
-| 10 | **op7418/guizang-social-card-skill** | 7,252★ · 122d | D 8 ⚠关注比异常 | HTML | 2026-07-01 | 🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat  |
+| 1 | **OpenMontageInc/OpenMontage** | 90,870★ · 271d | D 27 | Python | 2026-12-24 | Create and edit videos with AI agents. OpenMontage is an open-source v |
+| 2 | **PopostAI/popost** | 10,580★ · 36d | D 18 | TypeScript | 2026-12-24 | Remake viral videos and image posts with AI agents. Turn links from 10 |
+| 3 | **op7418/guizang-ppt-skill** | 31,716★ · 246d | D 10 | HTML | 2026-10-30 | AI-agent Skill for generating polished HTML slide decks: editorial mag |
+| 4 | **sfumato-ai/tela** | 2,958★ · 26d | C 38 | C++ | 2026-12-24 | Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster th |
+| 5 | **Arekejoker/qwen21-nsfw-pose-skill** | 6,018★ · 73d | C 49 | JavaScript | 2026-12-17 | Qwen-Image 2.1 NSFW/姿势出图 skill：作者级提示词 + NSFW LoRA + 136 个 VNCCS 3D 姿势  |
+| 6 | **HBAI-Ltd/Toonflow-app** | 25,189★ · 330d | B 51 | TypeScript | 2026-12-19 | 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布 |
+| 7 | **Evolink-AI/awesome-gpt-image-2-API-Prompts** | 17,479★ · 251d | D 27 | Python | 2026-07-18 | GPT-Image-2 API and Prompts |
+| 8 | **helloianneo/ian-xiaohei-illustrations** | 13,642★ · 212d | D 14 ⚠关注比异常 | - | 2026-12-15 | 中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill |
+| 9 | **s1dashu/ip-as-logo-skill** | 6,976★ · 129d | D 5 ⚠关注比异常 | Python | 2026-12-22 | A compact Agent Skill for highly simplified, rounded, subtly neo-skeuo |
+| 10 | **atuizz/posewear** | 2,805★ · 56d | B 59 | JavaScript | 2026-12-22 | 12 个视觉参考图库与浏览器无限画布 AI 创作台（5,700+ 素材、中英提示词、多图对比、ComfyUI & MCP）· Visual  |
 
 ### E 近 7 天爆发榜（爆发度 = 7天新增 ÷ 7天前总星数）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **comfyanonymous/ComfyUI** | +968★/7d · 爆发 0.72% | C 35 | Python | 2026-09-26 | The most powerful and modular diffusion model GUI, api and backend wit |
-| 2 | **invoke-ai/InvokeAI** | +138★/7d · 爆发 0.49% | C 34 | Python | 2026-09-25 | Invoke is a leading creative engine for Stable Diffusion models, empow |
-| 3 | **mcmonkeyprojects/SwarmUI** | +22★/7d · 爆发 0.48% | D 28 | C# | 2026-09-24 | SwarmUI (formerly StableSwarmUI), A Modular Stable Diffusion Web-User- |
-| 4 | **black-forest-labs/flux** | +66★/7d · 爆发 0.25% | D 12 | Python | 2025-07-31 | Official inference repo for FLUX.1 models |
-| 5 | **InstantID/InstantID** | +22★/7d · 爆发 0.18% | D 13 | Python | 2024-07-18 | InstantID: Zero-shot Identity-Preserving Generation in Seconds 🔥 |
-| 6 | **huggingface/diffusers** | +44★/7d · 爆发 0.13% | C 46 | Python | 2026-09-26 | 🤗 Diffusers: State-of-the-art diffusion models for image, video, and a |
-| 7 | **lllyasviel/ControlNet** | +42★/7d · 爆发 0.12% | D 14 | Python | 2024-02-25 | Let us control diffusion models! |
-| 8 | **Stability-AI/generative-models** | +25★/7d · 爆发 0.09% | D 17 | Python | 2025-12-16 | Generative Models by Stability AI |
-| 9 | **CompVis/stable-diffusion** | +40★/7d · 爆发 0.05% | D 24 | Jupyter Notebook | 2024-06-18 | A latent text-to-image diffusion model |
+| 1 | **comfyanonymous/ComfyUI** | +1,198★/7d · 爆发 0.79% | C 35 | Python | 2026-12-24 | The most powerful and modular diffusion model GUI, api and backend wit |
+| 2 | **invoke-ai/InvokeAI** | +78★/7d · 爆发 0.27% | C 41 | Python | 2026-12-24 | Invoke is a leading creative engine that uses image and video generati |
+| 3 | **InstantID/InstantID** | +28★/7d · 爆发 0.23% | D 13 | Python | 2024-07-18 | InstantID: Zero-shot Identity-Preserving Generation in Seconds 🔥 |
+| 4 | **lllyasviel/ControlNet** | +64★/7d · 爆发 0.19% | D 14 | Python | 2024-02-25 | Let us control diffusion models! |
+| 5 | **lllyasviel/Fooocus** | +84★/7d · 爆发 0.16% | C 37 | Python | 2025-12-01 | Focus on prompting and generating |
+| 6 | **lllyasviel/stable-diffusion-webui-forge** | +20★/7d · 爆发 0.15% | D 24 | Python | 2025-07-31 |  |
+| 7 | **huggingface/diffusers** | +44★/7d · 爆发 0.13% | C 46 | Python | 2026-12-24 | 🤗 Diffusers: State-of-the-art diffusion models for image, video, and a |
+| 8 | **Stability-AI/generative-models** | +26★/7d · 爆发 0.10% | D 17 | Python | 2025-12-16 | Generative Models by Stability AI |
+| 9 | **black-forest-labs/flux** | +20★/7d · 爆发 0.08% | D 12 | Python | 2025-07-31 | Official inference repo for FLUX.1 models |
+| 10 | **AUTOMATIC1111/stable-diffusion-webui** | +103★/7d · 爆发 0.06% | C 38 | Python | 2026-03-02 | Stable Diffusion web UI |
 
 ### B 近 30 天增长（30 天新增 ★）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **comfyanonymous/ComfyUI** | +968★ | C 35 | Python | 2026-09-26 | The most powerful and modular diffusion model GUI, api and backend wit |
-| 2 | **invoke-ai/InvokeAI** | +138★ | C 34 | Python | 2026-09-25 | Invoke is a leading creative engine for Stable Diffusion models, empow |
-| 3 | **black-forest-labs/flux** | +66★ | D 12 | Python | 2025-07-31 | Official inference repo for FLUX.1 models |
-| 4 | **huggingface/diffusers** | +44★ | C 46 | Python | 2026-09-26 | 🤗 Diffusers: State-of-the-art diffusion models for image, video, and a |
-| 5 | **lllyasviel/ControlNet** | +42★ | D 14 | Python | 2024-02-25 | Let us control diffusion models! |
-| 6 | **CompVis/stable-diffusion** | +40★ | D 24 | Jupyter Notebook | 2024-06-18 | A latent text-to-image diffusion model |
-| 7 | **Stability-AI/generative-models** | +25★ | D 17 | Python | 2025-12-16 | Generative Models by Stability AI |
-| 8 | **mcmonkeyprojects/SwarmUI** | +22★ | D 28 | C# | 2026-09-24 | SwarmUI (formerly StableSwarmUI), A Modular Stable Diffusion Web-User- |
-| 9 | **InstantID/InstantID** | +22★ | D 13 | Python | 2024-07-18 | InstantID: Zero-shot Identity-Preserving Generation in Seconds 🔥 |
-| 10 | **XLabs-AI/x-flux** | +4★ | D 12 | Python | 2024-11-08 |  |
+| 1 | **comfyanonymous/ComfyUI** | +1,198★ | C 35 | Python | 2026-12-24 | The most powerful and modular diffusion model GUI, api and backend wit |
+| 2 | **AUTOMATIC1111/stable-diffusion-webui** | +103★ | C 38 | Python | 2026-03-02 | Stable Diffusion web UI |
+| 3 | **lllyasviel/Fooocus** | +84★ | C 37 | Python | 2025-12-01 | Focus on prompting and generating |
+| 4 | **invoke-ai/InvokeAI** | +78★ | C 41 | Python | 2026-12-24 | Invoke is a leading creative engine that uses image and video generati |
+| 5 | **lllyasviel/ControlNet** | +64★ | D 14 | Python | 2024-02-25 | Let us control diffusion models! |
+| 6 | **huggingface/diffusers** | +44★ | C 46 | Python | 2026-12-24 | 🤗 Diffusers: State-of-the-art diffusion models for image, video, and a |
+| 7 | **CompVis/stable-diffusion** | +30★ | D 24 | Jupyter Notebook | 2024-06-18 | A latent text-to-image diffusion model |
+| 8 | **InstantID/InstantID** | +28★ | D 13 | Python | 2024-07-18 | InstantID: Zero-shot Identity-Preserving Generation in Seconds 🔥 |
+| 9 | **Stability-AI/generative-models** | +26★ | D 17 | Python | 2025-12-16 | Generative Models by Stability AI |
+| 10 | **lllyasviel/stable-diffusion-webui-forge** | +20★ | D 24 | Python | 2025-07-31 |  |
 
 ### C 综合活跃（近 30 天）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **comfyanonymous/ComfyUI** | 195c/99p/36a (bot 1/100) ⚠截断 | C 35 | Python | 2026-09-26 | The most powerful and modular diffusion model GUI, api and backend wit |
-| 2 | **huggingface/diffusers** | 87c/81p/52a (bot 19/100) ⚠截断 | C 46 | Python | 2026-09-26 | 🤗 Diffusers: State-of-the-art diffusion models for image, video, and a |
-| 3 | **mcmonkeyprojects/SwarmUI** | 133c/14p/5a | D 28 | C# | 2026-09-24 | SwarmUI (formerly StableSwarmUI), A Modular Stable Diffusion Web-User- |
-| 4 | **invoke-ai/InvokeAI** | 29c/27p/13a | C 34 | Python | 2026-09-25 | Invoke is a leading creative engine for Stable Diffusion models, empow |
-| 5 | **AUTOMATIC1111/stable-diffusion-webui** | 0c/8p/6a | C 40 | Python | 2026-03-02 | Stable Diffusion web UI |
-| 6 | **lllyasviel/stable-diffusion-webui-forge** | 0c/2p/1a | D 25 | Python | 2025-07-31 |  |
-| 7 | **lllyasviel/Fooocus** | 0c/1p/1a | C 38 | Python | 2025-12-01 | Focus on prompting and generating |
-| 8 | **Stability-AI/StableCascade** | 0c/0p/0a | D 12 | Jupyter Notebook | 2024-07-25 | Official Code for Stable Cascade |
-| 9 | **CompVis/stable-diffusion** | 0c/0p/0a | D 24 | Jupyter Notebook | 2024-06-18 | A latent text-to-image diffusion model |
-| 10 | **XLabs-AI/x-flux** | 0c/0p/0a | D 12 | Python | 2024-11-08 |  |
+| 1 | **comfyanonymous/ComfyUI** | 208c/100p/41a ⚠截断 | C 35 | Python | 2026-12-24 | The most powerful and modular diffusion model GUI, api and backend wit |
+| 2 | **invoke-ai/InvokeAI** | 152c/100p/24a ⚠截断 | C 41 | Python | 2026-12-24 | Invoke is a leading creative engine that uses image and video generati |
+| 3 | **huggingface/diffusers** | 69c/99p/52a (bot 1/100) ⚠截断 | C 46 | Python | 2026-12-24 | 🤗 Diffusers: State-of-the-art diffusion models for image, video, and a |
+| 4 | **mcmonkeyprojects/SwarmUI** | 58c/16p/10a | D 29 | C# | 2026-12-24 | SwarmUI (formerly StableSwarmUI), A Modular Stable Diffusion Web-User- |
+| 5 | **AUTOMATIC1111/stable-diffusion-webui** | 0c/4p/3a | C 38 | Python | 2026-03-02 | Stable Diffusion web UI |
+| 6 | **lllyasviel/Fooocus** | 0c/2p/2a | C 37 | Python | 2025-12-01 | Focus on prompting and generating |
+| 7 | **lllyasviel/stable-diffusion-webui-forge** | 0c/2p/2a | D 24 | Python | 2025-07-31 |  |
+| 8 | **Stability-AI/generative-models** | 0c/2p/2a | D 17 | Python | 2025-12-16 | Generative Models by Stability AI |
+| 9 | **CompVis/stable-diffusion** | 0c/1p/1a | D 24 | Jupyter Notebook | 2024-06-18 | A latent text-to-image diffusion model |
+| 10 | **black-forest-labs/flux** | 0c/1p/1a | D 12 | Python | 2025-07-31 | Official inference repo for FLUX.1 models |
 
 ### A 累计星数
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **AUTOMATIC1111/stable-diffusion-webui** | 165,132★ | C 40 | Python | 2026-03-02 | Stable Diffusion web UI |
-| 2 | **comfyanonymous/ComfyUI** | 135,017★ | C 35 | Python | 2026-09-26 | The most powerful and modular diffusion model GUI, api and backend wit |
-| 3 | **CompVis/stable-diffusion** | 73,480★ | D 24 | Jupyter Notebook | 2024-06-18 | A latent text-to-image diffusion model |
-| 4 | **lllyasviel/Fooocus** | 53,182★ | C 38 | Python | 2025-12-01 | Focus on prompting and generating |
-| 5 | **huggingface/diffusers** | 34,607★ | C 46 | Python | 2026-09-26 | 🤗 Diffusers: State-of-the-art diffusion models for image, video, and a |
-| 6 | **lllyasviel/ControlNet** | 34,124★ | D 14 | Python | 2024-02-25 | Let us control diffusion models! |
-| 7 | **invoke-ai/InvokeAI** | 28,297★ | C 34 | Python | 2026-09-25 | Invoke is a leading creative engine for Stable Diffusion models, empow |
-| 8 | **Stability-AI/generative-models** | 27,299★ | D 17 | Python | 2025-12-16 | Generative Models by Stability AI |
-| 9 | **black-forest-labs/flux** | 25,980★ | D 12 | Python | 2025-07-31 | Official inference repo for FLUX.1 models |
-| 10 | **lllyasviel/stable-diffusion-webui-forge** | 13,032★ | D 25 | Python | 2025-07-31 |  |
+| 1 | **AUTOMATIC1111/stable-diffusion-webui** | 165,497★ | C 38 | Python | 2026-03-02 | Stable Diffusion web UI |
+| 2 | **comfyanonymous/ComfyUI** | 152,882★ | C 35 | Python | 2026-12-24 | The most powerful and modular diffusion model GUI, api and backend wit |
+| 3 | **CompVis/stable-diffusion** | 73,632★ | D 24 | Jupyter Notebook | 2024-06-18 | A latent text-to-image diffusion model |
+| 4 | **lllyasviel/Fooocus** | 54,146★ | C 37 | Python | 2025-12-01 | Focus on prompting and generating |
+| 5 | **huggingface/diffusers** | 35,185★ | C 46 | Python | 2026-12-24 | 🤗 Diffusers: State-of-the-art diffusion models for image, video, and a |
+| 6 | **lllyasviel/ControlNet** | 34,210★ | D 14 | Python | 2024-02-25 | Let us control diffusion models! |
+| 7 | **invoke-ai/InvokeAI** | 29,479★ | C 41 | Python | 2026-12-24 | Invoke is a leading creative engine that uses image and video generati |
+| 8 | **Stability-AI/generative-models** | 27,382★ | D 17 | Python | 2025-12-16 | Generative Models by Stability AI |
+| 9 | **black-forest-labs/flux** | 26,114★ | D 12 | Python | 2025-07-31 | Official inference repo for FLUX.1 models |
+| 10 | **lllyasviel/stable-diffusion-webui-forge** | 13,230★ | D 24 | Python | 2025-07-31 |  |
 
 ## AI 视频生成 · AI Video Generation
 
-*分类清单 8 个成熟项目 ｜ D 榜另有 76 个建仓 <12月的新仓库（GitHub Search 发现）*
+*分类清单 8 个成熟项目 ｜ D 榜另有 86 个建仓 <12月的新仓库（GitHub Search 发现）*
 
 ### ⭐ D 新秀榜（默认，建仓 <12月）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **calesthio/OpenMontage** | 61,328★ · 181d | D 23 | Python | 2026-09-06 | World's first open-source, agentic video production system. 12 product |
-| 2 | **hypit-ai/hypit** | 16,129★ · 59d | C 42 ⚠关注比异常 | TypeScript | 2026-09-25 | Clone any viral video with AI agents. Not just a script, the whole wor |
-| 3 | **Vincentwei1021/video-shotcraft** | 9,589★ · 69d | D 29 ⚠关注比异常 | TypeScript | 2026-09-23 | AI video skill for Claude Code & Codex — cinematic product videos with |
-| 4 | **Vincentwei1021/anything2explainer** | 2,071★ · 18d | C 30 ⚠新仓无发版 | TypeScript | 2026-09-18 | Topic in, narrated explainer video out. A Claude Code / Codex skill th |
-| 5 | **ATH-MaaS/Pixelle-Video** | 28,422★ · 323d | D 23 | Python | 2026-06-14 | 🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine |
-| 6 | **HBAI-Ltd/Toonflow-app** | 16,041★ · 240d | B 50 | TypeScript | 2026-09-25 | Toonflow 是开源 AI 创作平台，融合无限画布、AI Agent 与可视化工作流，支持图像生成、视频生成、智能分镜及短剧创作。支持本 |
-| 7 | **waooAI/waoowaoo** | 14,287★ · 247d | C 37 | TypeScript | 2026-09-21 | 首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for c |
-| 8 | **LearnPrompt/awesome-seedance** | 1,414★ · 31d | C 38 | JavaScript | 2026-09-26 | 🎬 Evidence-led Seedance 2.5 / 2.0 prompt library: 463 cases traced to  |
-| 9 | **nexu-io/html-video** | 4,616★ · 122d | D 19 | HTML | 2026-06-21 | Programmatic video for coding agents — HTML to video on your laptop. T |
-| 10 | **dramaclaw/dramaclaw** | 6,527★ · 183d | C 42 | Python | 2026-09-24 | A general-purpose AIGC video engine: script to finished film in one pi |
+| 1 | **heygen-com/hyperframes** | 113,413★ · 290d | C 38 | TypeScript | 2026-12-24 | Open-source AI video editor: edit your footage, create and remake any  |
+| 2 | **JuneYaooo/rea-video** | 21,652★ · 57d | C 35 ⚠新仓无发版 | Python | 2026-12-24 | Reverse-engineer any video, shot by shot: filmed, AI-generated or code |
+| 3 | **OpenMontageInc/OpenMontage** | 90,871★ · 271d | D 27 | Python | 2026-12-24 | Create and edit videos with AI agents. OpenMontage is an open-source v |
+| 4 | **doorlessai/explainer-video** | 6,170★ · 19d | C 40 ⚠新仓无发版 | HTML | 2026-12-24 | Recreate the visual styles of 100+ viral YouTube 3D & animation channe |
+| 5 | **PopostAI/popost** | 10,581★ · 36d | D 18 | TypeScript | 2026-12-24 | Remake viral videos and image posts with AI agents. Turn links from 10 |
+| 6 | **hypit-ai/hypit** | 33,455★ · 149d | C 35 | TypeScript | 2026-12-24 | Clone any viral video with AI agents. Not just a script, the whole wor |
+| 7 | **nexu-io/opentv** | 2,461★ · 11d | C 42 | TypeScript | 2026-12-24 | 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama  |
+| 8 | **Vincentwei1021/video-shotcraft** | 28,849★ · 159d | D 29 ⚠关注比异常 | TypeScript | 2026-12-24 | AI video skill for Claude Code & Codex — cinematic, editable product p |
+| 9 | **latent-spaces/brag** | 24,819★ · 192d | D 25 | Python | 2026-12-21 | You built it. Now brag. Turn the project you just created into a short |
+| 10 | **sfumato-ai/tela** | 2,959★ · 26d | C 38 | C++ | 2026-12-24 | Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster th |
 
 ### E 近 7 天爆发榜（爆发度 = 7天新增 ÷ 7天前总星数）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **NVIDIA/Cosmos** | +113★/7d · 爆发 0.96% | D 24 | Jupyter Notebook | 2026-09-23 | NVIDIA Cosmos is an open platform of world models, datasets, and tools |
-| 2 | **Wan-Video/Wan2.1** | +95★/7d · 爆发 0.56% | C 36 | Python | 2026-03-05 | Wan: Open and Advanced Large-Scale Video Generative Models |
-| 3 | **hpcaitech/Open-Sora** | +60★/7d · 爆发 0.20% | C 32 | Python | 2026-04-09 | Open-Sora: Democratizing Efficient Video Production for All |
-| 4 | **Stability-AI/generative-models** | +25★/7d · 爆发 0.09% | D 17 | Python | 2025-12-16 | Generative Models by Stability AI |
+| 1 | **aigc-apps/VideoX-Fun** | +15★/7d · 爆发 0.64% | D 22 | Python | 2026-12-21 | 📹 A more flexible framework that can generate videos at any resolution |
+| 2 | **Wan-Video/Wan2.1** | +51★/7d · 爆发 0.29% | C 41 | Python | 2026-03-05 | Wan: Open and Advanced Large-Scale Video Generative Models |
+| 3 | **zai-org/CogVideo** | +25★/7d · 爆发 0.19% | D 29 | Python | 2025-11-04 | text and image to video generation: CogVideoX (2024) and CogVideo (ICL |
+| 4 | **hpcaitech/Open-Sora** | +33★/7d · 爆发 0.11% | C 32 | Python | 2026-04-09 | Open-Sora: Democratizing Efficient Video Production for All |
+| 5 | **Stability-AI/generative-models** | +26★/7d · 爆发 0.10% | D 17 | Python | 2025-12-16 | Generative Models by Stability AI |
 
 ### B 近 30 天增长（30 天新增 ★）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **NVIDIA/Cosmos** | +113★ | D 24 | Jupyter Notebook | 2026-09-23 | NVIDIA Cosmos is an open platform of world models, datasets, and tools |
-| 2 | **Wan-Video/Wan2.1** | +95★ | C 36 | Python | 2026-03-05 | Wan: Open and Advanced Large-Scale Video Generative Models |
-| 3 | **hpcaitech/Open-Sora** | +60★ | C 32 | Python | 2026-04-09 | Open-Sora: Democratizing Efficient Video Production for All |
-| 4 | **Stability-AI/generative-models** | +25★ | D 17 | Python | 2025-12-16 | Generative Models by Stability AI |
-| 5 | **aigc-apps/VideoX-Fun** | +9★ | D 22 | Python | 2026-09-24 | 📹 A more flexible framework that can generate videos at any resolution |
-| 6 | **PKU-YuanGroup/Open-Sora-Plan** | +8★ | D 16 | Python | 2026-03-08 | This project aim to reproduce Sora (Open AI T2V model), we wish the op |
-| 7 | **AILab-CVC/VideoCrafter** | +8★ | D 13 | Python | 2026-01-09 | VideoCrafter2: Overcoming Data Limitations for High-Quality Video Diff |
-| 8 | **zai-org/CogVideo** | +0★ | D 28 | Python | 2025-11-04 | text and image to video generation: CogVideoX (2024) and CogVideo (ICL |
+| 1 | **Wan-Video/Wan2.1** | +51★ | C 41 | Python | 2026-03-05 | Wan: Open and Advanced Large-Scale Video Generative Models |
+| 2 | **hpcaitech/Open-Sora** | +33★ | C 32 | Python | 2026-04-09 | Open-Sora: Democratizing Efficient Video Production for All |
+| 3 | **Stability-AI/generative-models** | +26★ | D 17 | Python | 2025-12-16 | Generative Models by Stability AI |
+| 4 | **zai-org/CogVideo** | +25★ | D 29 | Python | 2025-11-04 | text and image to video generation: CogVideoX (2024) and CogVideo (ICL |
+| 5 | **aigc-apps/VideoX-Fun** | +15★ | D 22 | Python | 2026-12-21 | 📹 A more flexible framework that can generate videos at any resolution |
+| 6 | **PKU-YuanGroup/Open-Sora-Plan** | +12★ | D 16 | Python | 2026-11-18 | This project aim to reproduce Sora (Open AI T2V model), we wish the op |
+| 7 | **NVIDIA/Cosmos** | +7★ | D 27 | Python | 2026-12-23 | NVIDIA Cosmos is an open platform of world models, datasets, and tools |
+| 8 | **AILab-CVC/VideoCrafter** | +3★ | D 13 | Python | 2026-01-09 | VideoCrafter2: Overcoming Data Limitations for High-Quality Video Diff |
 
 ### C 综合活跃（近 30 天）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **NVIDIA/Cosmos** | 15c/28p/14a | D 24 | Jupyter Notebook | 2026-09-23 | NVIDIA Cosmos is an open platform of world models, datasets, and tools |
-| 2 | **aigc-apps/VideoX-Fun** | 5c/6p/4a | D 22 | Python | 2026-09-24 | 📹 A more flexible framework that can generate videos at any resolution |
-| 3 | **hpcaitech/Open-Sora** | 0c/1p/1a | C 32 | Python | 2026-04-09 | Open-Sora: Democratizing Efficient Video Production for All |
-| 4 | **Wan-Video/Wan2.1** | 0c/1p/1a | C 36 | Python | 2026-03-05 | Wan: Open and Advanced Large-Scale Video Generative Models |
-| 5 | **PKU-YuanGroup/Open-Sora-Plan** | 0c/0p/0a | D 16 | Python | 2026-03-08 | This project aim to reproduce Sora (Open AI T2V model), we wish the op |
-| 6 | **zai-org/CogVideo** | 0c/0p/0a | D 28 | Python | 2025-11-04 | text and image to video generation: CogVideoX (2024) and CogVideo (ICL |
-| 7 | **Stability-AI/generative-models** | 0c/0p/0a | D 17 | Python | 2025-12-16 | Generative Models by Stability AI |
+| 1 | **NVIDIA/Cosmos** | 27c/71p/19a | D 27 | Python | 2026-12-23 | NVIDIA Cosmos is an open platform of world models, datasets, and tools |
+| 2 | **aigc-apps/VideoX-Fun** | 5c/5p/2a | D 22 | Python | 2026-12-21 | 📹 A more flexible framework that can generate videos at any resolution |
+| 3 | **Wan-Video/Wan2.1** | 0c/3p/3a | C 41 | Python | 2026-03-05 | Wan: Open and Advanced Large-Scale Video Generative Models |
+| 4 | **zai-org/CogVideo** | 0c/2p/2a | D 29 | Python | 2025-11-04 | text and image to video generation: CogVideoX (2024) and CogVideo (ICL |
+| 5 | **Stability-AI/generative-models** | 0c/2p/2a | D 17 | Python | 2025-12-16 | Generative Models by Stability AI |
+| 6 | **hpcaitech/Open-Sora** | 0c/0p/0a | C 32 | Python | 2026-04-09 | Open-Sora: Democratizing Efficient Video Production for All |
+| 7 | **PKU-YuanGroup/Open-Sora-Plan** | 0c/0p/0a | D 16 | Python | 2026-11-18 | This project aim to reproduce Sora (Open AI T2V model), we wish the op |
 | 8 | **AILab-CVC/VideoCrafter** | 0c/0p/0a | D 13 | Python | 2026-01-09 | VideoCrafter2: Overcoming Data Limitations for High-Quality Video Diff |
 
 ### A 累计星数
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **hpcaitech/Open-Sora** | 29,837★ | C 32 | Python | 2026-04-09 | Open-Sora: Democratizing Efficient Video Production for All |
-| 2 | **Stability-AI/generative-models** | 27,299★ | D 17 | Python | 2025-12-16 | Generative Models by Stability AI |
-| 3 | **Wan-Video/Wan2.1** | 17,047★ | C 36 | Python | 2026-03-05 | Wan: Open and Advanced Large-Scale Video Generative Models |
-| 4 | **zai-org/CogVideo** | 13,041★ | D 28 | Python | 2025-11-04 | text and image to video generation: CogVideoX (2024) and CogVideo (ICL |
-| 5 | **PKU-YuanGroup/Open-Sora-Plan** | 12,209★ | D 16 | Python | 2026-03-08 | This project aim to reproduce Sora (Open AI T2V model), we wish the op |
-| 6 | **NVIDIA/Cosmos** | 11,912★ | D 24 | Jupyter Notebook | 2026-09-23 | NVIDIA Cosmos is an open platform of world models, datasets, and tools |
-| 7 | **AILab-CVC/VideoCrafter** | 5,082★ | D 13 | Python | 2026-01-09 | VideoCrafter2: Overcoming Data Limitations for High-Quality Video Diff |
-| 8 | **aigc-apps/VideoX-Fun** | 2,258★ | D 22 | Python | 2026-09-24 | 📹 A more flexible framework that can generate videos at any resolution |
+| 1 | **hpcaitech/Open-Sora** | 30,012★ | C 32 | Python | 2026-04-09 | Open-Sora: Democratizing Efficient Video Production for All |
+| 2 | **Stability-AI/generative-models** | 27,382★ | D 17 | Python | 2025-12-16 | Generative Models by Stability AI |
+| 3 | **Wan-Video/Wan2.1** | 17,796★ | C 41 | Python | 2026-03-05 | Wan: Open and Advanced Large-Scale Video Generative Models |
+| 4 | **zai-org/CogVideo** | 13,422★ | D 29 | Python | 2025-11-04 | text and image to video generation: CogVideoX (2024) and CogVideo (ICL |
+| 5 | **NVIDIA/Cosmos** | 12,702★ | D 27 | Python | 2026-12-23 | NVIDIA Cosmos is an open platform of world models, datasets, and tools |
+| 6 | **PKU-YuanGroup/Open-Sora-Plan** | 12,213★ | D 16 | Python | 2026-11-18 | This project aim to reproduce Sora (Open AI T2V model), we wish the op |
+| 7 | **AILab-CVC/VideoCrafter** | 5,122★ | D 13 | Python | 2026-01-09 | VideoCrafter2: Overcoming Data Limitations for High-Quality Video Diff |
+| 8 | **aigc-apps/VideoX-Fun** | 2,372★ | D 22 | Python | 2026-12-21 | 📹 A more flexible framework that can generate videos at any resolution |
 
 ## 文档生成 · Documentation Generator
 
-*分类清单 22 个成熟项目 ｜ D 榜另有 37 个建仓 <12月的新仓库（GitHub Search 发现）*
+*分类清单 22 个成熟项目 ｜ D 榜另有 47 个建仓 <12月的新仓库（GitHub Search 发现）*
 
 ### ⭐ D 新秀榜（默认，建仓 <12月）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **leter/zh-tech-writing** | 239★ · 2d | D 12 ⚠新仓无发版 | - | 2026-09-24 | 写中文技术文档的 Agent Skill，基于阮一峰《中文技术文档的写作规范》：短句、平实、没有 AI 腔 |
-| 2 | **yusufkaraaslan/Skill_Seekers** | 15,034★ · 344d | D 28 | Python | 2026-09-20 | Convert documentation websites, GitHub repositories, and PDFs into Cla |
-| 3 | **repowise-dev/repowise** | 7,041★ · 187d | C 38 | Python | 2026-09-26 | Codebase intelligence for AI and humans: code health scores, auto-gene |
-| 4 | **agent0ai/dox** | 1,466★ · 117d | D 29 | - | 2026-09-01 | Self-documenting AGENTS.md |
-| 5 | **oh-my-mermaid/oh-my-mermaid** | 2,271★ · 188d | D 12 | TypeScript | 2026-04-07 | Turn complex codebases into clear, navigable architecture diagrams wit |
-| 6 | **CHENG-LIANG1/real-company-interview-ai-coding-projects** | 351★ · 31d | D 16 ⚠新仓无发版 | - | 2026-08-26 | 三个匿名化真实 AI Coding 面试项目题与一套通用解题方法 |
-| 7 | **mex-memory/mex** | 1,731★ · 189d | C 32 | TypeScript | 2026-09-25 | Team memory for engineers and their AI agents. Lives in your repo. Sha |
-| 8 | **openedclaude/claude-reviews-claude** | 1,620★ · 179d | C 37 | - | 2026-04-01 | Claude reads its own source code — 17-chapter architectural deep-dive  |
-| 9 | **westpoint-io/mimik** | 1,279★ · 190d | C 36 | TypeScript | 2026-09-25 | 🪄 A browser extension that captures your workflow as you click and tur |
-| 10 | **imxv/Pretty-mermaid-skills** | 1,478★ · 239d | D 13 | JavaScript | 2026-08-22 | AI Agent Skill to generate and render beautiful Mermaid diagrams as SV |
+| 1 | **erdog1991/pearai-editor** | 204★ · 3d | D 10 ⚠新仓无发版 | Rust | 2026-12-24 | Pearai, the open source team behind the Pearai AI code editor, ships a |
+| 2 | **clipy-recorder/video-to-markdown** | 836★ · 19d | C 45 ⚠新仓无发版 | Shell | 2026-12-06 | Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a |
+| 3 | **repowise-dev/repowise** | 8,686★ · 277d | C 45 | Python | 2026-12-24 | Open source index for coding agents. Up to 99% fewer files opened, plu |
+| 4 | **nirholas/fresh-start** | 6,213★ · 269d | D 11 ⚠高星低采用 | - | 2026-12-10 | Record of the former nirholas/claude-code mirror: the DMCA, the leak t |
+| 5 | **tanzhiping01/CarMode** | 407★ · 27d | D 11 | - | 2026-12-03 | CarMode 文档：不用车机、不用盒子的手机车联方案 —— 安装说明、兼容性、常见问题 |
+| 6 | **oil-oil/beautify-github-readme** | 2,118★ · 165d | D 16 | Python | 2026-12-17 | README design skill for Claude Code & Codex. 帮你把 GitHub README 做得好看又好懂 |
+| 7 | **oh-my-mermaid/oh-my-mermaid** | 3,544★ · 278d | D 18 | TypeScript | 2026-11-29 | Turn complex codebases into clear, navigable architecture diagrams wit |
+| 8 | **westpoint-io/mimik** | 2,908★ · 280d | C 39 | TypeScript | 2026-12-23 | 🎬 A browser extension and desktop app that turns your clicks into step |
+| 9 | **brunnojob/reporelief** | 459★ · 49d | D 3 ⚠新仓无发版 | JavaScript | 2026-12-24 | Turn repository maintenance into an actionable plan. Local-first CLI + |
+| 10 | **agent0ai/dox** | 1,563★ · 207d | C 38 | - | 2026-09-01 | Self-documenting AGENTS.md |
 
 ### E 近 7 天爆发榜（爆发度 = 7天新增 ÷ 7天前总星数）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **fuma-nama/fumadocs** | +75★/7d · 爆发 0.57% | C 34 ⚠关注比异常 | TypeScript | 2026-09-25 | The beautiful & flexible React.js docs framework. |
-| 2 | **vuejs/vitepress** | +26★/7d · 爆发 0.14% | C 41 | TypeScript | 2026-09-24 | Vite & Vue powered static site generator. |
-| 3 | **squidfunk/mkdocs-material** | +32★/7d · 爆发 0.12% | C 39 | Python | 2026-09-15 | Documentation that simply works |
-| 4 | **getzola/zola** | +18★/7d · 爆发 0.10% | C 31 | Rust | 2026-09-25 | A fast static site generator in a single binary with everything built- |
-| 5 | **docsifyjs/docsify** | +31★/7d · 爆发 0.10% | C 44 | JavaScript | 2026-09-20 | 🃏 A magical documentation site generator. |
-| 6 | **11ty/eleventy** | +18★/7d · 爆发 0.09% | D 19 ⚠高星低采用 | JavaScript | 2026-09-25 | A simpler site generator. Transforms a directory of templates (of vary |
-| 7 | **GitbookIO/gitbook** | +22★/7d · 爆发 0.08% | C 40 | TypeScript | 2026-09-25 | The open source frontend for GitBook doc sites |
-| 8 | **mkdocs/mkdocs** | +17★/7d · 爆发 0.08% | C 33 | Python | 2025-10-20 | Project documentation with Markdown. |
+| 1 | **fuma-nama/fumadocs** | +33★/7d · 爆发 0.24% | C 34 ⚠关注比异常 | TypeScript | 2026-12-24 | The beautiful & flexible React.js docs framework. |
+| 2 | **vuejs/vuepress** | +28★/7d · 爆发 0.12% | C 42 | JavaScript | 2024-08-07 | 📝 Minimalistic Vue-powered static site generator |
+| 3 | **rust-lang/mdBook** | +26★/7d · 爆发 0.12% | D 22 | Rust | 2026-12-24 | Create book from markdown files. Like Gitbook but implemented in Rust |
+| 4 | **vuejs/vitepress** | +19★/7d · 爆发 0.10% | C 37 | TypeScript | 2026-12-22 | Vite & Vue powered static site generator. |
+| 5 | **squidfunk/mkdocs-material** | +20★/7d · 爆发 0.07% | C 42 | Python | 2026-12-17 | Documentation that simply works |
+| 6 | **facebook/docusaurus** | +41★/7d · 爆发 0.06% | C 38 | TypeScript | 2026-12-24 | Easy to maintain open source documentation websites. |
+| 7 | **hexojs/hexo** | +18★/7d · 爆发 0.04% | D 22 ⚠高星低采用 | TypeScript | 2026-12-22 | A fast, simple & powerful blog framework, powered by Node.js. |
 
 ### B 近 30 天增长（30 天新增 ★）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **fuma-nama/fumadocs** | +75★ | C 34 ⚠关注比异常 | TypeScript | 2026-09-25 | The beautiful & flexible React.js docs framework. |
-| 2 | **squidfunk/mkdocs-material** | +32★ | C 39 | Python | 2026-09-15 | Documentation that simply works |
-| 3 | **docsifyjs/docsify** | +31★ | C 44 | JavaScript | 2026-09-20 | 🃏 A magical documentation site generator. |
-| 4 | **vuejs/vitepress** | +26★ | C 41 | TypeScript | 2026-09-24 | Vite & Vue powered static site generator. |
-| 5 | **GitbookIO/gitbook** | +22★ | C 40 | TypeScript | 2026-09-25 | The open source frontend for GitBook doc sites |
-| 6 | **getzola/zola** | +18★ | C 31 | Rust | 2026-09-25 | A fast static site generator in a single binary with everything built- |
-| 7 | **11ty/eleventy** | +18★ | D 19 ⚠高星低采用 | JavaScript | 2026-09-25 | A simpler site generator. Transforms a directory of templates (of vary |
-| 8 | **mkdocs/mkdocs** | +17★ | C 33 | Python | 2025-10-20 | Project documentation with Markdown. |
-| 9 | **hexojs/hexo** | +14★ | D 22 ⚠高星低采用 | TypeScript | 2026-08-29 | A fast, simple & powerful blog framework, powered by Node.js. |
-| 10 | **vuejs/vuepress** | +13★ | C 42 | JavaScript | 2024-08-07 | 📝 Minimalistic Vue-powered static site generator |
+| 1 | **facebook/docusaurus** | +41★ | C 38 | TypeScript | 2026-12-24 | Easy to maintain open source documentation websites. |
+| 2 | **fuma-nama/fumadocs** | +33★ | C 34 ⚠关注比异常 | TypeScript | 2026-12-24 | The beautiful & flexible React.js docs framework. |
+| 3 | **vuejs/vuepress** | +28★ | C 42 | JavaScript | 2024-08-07 | 📝 Minimalistic Vue-powered static site generator |
+| 4 | **rust-lang/mdBook** | +26★ | D 22 | Rust | 2026-12-24 | Create book from markdown files. Like Gitbook but implemented in Rust |
+| 5 | **squidfunk/mkdocs-material** | +20★ | C 42 | Python | 2026-12-17 | Documentation that simply works |
+| 6 | **vuejs/vitepress** | +19★ | C 37 | TypeScript | 2026-12-22 | Vite & Vue powered static site generator. |
+| 7 | **hexojs/hexo** | +18★ | D 22 ⚠高星低采用 | TypeScript | 2026-12-22 | A fast, simple & powerful blog framework, powered by Node.js. |
+| 8 | **HugoBlox/hugo-blox-builder** | +13★ | B 55 | HTML | 2026-08-04 | 🧱 Describe your site, AI builds it, you own it as Markdown. Snap toget |
+| 9 | **getzola/zola** | +13★ | D 25 | Rust | 2026-12-21 | A fast static site generator in a single binary with everything built- |
+| 10 | **docsifyjs/docsify** | +11★ | C 43 | JavaScript | 2026-12-24 | 🃏 A magical documentation site generator. |
 
 ### C 综合活跃（近 30 天）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **fuma-nama/fumadocs** | 110c/40p/8a (bot 16/56) | C 34 ⚠关注比异常 | TypeScript | 2026-09-25 | The beautiful & flexible React.js docs framework. |
-| 2 | **facebook/docusaurus** | 79c/83p/21a (bot 17/100) ⚠截断 | C 38 | TypeScript | 2026-09-25 | Easy to maintain open source documentation websites. |
-| 3 | **GitbookIO/gitbook** | 67c/76p/14a | C 40 | TypeScript | 2026-09-25 | The open source frontend for GitBook doc sites |
-| 4 | **google/docsy** | 56c/63p/4a (bot 5/68) | B 56 | JavaScript | 2026-09-24 | Hugo theme for open source documentation |
-| 5 | **readthedocs/readthedocs.org** | 43c/53p/12a (bot 4/57) | B 69 | Python | 2026-09-25 | The source code that powers readthedocs.org |
-| 6 | **vuejs/vitepress** | 46c/50p/16a (bot 1/51) | C 41 | TypeScript | 2026-09-24 | Vite & Vue powered static site generator. |
-| 7 | **doxygen/doxygen** | 75c/34p/9a | C 47 | C++ | 2026-09-25 | Official doxygen git repository |
-| 8 | **sphinx-doc/sphinx** | 1c/40p/29a | B 55 | Python | 2026-09-21 | The Sphinx documentation generator |
-| 9 | **rust-lang/mdBook** | 48c/15p/9a (bot 4/19) | D 22 | Rust | 2026-09-18 | Create book from markdown files. Like Gitbook but implemented in Rust |
-| 10 | **getzola/zola** | 21c/10p/5a | C 31 | Rust | 2026-09-25 | A fast static site generator in a single binary with everything built- |
+| 1 | **fuma-nama/fumadocs** | 280c/64p/12a (bot 36/100) ⚠截断 | C 34 ⚠关注比异常 | TypeScript | 2026-12-24 | The beautiful & flexible React.js docs framework. |
+| 2 | **GitbookIO/gitbook** | 155c/99p/14a (bot 1/100) ⚠截断 | C 40 | TypeScript | 2026-12-24 | The open source frontend for GitBook doc sites |
+| 3 | **sphinx-doc/sphinx** | 8c/100p/56a ⚠截断 | B 55 | Python | 2026-12-21 | The Sphinx documentation generator |
+| 4 | **facebook/docusaurus** | 167c/75p/1a (bot 25/100) ⚠截断 | C 38 | TypeScript | 2026-12-24 | Easy to maintain open source documentation websites. |
+| 5 | **readthedocs/readthedocs.org** | 53c/85p/11a (bot 5/90) | B 69 | Python | 2026-12-24 | The source code that powers readthedocs.org |
+| 6 | **doxygen/doxygen** | 123c/36p/12a | C 48 | C++ | 2026-12-24 | Official doxygen git repository |
+| 7 | **google/docsy** | 65c/41p/3a (bot 28/69) | B 52 | JavaScript | 2026-12-24 | Hugo theme for open source documentation |
+| 8 | **vuejs/vitepress** | 7c/31p/27a (bot 3/34) | C 37 | TypeScript | 2026-12-22 | Vite & Vue powered static site generator. |
+| 9 | **rust-lang/mdBook** | 51c/23p/9a (bot 7/30) | D 22 | Rust | 2026-12-24 | Create book from markdown files. Like Gitbook but implemented in Rust |
+| 10 | **docsifyjs/docsify** | 12c/19p/16a (bot 9/28) | C 43 | JavaScript | 2026-12-24 | 🃏 A magical documentation site generator. |
 
 ### A 累计星数
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **facebook/docusaurus** | 66,343★ | C 38 | TypeScript | 2026-09-25 | Easy to maintain open source documentation websites. |
-| 2 | **hexojs/hexo** | 41,781★ | D 22 ⚠高星低采用 | TypeScript | 2026-08-29 | A fast, simple & powerful blog framework, powered by Node.js. |
-| 3 | **docsifyjs/docsify** | 31,528★ | C 44 | JavaScript | 2026-09-20 | 🃏 A magical documentation site generator. |
-| 4 | **GitbookIO/gitbook** | 29,043★ | C 40 | TypeScript | 2026-09-25 | The open source frontend for GitBook doc sites |
-| 5 | **squidfunk/mkdocs-material** | 27,504★ | C 39 | Python | 2026-09-15 | Documentation that simply works |
-| 6 | **vuejs/vuepress** | 22,727★ | C 42 | JavaScript | 2024-08-07 | 📝 Minimalistic Vue-powered static site generator |
-| 7 | **mkdocs/mkdocs** | 22,469★ | C 33 | Python | 2025-10-20 | Project documentation with Markdown. |
-| 8 | **rust-lang/mdBook** | 22,175★ | D 22 | Rust | 2026-09-18 | Create book from markdown files. Like Gitbook but implemented in Rust |
-| 9 | **11ty/eleventy** | 19,934★ | D 19 ⚠高星低采用 | JavaScript | 2026-09-25 | A simpler site generator. Transforms a directory of templates (of vary |
-| 10 | **vuejs/vitepress** | 18,349★ | C 41 | TypeScript | 2026-09-24 | Vite & Vue powered static site generator. |
+| 1 | **facebook/docusaurus** | 66,999★ | C 38 | TypeScript | 2026-12-24 | Easy to maintain open source documentation websites. |
+| 2 | **hexojs/hexo** | 41,793★ | D 22 ⚠高星低采用 | TypeScript | 2026-12-22 | A fast, simple & powerful blog framework, powered by Node.js. |
+| 3 | **docsifyjs/docsify** | 31,626★ | C 43 | JavaScript | 2026-12-24 | 🃏 A magical documentation site generator. |
+| 4 | **GitbookIO/gitbook** | 29,159★ | C 40 | TypeScript | 2026-12-24 | The open source frontend for GitBook doc sites |
+| 5 | **squidfunk/mkdocs-material** | 27,697★ | C 42 | Python | 2026-12-17 | Documentation that simply works |
+| 6 | **vuejs/vuepress** | 22,701★ | C 42 | JavaScript | 2024-08-07 | 📝 Minimalistic Vue-powered static site generator |
+| 7 | **mkdocs/mkdocs** | 22,618★ | C 33 | Python | 2025-10-20 | Project documentation with Markdown. |
+| 8 | **rust-lang/mdBook** | 22,425★ | D 22 | Rust | 2026-12-24 | Create book from markdown files. Like Gitbook but implemented in Rust |
+| 9 | **11ty/eleventy** | 20,103★ | D 26 ⚠高星低采用 | JavaScript | 2026-12-23 | A simpler site generator. Transforms a directory of templates (of vary |
+| 10 | **vuejs/vitepress** | 18,616★ | C 37 | TypeScript | 2026-12-22 | Vite & Vue powered static site generator. |
 
 ## 游戏引擎 · Game Engine
 
-*分类清单 50 个成熟项目 ｜ D 榜另有 40 个建仓 <12月的新仓库（GitHub Search 发现）*
+*分类清单 50 个成熟项目 ｜ D 榜另有 86 个建仓 <12月的新仓库（GitHub Search 发现）*
 
 ### ⭐ D 新秀榜（默认，建仓 <12月）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **Donchitos/Claude-Code-Game-Studios** | 25,444★ · 226d | C 32 | Shell | 2026-09-24 | Turn Claude Code into a full game dev studio — 49 AI agents, 72 workfl |
-| 2 | **Facepunch/sbox-public** | 6,474★ · 306d | D 28 | C# | 2026-09-25 | s&box is a modern game engine, built on Valve's Source 2 and the lates |
-| 3 | **Junchao-cs/SolarWM** | 712★ · 36d | D 18 ⚠新仓无发版 | Python | 2026-09-22 | Open data and scalable training for long-horizon video world models. |
-| 4 | **aldegad/sprite-gen** | 1,873★ · 137d | C 34 | Python | 2026-09-26 | Generate clean 2D game sprites & animation atlases — component-row pip |
-| 5 | **gamedev-skills/awesome-gamedev-agent-skills** | 1,161★ · 94d | D 29 | Python | 2026-09-25 | 73 game-dev skills for AI coding agents — Godot, Unity, Unreal, Phaser |
-| 6 | **iamlukethedev/Claw3D** | 2,256★ · 195d | C 46 | TypeScript | 2026-08-21 | Claw3D is an open source 3D engine built on OpenClaw for creating game |
-| 7 | **scenario-labs/skills** | 516★ · 45d | C 34 | Python | 2026-09-26 | Get production-ready images, video, audio, and 3D from any AI agent: s |
-| 8 | **zenstory-ai/novel-to-game** | 801★ · 70d | D 24 | Markdown | 2026-09-21 | Agent skills for source-grounded novel-to-game adaptation (小说改编游戏 / st |
-| 9 | **iamlukethedev/Hermes3D** | 422★ · 40d | D 24 ⚠新仓无发版 | TypeScript | 2026-08-29 | Hermes3D is an open source 3D engine built on Hermes Agents for creati |
-| 10 | **Hugo-Dz/spritefusion-pixel-snapper** | 3,202★ · 306d | D 25 | Rust | 2026-07-16 | A tool to snap pixels to a perfect grid. Designed to fix messy and inc |
+| 1 | **nexu-io/opengame** | 7,634★ · 30d | D 21 ⚠新仓无发版 | TypeScript | 2026-12-24 | The Super Game Agent — ship your first $100K game with AI. Unity & Unr |
+| 2 | **patch-gg/pixelfx** | 14,003★ · 56d | D 17 ⚠新仓无发版 | JavaScript | 2026-11-13 | 244 pixel art effects, every one a small piece of code. Plus a Claude  |
+| 3 | **horizon-rust/horizon** | 16,030★ · 83d | B 51 | Rust | 2026-12-24 | Minecraft 26.4 rewritten in Rust. |
+| 4 | **Donchitos/Claude-Code-Game-Studios** | 44,329★ · 316d | D 22 | Shell | 2026-11-09 | Turn Claude Code into a full game dev studio — 49 AI agents, 75 workfl |
+| 5 | **cayden970207/nb3-pixel-character-craft** | 1,682★ · 12d | D 14 ⚠新仓无发版 | Python | 2026-12-18 | Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character |
+| 6 | **gamedev-skills/awesome-gamedev-agent-skills** | 17,838★ · 184d | C 34 | Python | 2026-12-20 | Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game |
+| 7 | **shinyobjectz/raea** | 6,548★ · 68d | C 37 | TypeScript | 2026-12-24 | Render Anything Engine: tell your AI what to make. Videos, motion grap |
+| 8 | **danielwh2/ply2d** | 3,129★ · 35d | D 23 | TypeScript | 2026-12-17 | ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importer |
+| 9 | **EL4CTEO/rust-blender-mcp** | 1,735★ · 22d | C 37 | Rust | 2026-12-23 | Blender MCP, in Rust. 20x faster tool calls. |
+| 10 | **voyager-so/physika** | 652★ · 9d | D 16 | C++ | 2026-12-20 | Physics engine for AI agents. Rigid bodies, fracture and destruction f |
 
 ### E 近 7 天爆发榜（爆发度 = 7天新增 ÷ 7天前总星数）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **4ian/GDevelop** | +126★/7d · 爆发 0.47% | D 29 | JavaScript | 2026-09-25 | 🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed f |
-| 2 | **playcanvas/engine** | +43★/7d · 爆发 0.25% | C 44 | JavaScript | 2026-09-26 | Powerful web graphics runtime built on WebGL, WebGPU, WebXR and glTF |
-| 3 | **o3de/o3de** | +23★/7d · 爆发 0.24% | C 48 | C++ | 2026-09-26 | Open 3D Engine (O3DE) is an Apache 2.0-licensed multi-platform 3D engi |
-| 4 | **love2d/love** | +20★/7d · 爆发 0.23% | D 26 | C++ | 2026-09-20 | LÖVE is an awesome 2D game framework for Lua. |
-| 5 | **godotengine/godot** | +147★/7d · 爆发 0.12% | C 48 | C++ | 2026-09-25 | Godot Engine – Multi-platform 2D and 3D game engine |
-| 6 | **raysan5/raylib** | +40★/7d · 爆发 0.11% | C 30 | C | 2026-09-25 | A simple and easy-to-use library to enjoy videogames programming |
-| 7 | **BabylonJS/Babylon.js** | +17★/7d · 爆发 0.07% | B 50 | TypeScript | 2026-09-26 | Babylon.js is a powerful, beautiful, simple, and open game and renderi |
-| 8 | **pixijs/pixijs** | +26★/7d · 爆发 0.05% | C 37 | TypeScript | 2026-09-25 | The HTML5 Creation Engine: Create beautiful digital content with the f |
+| 1 | **4ian/GDevelop** | +85★/7d · 爆发 0.28% | C 32 | JavaScript | 2026-12-24 | 🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed f |
+| 2 | **bevyengine/bevy** | +135★/7d · 爆发 0.27% | D 25 | Rust | 2026-12-24 | A refreshingly simple data-driven game engine built in Rust |
+| 3 | **love2d/love** | +17★/7d · 爆发 0.19% | D 26 | C++ | 2026-12-22 | LÖVE is an awesome 2D game framework for Lua. |
+| 4 | **o3de/o3de** | +18★/7d · 爆发 0.18% | C 48 | C++ | 2026-12-24 | Open 3D Engine (O3DE) is an Apache 2.0-licensed multi-platform 3D engi |
+| 5 | **raysan5/raylib** | +54★/7d · 爆发 0.15% | C 30 | C | 2026-12-24 | A simple and easy-to-use library to enjoy videogames programming |
+| 6 | **godotengine/godot** | +181★/7d · 爆发 0.15% | B 52 | C++ | 2026-12-22 | Godot Engine – Multi-platform 2D and 3D game engine |
+| 7 | **OpenRCT2/OpenRCT2** | +16★/7d · 爆发 0.10% | C 36 | C++ | 2026-12-24 | An open source re-implementation of RollerCoaster Tycoon 2 🎢 |
 
 ### B 近 30 天增长（30 天新增 ★）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **godotengine/godot** | +147★ | C 48 | C++ | 2026-09-25 | Godot Engine – Multi-platform 2D and 3D game engine |
-| 2 | **4ian/GDevelop** | +126★ | D 29 | JavaScript | 2026-09-25 | 🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed f |
-| 3 | **playcanvas/engine** | +43★ | C 44 | JavaScript | 2026-09-26 | Powerful web graphics runtime built on WebGL, WebGPU, WebXR and glTF |
-| 4 | **raysan5/raylib** | +40★ | C 30 | C | 2026-09-25 | A simple and easy-to-use library to enjoy videogames programming |
-| 5 | **pixijs/pixijs** | +26★ | C 37 | TypeScript | 2026-09-25 | The HTML5 Creation Engine: Create beautiful digital content with the f |
-| 6 | **o3de/o3de** | +23★ | C 48 | C++ | 2026-09-26 | Open 3D Engine (O3DE) is an Apache 2.0-licensed multi-platform 3D engi |
-| 7 | **love2d/love** | +20★ | D 26 | C++ | 2026-09-20 | LÖVE is an awesome 2D game framework for Lua. |
-| 8 | **BabylonJS/Babylon.js** | +17★ | B 50 | TypeScript | 2026-09-26 | Babylon.js is a powerful, beautiful, simple, and open game and renderi |
-| 9 | **SFTtech/openage** | +12★ | D 28 | Python | 2026-09-26 | Clone of the Age of Empires II engine 🚀 |
-| 10 | **libgdx/libgdx** | +11★ | B 62 | Java | 2026-09-24 | Desktop/Android/HTML5/iOS Java game development framework |
+| 1 | **godotengine/godot** | +181★ | B 52 | C++ | 2026-12-22 | Godot Engine – Multi-platform 2D and 3D game engine |
+| 2 | **bevyengine/bevy** | +135★ | D 25 | Rust | 2026-12-24 | A refreshingly simple data-driven game engine built in Rust |
+| 3 | **4ian/GDevelop** | +85★ | C 32 | JavaScript | 2026-12-24 | 🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed f |
+| 4 | **raysan5/raylib** | +54★ | C 30 | C | 2026-12-24 | A simple and easy-to-use library to enjoy videogames programming |
+| 5 | **o3de/o3de** | +18★ | C 48 | C++ | 2026-12-24 | Open 3D Engine (O3DE) is an Apache 2.0-licensed multi-platform 3D engi |
+| 6 | **love2d/love** | +17★ | D 26 | C++ | 2026-12-22 | LÖVE is an awesome 2D game framework for Lua. |
+| 7 | **OpenRCT2/OpenRCT2** | +16★ | C 36 | C++ | 2026-12-24 | An open source re-implementation of RollerCoaster Tycoon 2 🎢 |
+| 8 | **turanszkij/WickedEngine** | +14★ | C 36 | C++ | 2026-12-24 | 3D engine with modern graphics |
+| 9 | **OpenRA/OpenRA** | +14★ | C 43 | C# | 2026-12-20 | Open Source real-time strategy game engine for early Westwood games su |
+| 10 | **SFTtech/openage** | +13★ | D 28 | Python | 2026-12-23 | Clone of the Age of Empires II engine 🚀 |
 
 ### C 综合活跃（近 30 天）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **godotengine/godot** | 669c/100p/60a ⚠截断 | C 48 | C++ | 2026-09-25 | Godot Engine – Multi-platform 2D and 3D game engine |
-| 2 | **hajimehoshi/ebiten** | 504c/100p/6a ⚠截断 | C 33 | Go | 2026-09-26 | A dead simple 2D game engine for Go |
-| 3 | **stride3d/stride** | 366c/79p/16a | C 44 | C# | 2026-09-25 | Stride (formerly Xenko), a free and open-source cross-platform C# game |
-| 4 | **playcanvas/engine** | 297c/100p/8a ⚠截断 | C 44 | JavaScript | 2026-09-26 | Powerful web graphics runtime built on WebGL, WebGPU, WebXR and glTF |
-| 5 | **bevyengine/bevy** | 243c/90p/38a (bot 10/100) ⚠截断 | C 31 | Rust | 2026-09-25 | A refreshingly simple data-driven game engine built in Rust |
-| 6 | **OpenRCT2/OpenRCT2** | 165c/100p/30a ⚠截断 | C 36 | C++ | 2026-09-25 | An open source re-implementation of RollerCoaster Tycoon 2 🎢 |
-| 7 | **BabylonJS/Babylon.js** | 97c/88p/23a (bot 9/97) | B 50 | TypeScript | 2026-09-26 | Babylon.js is a powerful, beautiful, simple, and open game and renderi |
-| 8 | **o3de/o3de** | 85c/94p/21a | C 48 | C++ | 2026-09-26 | Open 3D Engine (O3DE) is an Apache 2.0-licensed multi-platform 3D engi |
-| 9 | **raysan5/raylib** | 87c/74p/47a | C 30 | C | 2026-09-25 | A simple and easy-to-use library to enjoy videogames programming |
-| 10 | **4ian/GDevelop** | 98c/84p/7a (bot 16/100) ⚠截断 | D 29 | JavaScript | 2026-09-25 | 🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed f |
+| 1 | **stride3d/stride** | 905c/99p/14a (bot 1/100) ⚠截断 | C 46 | C# | 2026-12-24 | Stride (formerly Xenko), a free and open-source cross-platform C# game |
+| 2 | **godotengine/godot** | 675c/100p/61a ⚠截断 | B 52 | C++ | 2026-12-22 | Godot Engine – Multi-platform 2D and 3D game engine |
+| 3 | **bevyengine/bevy** | 256c/98p/49a (bot 2/100) ⚠截断 | D 25 | Rust | 2026-12-24 | A refreshingly simple data-driven game engine built in Rust |
+| 4 | **BabylonJS/Babylon.js** | 228c/99p/24a (bot 1/100) ⚠截断 | B 50 | TypeScript | 2026-12-24 | Babylon.js is a powerful, beautiful, simple, and open game and renderi |
+| 5 | **playcanvas/engine** | 146c/100p/13a ⚠截断 | C 40 | JavaScript | 2026-12-24 | Open-source web graphics engine built on WebGPU and WebGL2 |
+| 6 | **OpenRCT2/OpenRCT2** | 123c/98p/29a | C 36 | C++ | 2026-12-24 | An open source re-implementation of RollerCoaster Tycoon 2 🎢 |
+| 7 | **4ian/GDevelop** | 153c/91p/13a (bot 9/100) ⚠截断 | C 32 | JavaScript | 2026-12-24 | 🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed f |
+| 8 | **pixijs/pixijs** | 37c/100p/60a ⚠截断 | C 37 | TypeScript | 2026-12-23 | The HTML5 Creation Engine: Create beautiful games, apps and interactiv |
+| 9 | **o3de/o3de** | 65c/100p/16a ⚠截断 | C 48 | C++ | 2026-12-24 | Open 3D Engine (O3DE) is an Apache 2.0-licensed multi-platform 3D engi |
+| 10 | **FlaxEngine/FlaxEngine** | 218c/43p/13a | D 28 | C++ | 2026-12-22 | Flax Engine – multi-platform 3D game engine |
 
 ### A 累计星数
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **godotengine/godot** | 117,792★ | C 48 | C++ | 2026-09-25 | Godot Engine – Multi-platform 2D and 3D game engine |
-| 2 | **bevyengine/bevy** | 48,385★ | C 31 | Rust | 2026-09-25 | A refreshingly simple data-driven game engine built in Rust |
-| 3 | **pixijs/pixijs** | 48,228★ | C 37 | TypeScript | 2026-09-25 | The HTML5 Creation Engine: Create beautiful digital content with the f |
-| 4 | **raysan5/raylib** | 34,872★ | C 30 | C | 2026-09-25 | A simple and easy-to-use library to enjoy videogames programming |
-| 5 | **4ian/GDevelop** | 26,870★ | D 29 | JavaScript | 2026-09-25 | 🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed f |
-| 6 | **BabylonJS/Babylon.js** | 26,113★ | B 50 | TypeScript | 2026-09-26 | Babylon.js is a powerful, beautiful, simple, and open game and renderi |
-| 7 | **libgdx/libgdx** | 25,410★ | B 62 | Java | 2026-09-24 | Desktop/Android/HTML5/iOS Java game development framework |
-| 8 | **cocos2d/cocos2d-x** | 19,193★ | B 59 | C++ | 2025-05-09 | Cocos2d-x is a suite of open-source, cross-platform, game-development  |
-| 9 | **OpenRA/OpenRA** | 17,438★ | C 43 | C# | 2026-09-25 | Open Source real-time strategy game engine for early Westwood games su |
-| 10 | **playcanvas/engine** | 16,928★ | C 44 | JavaScript | 2026-09-26 | Powerful web graphics runtime built on WebGL, WebGPU, WebXR and glTF |
+| 1 | **godotengine/godot** | 122,740★ | B 52 | C++ | 2026-12-22 | Godot Engine – Multi-platform 2D and 3D game engine |
+| 2 | **bevyengine/bevy** | 50,816★ | D 25 | Rust | 2026-12-24 | A refreshingly simple data-driven game engine built in Rust |
+| 3 | **pixijs/pixijs** | 49,309★ | C 37 | TypeScript | 2026-12-23 | The HTML5 Creation Engine: Create beautiful games, apps and interactiv |
+| 4 | **raysan5/raylib** | 36,109★ | C 30 | C | 2026-12-24 | A simple and easy-to-use library to enjoy videogames programming |
+| 5 | **4ian/GDevelop** | 30,500★ | C 32 | JavaScript | 2026-12-24 | 🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed f |
+| 6 | **BabylonJS/Babylon.js** | 26,790★ | B 50 | TypeScript | 2026-12-24 | Babylon.js is a powerful, beautiful, simple, and open game and renderi |
+| 7 | **libgdx/libgdx** | 25,673★ | B 62 | Java | 2026-12-20 | Desktop/Android/HTML5/iOS Java game development framework |
+| 8 | **cocos2d/cocos2d-x** | 19,290★ | B 59 | C++ | 2025-05-09 | Cocos2d-x is a suite of open-source, cross-platform, game-development  |
+| 9 | **OpenRA/OpenRA** | 18,007★ | C 43 | C# | 2026-12-20 | Open Source real-time strategy game engine for early Westwood games su |
+| 10 | **playcanvas/engine** | 17,579★ | C 40 | JavaScript | 2026-12-24 | Open-source web graphics engine built on WebGPU and WebGL2 |
 
 ## Web 框架 · Web Framework
 
-*分类清单 50 个成熟项目 ｜ D 榜另有 4 个建仓 <12月的新仓库（GitHub Search 发现）*
+*分类清单 50 个成熟项目 ｜ D 榜另有 21 个建仓 <12月的新仓库（GitHub Search 发现）*
 
 ### ⭐ D 新秀榜（默认，建仓 <12月）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **ultimo-rs/ultimo** | 775★ · 309d | D 22 | Rust | 2026-09-22 | Rust web framework with automatic TypeScript client generation |
-| 2 | **justrach/merjs** | 354★ · 207d | D 18 | Zig | 2026-08-26 | A Zig-native web framework. File-based routing, SSR, type-safe APIs, W |
-| 3 | **ziex-dev/ziex** | 350★ · 332d | D 21 | Zig | 2026-09-25 | Full-stack web framework for Zig. HTML syntax within Zig code, just li |
-| 4 | **nelthaarion/breeze** | 213★ · 332d | C 44 | Go | 2026-09-17 | Breeze — High-Performance Golang Web Framework |
+| 1 | **opendev50/devart-dbforge-studio-sql-server-7** | 360★ · 11d | D 10 ⚠新仓无发版 | Rust | 2026-12-17 | For SQL Server database developers, Devart dbForge Studio for SQL Serv |
+| 2 | **syncshort/devart-dbforge-studio-oracle-6** | 352★ · 11d | D 10 ⚠新仓无发版 | Rust | 2026-12-17 | DbForge Studio for Oracle is a database development IDE for Oracle on  |
+| 3 | **umeshyakovlev/devart-dbforge-studio-mysql-10** | 351★ · 11d | D 10 ⚠新仓无发版 | Rust | 2026-12-17 | Devart dbForge Studio for MySQL 10 is an IDE for MySQL and MariaDB dat |
+| 4 | **sandrepo2006/devart-dbforge-studio-postgresql-3** | 337★ · 11d | D 10 ⚠新仓无发版 | Rust | 2026-12-17 | Devart's DbForge Studio for PostgreSQL 3 provides a Windows IDE for da |
+| 5 | **Ann4227/ampl** | 354★ · 12d | D 10 ⚠新仓无发版 | Rust | 2026-12-24 | For Windows users who want a local music player, Ampl plays your libra |
+| 6 | **bharatt2002/uad-lexicon-224** | 350★ · 12d | D 13 | Rust | 2026-12-24 | Emulates the Lexicon 224 digital reverb and its LARC controller as a W |
+| 7 | **alekseevelena50/uad-teletronix-la-2a** | 349★ · 12d | D 10 ⚠新仓无发版 | Rust | 2026-12-24 | Universal Audio ships the Teletronix LA-2A leveling amplifier as a Win |
+| 8 | **Fernandob1985/micro** | 348★ · 12d | D 13 | Rust | 2026-12-24 | Tracks activity, calories and sleep with a minimalist interface in the |
+| 9 | **vaxcer/vaxcer** | 380★ · 21d | C 48 ⚠新仓无发版 | Kotlin | 2026-12-24 | A non-blocking Kotlin web framework built on Netty. Define HTTP routes |
+| 10 | **pihedy/laravel-cobol** | 278★ · 23d | C 32 | COBOL | 2026-12-08 | The COBOL framework for ambitious mainframe applications. AI-first, 19 |
 
 ### E 近 7 天爆发榜（爆发度 = 7天新增 ÷ 7天前总星数）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **tokio-rs/axum** | +58★/7d · 爆发 0.21% | D 23 | Rust | 2026-09-25 | HTTP routing and request-handling library for Rust that focuses on erg |
-| 2 | **go-chi/chi** | +23★/7d · 爆发 0.10% | D 28 | Go | 2026-09-18 | lightweight, idiomatic and composable router for building Go HTTP serv |
-| 3 | **laravel/laravel** | +62★/7d · 爆发 0.07% | B 55 | Blade | 2026-08-25 | Laravel is a web application framework with expressive, elegant syntax |
-| 4 | **nestjs/nest** | +52★/7d · 爆发 0.07% | C 43 | TypeScript | 2026-09-25 | A progressive Node.js framework for building efficient, scalable, and  |
-| 5 | **django/django** | +53★/7d · 爆发 0.06% | C 49 | Python | 2026-09-26 | The Web framework for perfectionists with deadlines. |
-| 6 | **strapi/strapi** | +41★/7d · 爆发 0.06% | C 46 | TypeScript | 2026-09-25 | 🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript |
-| 7 | **dotnet/aspnetcore** | +20★/7d · 爆发 0.05% | B 60 | C# | 2026-09-26 | ASP.NET Core is a cross-platform .NET framework for building modern cl |
-| 8 | **gin-gonic/gin** | +44★/7d · 爆发 0.05% | D 27 | Go | 2026-09-25 | Gin is a high-performance HTTP web framework written in Go. It provide |
-| 9 | **labstack/echo** | +15★/7d · 爆发 0.05% | C 33 | Go | 2026-09-21 | High performance, minimalist Go web framework |
-| 10 | **spring-projects/spring-boot** | +33★/7d · 爆发 0.04% | B 66 | Java | 2026-09-26 | Spring Boot helps you to create Spring-powered, production-grade appli |
+| 1 | **tokio-rs/axum** | +63★/7d · 爆发 0.22% | D 27 | Rust | 2026-12-23 | HTTP routing and request-handling library for Rust that focuses on erg |
+| 2 | **go-chi/chi** | +23★/7d · 爆发 0.10% | D 23 | Go | 2026-12-07 | lightweight, idiomatic and composable router for building Go HTTP serv |
+| 3 | **nestjs/nest** | +58★/7d · 爆发 0.07% | C 43 | TypeScript | 2026-12-24 | A progressive TypeScript framework for Node.js backends: from a small  |
+| 4 | **dotnet/aspnetcore** | +28★/7d · 爆发 0.07% | B 60 | C# | 2026-12-24 | ASP.NET Core is a cross-platform .NET framework for building modern cl |
+| 5 | **fastify/fastify** | +27★/7d · 爆发 0.07% | C 38 | JavaScript | 2026-12-23 | Fast and low overhead web framework, for Node.js |
+| 6 | **gin-gonic/gin** | +57★/7d · 爆发 0.06% | D 27 | Go | 2026-12-24 | Gin is a high-performance HTTP web framework written in Go. It provide |
+| 7 | **spring-projects/spring-boot** | +50★/7d · 爆发 0.06% | A 72 | Java | 2026-12-22 | Spring Boot helps you to create Spring-powered, production-grade appli |
+| 8 | **django/django** | +52★/7d · 爆发 0.06% | C 49 | Python | 2026-12-22 | The Web framework for perfectionists with deadlines. |
+| 9 | **meteor/meteor** | +25★/7d · 爆发 0.06% | C 49 | JavaScript | 2026-12-24 | Meteor, the JavaScript App Platform |
+| 10 | **expressjs/express** | +35★/7d · 爆发 0.05% | B 58 | JavaScript | 2026-12-01 | Fast, unopinionated, minimalist web framework for node. |
 
 ### B 近 30 天增长（30 天新增 ★）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **laravel/laravel** | +62★ | B 55 | Blade | 2026-08-25 | Laravel is a web application framework with expressive, elegant syntax |
-| 2 | **tokio-rs/axum** | +58★ | D 23 | Rust | 2026-09-25 | HTTP routing and request-handling library for Rust that focuses on erg |
-| 3 | **django/django** | +53★ | C 49 | Python | 2026-09-26 | The Web framework for perfectionists with deadlines. |
-| 4 | **nestjs/nest** | +52★ | C 43 | TypeScript | 2026-09-25 | A progressive Node.js framework for building efficient, scalable, and  |
-| 5 | **gin-gonic/gin** | +44★ | D 27 | Go | 2026-09-25 | Gin is a high-performance HTTP web framework written in Go. It provide |
-| 6 | **strapi/strapi** | +41★ | C 46 | TypeScript | 2026-09-25 | 🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript |
-| 7 | **spring-projects/spring-boot** | +33★ | B 66 | Java | 2026-09-26 | Spring Boot helps you to create Spring-powered, production-grade appli |
-| 8 | **expressjs/express** | +26★ | B 62 | JavaScript | 2026-09-15 | Fast, unopinionated, minimalist web framework for node. |
-| 9 | **go-chi/chi** | +23★ | D 28 | Go | 2026-09-18 | lightweight, idiomatic and composable router for building Go HTTP serv |
-| 10 | **dotnet/aspnetcore** | +20★ | B 60 | C# | 2026-09-26 | ASP.NET Core is a cross-platform .NET framework for building modern cl |
+| 1 | **tokio-rs/axum** | +63★ | D 27 | Rust | 2026-12-23 | HTTP routing and request-handling library for Rust that focuses on erg |
+| 2 | **nestjs/nest** | +58★ | C 43 | TypeScript | 2026-12-24 | A progressive TypeScript framework for Node.js backends: from a small  |
+| 3 | **gin-gonic/gin** | +57★ | D 27 | Go | 2026-12-24 | Gin is a high-performance HTTP web framework written in Go. It provide |
+| 4 | **django/django** | +52★ | C 49 | Python | 2026-12-22 | The Web framework for perfectionists with deadlines. |
+| 5 | **spring-projects/spring-boot** | +50★ | A 72 | Java | 2026-12-22 | Spring Boot helps you to create Spring-powered, production-grade appli |
+| 6 | **expressjs/express** | +35★ | B 58 | JavaScript | 2026-12-01 | Fast, unopinionated, minimalist web framework for node. |
+| 7 | **strapi/strapi** | +34★ | C 46 | TypeScript | 2026-12-24 | 🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript |
+| 8 | **dotnet/aspnetcore** | +28★ | B 60 | C# | 2026-12-24 | ASP.NET Core is a cross-platform .NET framework for building modern cl |
+| 9 | **fastify/fastify** | +27★ | C 38 | JavaScript | 2026-12-23 | Fast and low overhead web framework, for Node.js |
+| 10 | **meteor/meteor** | +25★ | C 49 | JavaScript | 2026-12-24 | Meteor, the JavaScript App Platform |
 
 ### C 综合活跃（近 30 天）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **symfony/symfony** | 1438c/99p/22a (bot 1/100) ⚠截断 | A 71 | PHP | 2026-09-26 | The Symfony PHP framework |
-| 2 | **spring-projects/spring-boot** | 482c/88p/49a (bot 11/99) | B 66 | Java | 2026-09-26 | Spring Boot helps you to create Spring-powered, production-grade appli |
-| 3 | **rails/rails** | 303c/100p/54a ⚠截断 | B 69 | Ruby | 2026-09-25 | Ruby on Rails |
-| 4 | **spring-projects/spring-framework** | 225c/83p/35a | B 68 | Java | 2026-09-25 | Spring Framework |
-| 5 | **strapi/strapi** | 153c/97p/23a (bot 3/100) ⚠截断 | C 46 | TypeScript | 2026-09-25 | 🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript |
-| 6 | **dotnet/aspnetcore** | 293c/49p/17a (bot 51/100) ⚠截断 | B 60 | C# | 2026-09-26 | ASP.NET Core is a cross-platform .NET framework for building modern cl |
-| 7 | **django/django** | 66c/100p/52a ⚠截断 | C 49 | Python | 2026-09-26 | The Web framework for perfectionists with deadlines. |
-| 8 | **nestjs/nest** | 217c/53p/20a (bot 47/100) ⚠截断 | C 43 | TypeScript | 2026-09-25 | A progressive Node.js framework for building efficient, scalable, and  |
-| 9 | **meteor/meteor** | 73c/66p/15a (bot 2/68) | C 43 | JavaScript | 2026-09-25 | Meteor, the JavaScript App Platform |
-| 10 | **fastify/fastify** | 22c/51p/37a (bot 6/57) | C 38 | JavaScript | 2026-09-26 | Fast and low overhead web framework, for Node.js |
+| 1 | **symfony/symfony** | 3418c/100p/17a ⚠截断 | A 71 | PHP | 2026-12-24 | The Symfony PHP framework |
+| 2 | **rails/rails** | 1504c/100p/30a ⚠截断 | B 62 | Ruby | 2026-12-24 | Ruby on Rails |
+| 3 | **spring-projects/spring-boot** | 398c/76p/50a (bot 7/83) | A 72 | Java | 2026-12-22 | Spring Boot helps you to create Spring-powered, production-grade appli |
+| 4 | **strapi/strapi** | 396c/79p/35a (bot 21/100) ⚠截断 | C 46 | TypeScript | 2026-12-24 | 🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript |
+| 5 | **actix/actix-web** | 267c/91p/6a (bot 9/100) ⚠截断 | C 37 | Rust | 2026-12-24 | Actix Web is a powerful, pragmatic, and extremely fast web framework f |
+| 6 | **nestjs/nest** | 366c/62p/31a (bot 38/100) ⚠截断 | C 43 | TypeScript | 2026-12-24 | A progressive TypeScript framework for Node.js backends: from a small  |
+| 7 | **django/django** | 71c/100p/85a ⚠截断 | C 49 | Python | 2026-12-22 | The Web framework for perfectionists with deadlines. |
+| 8 | **meteor/meteor** | 163c/92p/27a (bot 1/93) | C 49 | JavaScript | 2026-12-24 | Meteor, the JavaScript App Platform |
+| 9 | **cakephp/cakephp** | 166c/97p/23a (bot 3/100) ⚠截断 | A 72 | PHP | 2026-12-24 | CakePHP: The Rapid Development Framework for PHP - Official Repository |
+| 10 | **dotnet/aspnetcore** | 173c/83p/28a (bot 17/100) ⚠截断 | B 60 | C# | 2026-12-24 | ASP.NET Core is a cross-platform .NET framework for building modern cl |
 
 ### A 累计星数
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **django/django** | 91,187★ | C 49 | Python | 2026-09-26 | The Web framework for perfectionists with deadlines. |
-| 2 | **gin-gonic/gin** | 89,259★ | D 27 | Go | 2026-09-25 | Gin is a high-performance HTTP web framework written in Go. It provide |
-| 3 | **laravel/laravel** | 85,014★ | B 55 | Blade | 2026-08-25 | Laravel is a web application framework with expressive, elegant syntax |
-| 4 | **spring-projects/spring-boot** | 81,501★ | B 66 | Java | 2026-09-26 | Spring Boot helps you to create Spring-powered, production-grade appli |
-| 5 | **nestjs/nest** | 76,733★ | C 43 | TypeScript | 2026-09-25 | A progressive Node.js framework for building efficient, scalable, and  |
-| 6 | **pallets/flask** | 74,781★ | B 56 | Python | 2026-09-08 | The Python micro framework for building web applications. |
-| 7 | **strapi/strapi** | 73,237★ | C 46 | TypeScript | 2026-09-25 | 🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript |
-| 8 | **expressjs/express** | 69,479★ | B 62 | JavaScript | 2026-09-15 | Fast, unopinionated, minimalist web framework for node. |
-| 9 | **spring-projects/spring-framework** | 60,257★ | B 68 | Java | 2026-09-25 | Spring Framework |
-| 10 | **rails/rails** | 58,784★ | B 69 | Ruby | 2026-09-25 | Ruby on Rails |
+| 1 | **django/django** | 90,240★ | C 49 | Python | 2026-12-22 | The Web framework for perfectionists with deadlines. |
+| 2 | **gin-gonic/gin** | 89,836★ | D 27 | Go | 2026-12-24 | Gin is a high-performance HTTP web framework written in Go. It provide |
+| 3 | **laravel/laravel** | 85,637★ | B 55 | Blade | 2026-12-22 | Laravel is a web application framework with expressive, elegant syntax |
+| 4 | **spring-projects/spring-boot** | 82,072★ | A 72 | Java | 2026-12-22 | Spring Boot helps you to create Spring-powered, production-grade appli |
+| 5 | **nestjs/nest** | 77,421★ | C 43 | TypeScript | 2026-12-24 | A progressive TypeScript framework for Node.js backends: from a small  |
+| 6 | **pallets/flask** | 73,660★ | B 58 | Python | 2026-10-30 | The Python micro framework for building web applications. |
+| 7 | **strapi/strapi** | 73,651★ | C 46 | TypeScript | 2026-12-24 | 🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript |
+| 8 | **expressjs/express** | 69,836★ | B 58 | JavaScript | 2026-12-01 | Fast, unopinionated, minimalist web framework for node. |
+| 9 | **spring-projects/spring-framework** | 60,390★ | A 71 | Java | 2026-12-24 | Spring Framework |
+| 10 | **rails/rails** | 59,207★ | B 62 | Ruby | 2026-12-24 | Ruby on Rails |
 
 ## 其他（未归类） · Other / Uncategorized
 
@@ -1018,73 +1026,73 @@
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **deepseek-ai/deepseek-harness** | 236,352★ · 44d | C 34 | TypeScript | 2026-09-24 | DeepSeek Harness: Everything is a Plugin. |
-| 2 | **NandhaKishorM/laya** | 25,030★ · 8d | C 32 | Python | 2026-09-25 | Non-autoregressive System 1 decision engine. Typed choice, score and y |
-| 3 | **browser-use/jev-ultrafast** | 20,357★ · 10d | D 6 ⚠新仓无发版 | Python | 2026-09-25 | Fastest and cheapest web agent |
-| 4 | **DietrichGebert/ponytail** | 146,147★ · 106d | D 20 | JavaScript | 2026-09-14 | Makes your AI agent think like the laziest senior dev in the room. The |
-| 5 | **openclaw/openclaw** | 390,547★ · 306d | B 57 | TypeScript | 2026-09-26 | The AI that really does things. Any OS. Any Platform. The lobster way. |
-| 6 | **mattpocock/skills** | 269,901★ · 235d | D 16 | Shell | 2026-09-24 | Skills for Real Engineers. Straight from my .agents directory. |
-| 7 | **ultraworkers/claw-code** | 195,286★ · 179d | B 55 | Rust | 2026-08-16 | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyC |
-| 8 | **multica-ai/andrej-karpathy-skills** | 215,219★ · 242d | D 21 | - | 2026-04-20 | A single CLAUDE.md file to improve Claude Code behavior, derived from  |
-| 9 | **eternity4719/HowToLiveBetter** | 16,801★ · 19d | D 24 | HTML | 2026-09-25 | 按性价比排序的循证生活指南：长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条 |
-| 10 | **obra/superpowers** | 291,787★ · 352d | C 33 | Shell | 2026-09-25 | An agentic skills framework & software development methodology that wo |
+| 1 | **the-shop/mitnc** | 24,083★ · 6d | D 7 ⚠高星低采用 | - | 2026-12-24 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for ev |
+| 2 | **deepseek-ai/deepseek-harness** | 299,826★ · 134d | C 35 | TypeScript | 2026-12-23 | DeepSeek Harness: Everything is a Plugin. |
+| 3 | **DietrichGebert/ponytail** | 219,295★ · 196d | D 22 | JavaScript | 2026-12-14 | Makes your AI agent think like the laziest senior dev in the room. The |
+| 4 | **Ebony-Vinyl/dsh-our-free-model** | 101,580★ · 92d | D 29 ⚠高星低采用/关注比异常 | JavaScript | 2026-12-24 | 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网 |
+| 5 | **mattpocock/skills** | 356,917★ · 325d | D 25 | Shell | 2026-12-23 | Skills for Real Engineers. Straight from my .agents directory. |
+| 6 | **Niko1221/Strata** | 68,806★ · 92d | C 37 | C++ | 2026-12-24 | Big AI models on any consumer hardware: one-click install for Windows  |
+| 7 | **stablyai/orca** | 210,700★ · 283d | D 29 ⚠关注比异常 | TypeScript | 2026-12-24 | Orca lets you run a fleet of bots with your own subscription (e.g. Cla |
+| 8 | **multica-ai/andrej-karpathy-skills** | 243,028★ · 332d | D 21 | - | 2026-04-20 | A single CLAUDE.md file to improve Claude Code behavior, derived from  |
+| 9 | **ultraworkers/claw-code** | 194,114★ · 269d | B 65 | Rust | 2026-12-24 | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyC |
+| 10 | **LewisOrton/tailremote** | 16,224★ · 23d | C 34 | C | 2026-12-21 | The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linu |
 
 ### E 近 7 天爆发榜（爆发度 = 7天新增 ÷ 7天前总星数）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **getpaseo/paseo** | +824★/7d · 爆发 4.64% | C 38 | TypeScript | 2026-09-26 | Orchestrate multiple coding agents from desktop and mobile |
-| 2 | **openclaw/openclaw** | +15,792★/7d · 爆发 4.21% | B 57 | TypeScript | 2026-09-26 | The AI that really does things. Any OS. Any Platform. The lobster way. |
-| 3 | **K-Dense-AI/scientific-agent-skills** | +1,322★/7d · 爆发 2.91% | C 39 | Python | 2026-09-21 | Turn any AI agent into an AI Scientist. The #1 Agent Skills library fo |
-| 4 | **lbjlaq/Antigravity-Manager** | +884★/7d · 爆发 2.86% | D 27 | Rust | 2026-09-26 | Professional Antigravity Account Manager & Switcher. One-click seamles |
-| 5 | **YishenTu/claudian** | +407★/7d · 爆发 2.70% | C 35 | TypeScript | 2026-09-26 | An Obsidian plugin that embeds Claude Code/Codex as an AI collaborator |
-| 6 | **obra/superpowers** | +6,124★/7d · 爆发 2.14% | C 33 | Shell | 2026-09-25 | An agentic skills framework & software development methodology that wo |
-| 7 | **alirezarezvani/claude-skills** | +510★/7d · 爆发 1.96% | C 36 | Python | 2026-08-30 | 380 Claude Code skills & agent skills & plugins (30+ Agents, 70+ custo |
-| 8 | **Wei-Shaw/sub2api** | +790★/7d · 爆发 1.88% | C 46 | Go | 2026-09-26 | Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生 |
-| 9 | **steipete/CodexBar** | +380★/7d · 爆发 1.76% | C 38 | Swift | 2026-09-26 | Show usage stats for OpenAI Codex and Claude Code, without having to l |
-| 10 | **tobi/qmd** | +514★/7d · 爆发 1.74% | D 21 | TypeScript | 2026-09-09 | mini cli search engine for your docs, knowledge bases, meeting notes,  |
+| 1 | **the-shop/mitnc** | +24,081★/7d · 爆发 1204050.00% | D 7 ⚠高星低采用 | - | 2026-12-24 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for ev |
+| 2 | **LewisOrton/tailremote** | +5,467★/7d · 爆发 50.82% | C 34 | C | 2026-12-21 | The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linu |
+| 3 | **gelenmedya/rustyfiles** | +6,064★/7d · 爆发 40.81% | D 29 | Rust | 2026-12-24 | A fast file manager for Windows and macOS that never freezes: tabs, du |
+| 4 | **Koimsurai/Arke** | +6,287★/7d · 爆发 31.63% | D 24 | Rust | 2026-12-24 | A fast, beautiful file explorer for Windows that never makes you wait. |
+| 5 | **twobirdsfly/Hentai-Park** | +5,205★/7d · 爆发 26.13% | C 38 | TypeScript | 2026-12-24 | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-p |
+| 6 | **janestreet/agent_skills** | +3,268★/7d · 爆发 17.82% | D 22 ⚠新仓无发版 | - | 2026-11-30 | Agent skills |
+| 7 | **ersinkoc/phonebox** | +2,929★/7d · 爆发 17.55% | C 40 | JavaScript | 2026-12-24 | Turn an old Android phone into a desk panel and touch control deck for |
+| 8 | **magnitudedev/magnitude** | +3,639★/7d · 爆发 17.05% | C 33 | Rust | 2026-12-24 | Open source inference engine that spreads models across your GPU, RAM, |
+| 9 | **libracoder/kiri** | +2,656★/7d · 爆发 16.31% | C 31 | Rust | 2026-12-24 | Small, fast containers on macOS, Windows and Linux, plus free public l |
+| 10 | **wquguru/cicada** | +614★/7d · 爆发 14.43% | C 34 | Swift | 2026-12-21 | 知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。L |
 
 ### B 近 30 天增长（30 天新增 ★）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **openclaw/openclaw** | +15,792★ | B 57 | TypeScript | 2026-09-26 | The AI that really does things. Any OS. Any Platform. The lobster way. |
-| 2 | **obra/superpowers** | +6,124★ | C 33 | Shell | 2026-09-25 | An agentic skills framework & software development methodology that wo |
-| 3 | **nextlevelbuilder/ui-ux-pro-max-skill** | +1,970★ | D 28 | Python | 2026-09-21 | An AI skill that provides design intelligence for building professiona |
-| 4 | **msitarzewski/agency-agents** | +1,447★ | C 34 | Shell | 2026-09-22 | A complete AI agency at your fingertips - From frontend wizards to Red |
-| 5 | **K-Dense-AI/scientific-agent-skills** | +1,322★ | C 39 | Python | 2026-09-21 | Turn any AI agent into an AI Scientist. The #1 Agent Skills library fo |
-| 6 | **666ghj/MiroFish** | +1,232★ | C 37 | Python | 2026-09-16 | A Simple and Universal Swarm Intelligence Engine, Predicting Anything. |
-| 7 | **shanraisshan/claude-code-best-practice** | +1,097★ | D 29 | HTML | 2026-09-26 | from vibe coding to agentic engineering - practice makes claude perfec |
-| 8 | **lbjlaq/Antigravity-Manager** | +884★ | D 27 | Rust | 2026-09-26 | Professional Antigravity Account Manager & Switcher. One-click seamles |
-| 9 | **getpaseo/paseo** | +824★ | C 38 | TypeScript | 2026-09-26 | Orchestrate multiple coding agents from desktop and mobile |
-| 10 | **Wei-Shaw/sub2api** | +790★ | C 46 | Go | 2026-09-26 | Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生 |
+| 1 | **the-shop/mitnc** | +24,081★ | D 7 ⚠高星低采用 | - | 2026-12-24 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for ev |
+| 2 | **stablyai/orca** | +18,602★ | D 29 ⚠关注比异常 | TypeScript | 2026-12-24 | Orca lets you run a fleet of bots with your own subscription (e.g. Cla |
+| 3 | **Koimsurai/Arke** | +6,287★ | D 24 | Rust | 2026-12-24 | A fast, beautiful file explorer for Windows that never makes you wait. |
+| 4 | **gelenmedya/rustyfiles** | +6,064★ | D 29 | Rust | 2026-12-24 | A fast file manager for Windows and macOS that never freezes: tabs, du |
+| 5 | **mattpocock/skills** | +5,945★ | D 25 | Shell | 2026-12-23 | Skills for Real Engineers. Straight from my .agents directory. |
+| 6 | **LewisOrton/tailremote** | +5,467★ | C 34 | C | 2026-12-21 | The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linu |
+| 7 | **deepseek-ai/deepseek-harness** | +5,299★ | C 35 | TypeScript | 2026-12-23 | DeepSeek Harness: Everything is a Plugin. |
+| 8 | **twobirdsfly/Hentai-Park** | +5,205★ | C 38 | TypeScript | 2026-12-24 | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-p |
+| 9 | **yetone/magpie** | +4,974★ | D 26 ⚠关注比异常 | Go | 2026-12-24 | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Pla |
+| 10 | **DietrichGebert/ponytail** | +4,875★ | D 22 | JavaScript | 2026-12-14 | Makes your AI agent think like the laziest senior dev in the room. The |
 
 ### C 综合活跃（近 30 天）
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **openclaw/openclaw** | 17303c/95p/20a (bot 5/100) ⚠截断 | B 57 | TypeScript | 2026-09-26 | The AI that really does things. Any OS. Any Platform. The lobster way. |
-| 2 | **manaflow-ai/cmux** | 5701c/100p/4a ⚠截断 | C 31 ⚠关注比异常 | Swift | 2026-09-26 | Open source Ghostty-based macOS terminal with vertical tabs and notifi |
-| 3 | **deepseek-ai/deepseek-harness** | 5735c/0p/0a | C 34 | TypeScript | 2026-09-24 | DeepSeek Harness: Everything is a Plugin. |
-| 4 | **awesome-dsh-plugin/awesome-dsh-plugin** | 4313c/100p/81a ⚠截断 | C 45 ⚠新仓无发版 | JavaScript | 2026-09-26 | A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harnes |
-| 5 | **lidge-jun/opencodex** | 3923c/97p/26a (bot 3/100) ⚠截断 | C 36 ⚠关注比异常 | TypeScript | 2026-09-26 | Universal provider proxy for OpenAI Codex & Claude Code — use any LLM  |
-| 6 | **code-yeongyu/oh-my-openagent** | 3814c/100p/12a ⚠截断 | C 34 | TypeScript | 2026-09-26 | OmO: Just type "mass ulw" keyword with your prompt. Now you are the ma |
-| 7 | **stablyai/orca** | 2518c/100p/11a ⚠截断 | D 25 ⚠关注比异常 | TypeScript | 2026-09-26 | Orca is the ADE for working with a fleet of parallel agents. Run any c |
-| 8 | **pingdotgg/t3code** | 1654c/99p/26a (bot 1/100) ⚠截断 | B 60 | TypeScript | 2026-09-26 |  |
-| 9 | **debpalash/VoiceStudio** | 1488c/100p/13a ⚠截断 | C 44 | Python | 2026-09-25 | VoiceStudio is the open-source, fully-local ElevenLabs alternative — v |
-| 10 | **floci-io/floci** | 1276c/100p/25a ⚠截断 | C 42 | Java | 2026-09-26 | Light, fluffy, and always free - The AWS Local Emulator alternative |
+| 1 | **stablyai/orca** | 13340c/97p/15a (bot 3/100) ⚠截断 | D 29 ⚠关注比异常 | TypeScript | 2026-12-24 | Orca lets you run a fleet of bots with your own subscription (e.g. Cla |
+| 2 | **future-agi/future-agi** | 13391c/100p/5a ⚠截断 | C 49 | Python | 2026-12-24 | Open-source, end-to-end platform for evaluating, observing, and improv |
+| 3 | **pingdotgg/t3code** | 9780c/100p/42a ⚠截断 | B 50 ⚠关注比异常 | TypeScript | 2026-12-24 | The best way to control Claude Code, Codex and more from any computer  |
+| 4 | **gelenmedya/rustyfiles** | 5091c/100p/44a ⚠截断 | D 29 | Rust | 2026-12-24 | A fast file manager for Windows and macOS that never freezes: tabs, du |
+| 5 | **l0ng-ai/openidea** | 4880c/100p/33a ⚠截断 | C 39 | TypeScript | 2026-12-24 | The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool wi |
+| 6 | **yetone/magpie** | 5184c/0p/0a | D 26 ⚠关注比异常 | Go | 2026-12-24 | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Pla |
+| 7 | **Niko1221/Strata** | 4281c/100p/53a ⚠截断 | C 37 | C++ | 2026-12-24 | Big AI models on any consumer hardware: one-click install for Windows  |
+| 8 | **openbot-hub/openbot** | 3874c/99p/5a (bot 1/100) ⚠截断 | C 36 | TypeScript | 2026-12-24 | OpenBot — Run a team of AI agents on your computer. Bring Codex, Claud |
+| 9 | **bilawalsidhu/gods-eye-view** | 3880c/100p/18a ⚠截断 | C 46 | JavaScript | 2026-12-24 | God's Eye View: a spy satellite simulator in your browser, except the  |
+| 10 | **milind-soni/OpenMausBot** | 3461c/98p/27a (bot 2/100) ⚠截断 | C 38 | TypeScript | 2026-12-24 | Open-source Grok Bot alternative with a virtual machine that bots can  |
 
 ### A 累计星数
 
 | # | 仓库 | 指标 | 质量 | 语言 | 最后推送 | 简介 |
 |---:|---|---|---|---|---|---|
-| 1 | **openclaw/openclaw** | 390,547★ | B 57 | TypeScript | 2026-09-26 | The AI that really does things. Any OS. Any Platform. The lobster way. |
-| 2 | **obra/superpowers** | 291,787★ | C 33 | Shell | 2026-09-25 | An agentic skills framework & software development methodology that wo |
-| 3 | **mattpocock/skills** | 269,901★ | D 16 | Shell | 2026-09-24 | Skills for Real Engineers. Straight from my .agents directory. |
-| 4 | **deepseek-ai/deepseek-harness** | 236,352★ | C 34 | TypeScript | 2026-09-24 | DeepSeek Harness: Everything is a Plugin. |
-| 5 | **multica-ai/andrej-karpathy-skills** | 215,219★ | D 21 | - | 2026-04-20 | A single CLAUDE.md file to improve Claude Code behavior, derived from  |
-| 6 | **ultraworkers/claw-code** | 195,286★ | B 55 | Rust | 2026-08-16 | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyC |
-| 7 | **msitarzewski/agency-agents** | 154,668★ | C 34 | Shell | 2026-09-22 | A complete AI agency at your fingertips - From frontend wizards to Red |
-| 8 | **DietrichGebert/ponytail** | 146,147★ | D 20 | JavaScript | 2026-09-14 | Makes your AI agent think like the laziest senior dev in the room. The |
-| 9 | **garrytan/gstack** | 134,230★ | C 31 | TypeScript | 2026-09-26 | Use Garry Tan's exact Claude Code setup: 23 opinionated tools that ser |
-| 10 | **nextlevelbuilder/ui-ux-pro-max-skill** | 130,713★ | D 28 | Python | 2026-09-21 | An AI skill that provides design intelligence for building professiona |
+| 1 | **mattpocock/skills** | 356,917★ | D 25 | Shell | 2026-12-23 | Skills for Real Engineers. Straight from my .agents directory. |
+| 2 | **deepseek-ai/deepseek-harness** | 299,826★ | C 35 | TypeScript | 2026-12-23 | DeepSeek Harness: Everything is a Plugin. |
+| 3 | **multica-ai/andrej-karpathy-skills** | 243,028★ | D 21 | - | 2026-04-20 | A single CLAUDE.md file to improve Claude Code behavior, derived from  |
+| 4 | **DietrichGebert/ponytail** | 219,295★ | D 22 | JavaScript | 2026-12-14 | Makes your AI agent think like the laziest senior dev in the room. The |
+| 5 | **stablyai/orca** | 210,700★ | D 29 ⚠关注比异常 | TypeScript | 2026-12-24 | Orca lets you run a fleet of bots with your own subscription (e.g. Cla |
+| 6 | **ultraworkers/claw-code** | 194,114★ | B 65 | Rust | 2026-12-24 | An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyC |
+| 7 | **VoltAgent/awesome-design-md** | 145,799★ | D 17 | - | 2026-12-21 | A collection of DESIGN.md files analysis by popular brand design syste |
+| 8 | **garrytan/gstack** | 145,676★ | C 48 | TypeScript | 2026-12-24 | Ship agent-written code you can trust: review, QA, a destructive-comma |
+| 9 | **debpalash/VoiceStudio** | 135,214★ | C 43 | Python | 2026-12-24 | VoiceStudio is the open-source, fully-local ElevenLabs alternative — v |
+| 10 | **Leonxlnx/taste-skill** | 133,267★ | D 25 | JavaScript | 2026-12-24 | Agent skills that give coding agents taste: art direction, reference i |

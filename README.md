@@ -2,6 +2,15 @@
 
 按 **12 个分类 × 5 个口径** 出各类 top10，附带**信源质量评分**。
 
+## 订阅地址
+
+| 用途 | 地址 |
+|---|---|
+| 网页（手机可直接打开） | https://o1laabs.github.io/gh-rank/ |
+| RSS 订阅（每日 07:00 一条汇总） | https://o1laabs.github.io/gh-rank/feed.xml |
+| 纯 Markdown 全文 | https://o1laabs.github.io/gh-rank/RANKING.md |
+| 原始数据 JSON | https://o1laabs.github.io/gh-rank/data.json |
+
 预览：[`index.html`](index.html)（手机端暗色主题，14 个 tab，可切口径）
 
 ---

@@ -33,12 +33,26 @@ GROWTH_WINDOWS = [7, 30]   # 同时算 7 天与 30 天两个增长窗口
 ACT_DAYS = 30
 TOP = 10   # 每榜取前 N
 
+# 「其他（未归类）」桶的相关性关键词 —— 保守表，见 is_ai_related()
+AI_KEYWORDS = (
+    "ai", "llm", "gpt", "transformer", "neural", "deep-learning", "machine-learning",
+    "ml", "agent", "rag", "embedding", "vector", "inference", "model", "training",
+    "diffusion", "vision", "nlp", "dataset", "pytorch", "tensorflow", "cuda",
+    "prompt", "token", "llm-", "-llm", "openai", "anthropic", "gemini", "ollama",
+    "mcp", "copilot", "chatbot", "fine-tune", "finetune", "quantization",
+    "devtool", "developer-tools", "cli", "sdk", "api", "compiler", "runtime",
+    "database", "backend", "distributed", "kubernetes", "docker", "observability",
+    "parser", "protocol", "security", "sandbox", "browser", "proxy",
+)
 
-def process_category(cid, en, cn):
+
+
+def process_category(cid, en, cn, stats):
     repos = collection_repos(cid)
     if not repos:
-        return None
-    meta = gql_batch(repos)
+        raise RuntimeError(f"分类 {cid} 成员为空（信源异常）")
+    gst = stats.setdefault("gql", {})
+    meta = gql_batch(repos, stats=gst)
     if not meta:
         return None
     keys = list(meta.keys())
@@ -46,10 +60,22 @@ def process_category(cid, en, cn):
     growth = star_growth(keys, multi=GROWTH_WINDOWS)
     # ---- D 榜的新仓池: GitHub Search 发现（成熟分类清单里没有新仓库）----
     # 必须先取到新仓池，再交给 build_rankings 一起排 D 榜，否则各分类的 D 榜会是空的。
+    #
+    # ⚠️ 2026-10-12: 原来是 `fresh_names[:120]` —— 静默截断，且没有任何记录。
+    # 实测 Web 框架 D 榜长期只有 3 条，一直被当成"池子薄所以正常"，
+    # 实际是这一刀 + 分类成员被 API limit:50 掐住共同造成的。
+    # 现在改为：保留上限（请求量必须可控），但把丢弃数记进 stats 供校验。
+    FRESH_CAP = 200
     fresh_names = [fn for fn in search_fresh(cid, months=FRESH_MONTHS,
                                              min_stars=MIN_FRESH_STARS)
                    if fn not in meta]
-    fmeta = gql_batch(fresh_names[:120]) if fresh_names else {}
+    dropped = max(0, len(fresh_names) - FRESH_CAP)
+    stats.setdefault("fresh_dropped", {})[cid] = dropped
+    # 池子只有 3 个时，最终 D 榜 3 条是**上游事实**而不是管线故障 ——
+    # 记进 stats，让 check_integrity 能明说（原先日志只写 "D=3"，看不出真相）。
+    stats.setdefault("fresh_pool", {})[cid] = len(fresh_names)
+    fresh_names = fresh_names[:FRESH_CAP]
+    fmeta = gql_batch(fresh_names, stats=gst) if fresh_names else {}
     fresh_rows = []
     if fmeta:
         fkeys = list(fmeta.keys())
@@ -255,6 +281,144 @@ def build_all(cats):
     }
 
 
+def is_ai_related(topics, description=""):
+    """仓库是否与 AI / 技术相关 —— 判据保守，宁可漏掉也不放生活号/广告号进来。
+
+    为什么需要：宽口径扫描是**全站**的（不限 topic），减去 12 个 AI 分类后剩下的
+    残差集里混着 Android TV 去广告工具、生活指南、照片编辑器。它们星数很高，
+    会直接占据「其他」榜头部 —— 而这张榜挂在 AI 热度榜下面。
+    星数高 ≠ 有价值；位置错了，星数再高也是噪音。
+    """
+    t = " ".join(topics).lower()
+    d = (description or "").lower()
+    for kw in AI_KEYWORDS:
+        if kw in t or kw in d:
+            return True
+    return False
+
+
+def filter_ai_related(names, topics_map=None, lookup=None):
+    """返回 (保留列表, 被过滤数目)。lookup(name) -> (topics, description)。"""
+    keep, off = [], 0
+    for fn in names:
+        topics, desc = [], ""
+        if topics_map and fn in topics_map:
+            m = topics_map[fn]
+            topics, desc = m.get("topics") or [], m.get("description") or ""
+        elif lookup is not None:
+            topics, desc = lookup(fn)
+        if is_ai_related(topics, desc):
+            keep.append(fn)
+        else:
+            off += 1
+    return keep, off
+
+
+def check_integrity(stats, failures_path=None):
+    """完整性校验：返回「必须拦发布」的问题列表（空列表 = 放行）。
+
+    抽成独立函数是为了**可测**。原先这段逻辑内联在 main() 里，
+    既没法单测、也没法用合成故障回归 —— 而那正是最初一堆
+    误报（天天拦）和漏报（`ok` 照打）能长期潜伏的原因。
+
+    判据的核心思想：**只拦"我方管线坏了"，不拦"世界上本来就有的损耗"**。
+      - 上游删库 / 转私有 (404)      -> 放行（实测 CRYENGINE、EsenthelEngine）
+      - 新仓尚无曲线 (no_series)     -> 放行（仓库太新，star-history 没数据）
+      - 轴解析失败 (no_axis)         -> 拦（这是我们代码退化的信号）
+      - 层没打满页数预算就停          -> 拦（中途请求挂了）
+      - 层打满了我方预算              -> 放行（榜单只展示 top10，按设计截断）
+    一个天天都响的告警，最后一定会被人关掉 —— 那就等于没有告警。
+    """
+    problems = []
+    g = stats.get("gql") or {}
+
+    # ---- 1. GraphQL 完整性 ----
+    if g.get("requested"):
+        cov = g["returned"] / g["requested"]
+        line = (f"GraphQL 完整性 {g['returned']}/{g['requested']} "
+                f"({cov:.1%})")
+        print(f"\n  {line}")
+        nmiss = len(g.get("missing", []))
+        if cov < 0.95:
+            if nmiss < 5:
+                print(f"  (缺失 {nmiss} 个，多为上游删库/转私有，不拦截发布)")
+            else:
+                problems.append(line + f" 低于 95% —— 缺失 {nmiss} 个仓库")
+
+    # ---- 2. 每个分类的候选丢弃 ----
+    for cid, n in (stats.get("fresh_dropped") or {}).items():
+        if n > 0:
+            problems.append(f"分类 {cid}: D 榜候选被上限丢弃 {n} 个")
+
+    # ---- 2b. D 榜候选池枯竭（>0 但不足 10 条） ----
+    # 2026-10-30 加。之前这是**静默**的：Web Framework 每天 D=3，日志只写一行
+    # "D=3"，没人看得出来是闸门在拦还是本来就只有 3 个。查过原因是上游真的没有
+    # ——`topic:web-framework created:>2025-10 stars:>200` 全站就 3 个。
+    # 所以这里**只告警不拦发布**：池子小不是管线坏了，是这门手艺不产新星。
+    # 真正的管线故障（搜索失败被吞掉）走的是 coverage[request_failed] 那条线。
+    for cid, n in (stats.get("fresh_pool") or {}).items():
+        if 0 < n < TOP:
+            print(f"  ⚠️ D 榜候选不足: 分类 {cid} 只有 {n} 个达标新仓"
+                  f"（< {TOP}，属上游事实，不拦截发布）")
+
+    # ---- 3. 宽口径分层覆盖 ----
+    for c in (stats.get("coverage") or []):
+        hit_budget = c.get("fetched", 0) >= 300      # max_pages=3 × 100
+        if c.get("request_failed"):
+            problems.append(
+                f"宽口径层 {c['layer']} 存在请求失败（结果不完整）")
+        elif not c.get("exhausted") and not hit_budget:
+            problems.append(
+                f"宽口径层 {c['layer']} 未打满预算即停止: "
+                f"取 {c['fetched']}/{c['total']}, 下界星数 {c.get('floor_stars')}")
+        elif hit_budget and c.get("total", 0) > c.get("fetched", 0):
+            print(f"  (层 {c['layer']}: 取满预算 {c['fetched']}/{c['total']}，"
+                  f"下界 {c.get('floor_stars')}★ —— 按设计截断)")
+
+    # ---- 4. 「其他」桶的抽样丢弃 ----
+    # 宽口径候选实测 1,336 个，全抓 ~30 分钟而榜单只展示 top10，
+    # 所以 200 上限是**有意的抽样**。只有丢弃量大到影响代表性才告警。
+    if stats.get("other_dropped", 0) > 2000:
+        problems.append(
+            f"「其他」桶候选丢弃 {stats['other_dropped']} 个（>2000，抽样代表性存疑）")
+
+    # ---- 4b. 「其他」桶被相关性闸门过滤掉的比例 ----
+    # 闸门本身不该悄悄吃掉大半候选：若过半都被判"非 AI/非技术"，说明关键词表
+    # 或者归类体系已经跟现实脱节了 —— 那是要人看一眼的信号，不是可忽略的损耗。
+    off = stats.get("other_offtopic", 0)
+    kept = stats.get("other_kept")
+    if kept is not None and (off + kept) > 0:
+        ratio = off / (off + kept)
+        print(f"  (其他桶相关性闸门: 过滤 {off} / 保留 {kept}，剔除率 {ratio:.0%})")
+        if ratio > 0.5:
+            problems.append(
+                f"「其他」桶剔除率 {ratio:.0%}（{off}/{off + kept}）—— "
+                f"关键词表或分类体系可能已脱节，需人工复核")
+
+    # ---- 5. 曲线抓取失败 ----
+    if failures_path is None:
+        failures_path = os.path.join(
+            os.path.dirname(os.path.abspath(__file__)), "growth_failures.json")
+    try:
+        gf = json.load(open(failures_path))
+        if gf:
+            stats["growth_failures"] = len(gf)
+            n_all = g.get("requested", 0) or 1
+            n_axis = sum(1 for x in gf if x.get("reason") == "no_axis")
+            rate = len(gf) / n_all
+            if n_axis >= 5 or rate > 0.10:
+                problems.append(
+                    f"曲线抓取失败 {len(gf)}/{n_all} ({rate:.0%})，"
+                    f"其中轴解析失败 {n_axis} 个 —— 疑似解析退化")
+            else:
+                print(f"  (曲线失败 {len(gf)}/{n_all} 属正常损耗："
+                      f"轴解析失败 {n_axis} 个，不拦截发布)")
+    except Exception:
+        pass
+
+    return problems
+
+
 def main():
     want = sys.argv[1:] if len(sys.argv) > 1 else None
     cats_def = DEFAULT_CATS
@@ -264,10 +428,11 @@ def main():
 
     print(f"处理 {len(cats_def)} 个分类...", flush=True)
     results = []
+    stats = {"gql": {}, "fresh_dropped": {}}
     for cid, en, cn in cats_def:
         t0 = time.time()
         print(f"  [{cid}] {en} ...", end=" ", flush=True)
-        r = process_category(cid, en, cn)
+        r = process_category(cid, en, cn, stats)
         if r:
             results.append(r)
             print(f"ok ({r['n_meta']} repos, {r['n_growth']} growth, "
@@ -279,7 +444,11 @@ def main():
     # 动机: 实测抽样 150 个全站新热仓库, 101 个(67%)归不进现有分类 ——
     #       这正是 laya(23,889★/7天) 之前完全不可见的原因: 它不属于任何已有分类。
     try:
-        broad = search_broad(months=FRESH_MONTHS, min_stars=MIN_FRESH_STARS)
+        bstats = {}
+        broad_meta = {}
+        broad = search_broad(months=FRESH_MONTHS, min_stars=MIN_FRESH_STARS,
+                             stats=bstats, meta_out=broad_meta)
+        stats["coverage"] = bstats.get("coverage")
         known = set()
         for c in results:
             if not c:
@@ -289,8 +458,23 @@ def main():
             for r in c.get("fresh_all", []):
                 known.add(r["repo"])
         cand = [f for f in broad if f not in known]
+        # ⚠️ 2026-10-30 加相关性闸门。原先这里是**纯残差集**：全站宽口径（不限 topic）
+        #    减去 12 个 AI 分类后剩什么就上什么。结果是 Gathin23/cleanyourtv（Android TV
+        #    去广告）、eternity4719/HowToLiveBetter（生活指南）这类非 AI 项目直接进了
+        #    「其他」榜 —— 而这张榜挂在 AI 热度榜下面，用户读到的暗示是"这些也算 AI"。
+        #    现在要求：仓库 topics 或描述必须命中 AI/技术关键词，否则不进桶。
+        #    关键词表故意保守（宁可漏掉也不放广告/生活号进来）。
+        cand, off = filter_ai_related(cand, topics_map=broad_meta)
+        stats["other_offtopic"] = off
+        stats["other_kept"] = len(cand)
+        if off:
+            print(f"  [OTHER] 过滤掉 {off} 个非 AI/非技术仓库，剩余 {len(cand)} 个候选")
+
+        # ⚠️ 原来是 cand[:200]：静默丢弃。现在记录丢弃数供校验。
+        OTHER_CAP = 200
+        stats["other_dropped"] = max(0, len(cand) - OTHER_CAP)
         if cand:
-            meta = gql_batch(cand[:200])
+            meta = gql_batch(cand[:OTHER_CAP], stats=stats["gql"])
             if meta:
                 keys = list(meta.keys())
                 g = star_growth(keys, multi=GROWTH_WINDOWS)
@@ -305,6 +489,29 @@ def main():
     except Exception as e:
         print(f"  [OTHER] 跳过: {e}")
 
+    # ---- 完整性校验: 决定"这次抓取能不能发" ----
+    # 存在的意义: refresh.sh 早就写好了「失败则保留旧产物」的分支，
+    # 但从未有东西会触发它 —— report.py 永远 exit 0，于是残缺数据照发。
+    # 2026-10-12 的 AI Agent Frameworks 4223s 静默降级就是这样漏出去的。
+    problems = check_integrity(stats)
+    stats["problems"] = problems
+    g = stats.get("gql") or {}
+    try:
+        json.dump({k: v for k, v in stats.items() if k != "gql"},
+                  open(os.path.join(OUT, "integrity.json"), "w"),
+                  indent=1, ensure_ascii=False)
+        json.dump({"missing": g.get("missing", []),
+                   "requested": g.get("requested", 0),
+                   "returned": g.get("returned", 0)},
+                  open(os.path.join(OUT, "integrity_gql.json"), "w"),
+                  indent=1, ensure_ascii=False)
+    except Exception as e:
+        print(f"  (integrity.json 写入失败: {e})")
+    if problems:
+        print("\n  ⚠️ 完整性告警:")
+        for p in problems:
+            print(f"     - {p}")
+
     # "全部" 汇总池（跨分类去重 + 每行打分类标签），放在列表最前，作为默认视图
     allc = build_all(results)
     results = [allc] + results
@@ -318,6 +525,14 @@ def main():
         json.dump({"stamp": stamp, "cats": results}, f, ensure_ascii=False, indent=1)
     print(f"\n-> {p} ({len(md)} chars)")
     print(f"-> {os.path.join(OUT,'data.json')}")
+
+    # ---- 完整性决定退出码 ----
+    # refresh.sh 的分支是「report.py 非零退出 -> 跳过，保留旧产物」。
+    # 只要这里恒为 0，残缺数据就会照发 —— 2026-10-12 之前一直是这个状态。
+    if problems:
+        print(f"\n[FAIL] 完整性校验未通过（{len(problems)} 项）-- 保留旧产物，不发布")
+        sys.exit(2)
+    print("\n[OK] 完整性校验通过")
 
 
 if __name__ == "__main__":

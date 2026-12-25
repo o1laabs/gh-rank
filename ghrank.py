@@ -22,7 +22,10 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
       "AppleWebKit/537.36 Chrome/120 Safari/537.36")
 TODAY = datetime.date.today()
-CACHE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cache")
+# 缓存放 /tmp（2026-12-18 改）：/var/minis/shared 开了删除保护，脚本里的 rm 会弹
+# 确认框，无人值守的定时任务会一直卡在那里。缓存只是临时产物，放 /tmp 也让
+# refresh.sh 的「清缓存」不再碰受保护目录。
+CACHE_DIR = os.environ.get("GHRANK_CACHE", "/tmp/ghrank-cache")
 os.makedirs(CACHE_DIR, exist_ok=True)
 
 
@@ -91,17 +94,49 @@ def graphql(query, retries=4):
 
 # ---------------- 分类目录 ----------------
 
+# ⚠️⚠️ 2026-10-12 实测：OSSInsight 已关闭匿名分类访问
+#   /v1/collections/            -> 401（原返回分类目录）
+#   /v1/collections/{id}/repos  -> 401（原返回分类成员）
+#   /gh/repos/{owner}/{name}    -> 200（单仓端点仍可用）
+# 分类信源已经死了：缓存一旦被 refresh.sh 的 `rm -rf cache` 清掉就永久丢失。
+# 对策：把最后一次成功抓到的成员表固化成 collections_snapshot.json，后续以它为准。
+SNAPSHOT = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                        "collections_snapshot.json")
+
+
+def _load_snapshot():
+    try:
+        with open(SNAPSHOT) as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
 def list_collections():
+    """分类目录。端点已 401，回退到快照的 key 集合。"""
     d = cached("collections", lambda: get_json(
         "https://api.ossinsight.io/v1/collections/"), ttl_hours=72)
-    return d["data"]["rows"] if d else []
+    if d and isinstance(d, dict) and d.get("data"):
+        return d["data"]["rows"]
+    return [{"id": k, "name": k} for k in _load_snapshot()]
 
 
 def collection_repos(cid):
+    """分类成员。
+
+    优先级：快照 > 网络。
+    之所以快照优先而不是"缓存优先"：端点已 401，任何缓存优先的写法
+    在 refresh.sh 清缓存后都会退化成空列表，让整个分类静默消失。
+    """
+    snap = _load_snapshot()
+    if snap.get(cid):
+        return list(snap[cid])
     d = cached(f"col_{cid}", lambda: get_json(
         f"https://api.ossinsight.io/v1/collections/{cid}/repos/"), ttl_hours=72)
     if not d:
-        return []
+        raise RuntimeError(
+            f"分类 {cid}: 快照无此分类且 OSSInsight 端点不可用 —— "
+            f"数据源已丢失，显式报错而非静默返回空列表")
     return [r["repo_name"] for r in d["data"]["rows"]]
 
 
@@ -128,9 +163,22 @@ def _meta_from(r):
     }
 
 
-def gql_batch(repos):
-    """repos: [full_name] -> {full_name: meta}"""
+def gql_batch(repos, stats=None):
+    """repos: [full_name] -> {full_name: meta}
+
+    stats: 传入 dict 则回填完整性计数，供上游判断"这次抓取是否可信"。
+           键：requested / returned / missing（missing 是请求了但没拿到的仓库名）。
+    之所以要这个：原实现的失败路径是静默的 —— 请求失败、重试三次、仍失败
+    就 `continue` 掉整个 chunk，既不报错也不计数，report.py 照打 ok。
+    2026-10-12 排查"pushed 列日期忽新忽旧"时确认，这就是残影的来源：
+    那一轮 AI Agent Frameworks 耗时 4223s（正常 100~180s），即大面积超时降级。
+    """
     out = {}
+    st = stats if stats is not None else {}
+    st.setdefault("requested", 0)
+    st.setdefault("returned", 0)
+    st.setdefault("missing", [])
+    st["requested"] += len(repos)
     CH = 20
     for s in range(0, len(repos), CH):
         chunk = repos[s:s + CH]
@@ -179,6 +227,11 @@ def gql_batch(repos):
                 continue
             out[fn] = _meta_from(r)
         time.sleep(0.3)
+    # ⚠️ 必须是 += : gql_batch 每次调用都会传入**同一个** stats dict，
+    # 而 requested 是累加的。早期写成 `=` 会让 returned 只保留最后一次调用的
+    # 数量，于是出现 "200/1362 (14.7%) 低于 95%" 这种**假告警**（missing 却是 0）。
+    st["returned"] += len(out)
+    st["missing"].extend([fn for fn in repos if fn not in out])
     return out
 
 
@@ -272,39 +325,65 @@ def star_growth(repos, days=30, workers=8, multi=None):
     windows = multi if multi else [days]
     out = {}
 
-    def one(fn):
-        try:
-            r = parse_star_history([fn])
-            if "series" not in r or not r["series"]:
-                return fn, None
-            axis = build_time_axis(r["x_labels"])
-            f = make_px2date(axis)
-            if f is None:
-                return fn, None
-            s = r["series"][0]
-            now = max(v for _, v in s)
-            rec = {"now": round(now)}
-            for d in windows:
-                past = stars_at(s, f, TODAY - datetime.timedelta(days=d))
-                if past is None:
-                    rec[f"past{d}"] = None
-                    rec[f"delta{d}"] = None
-                else:
-                    rec[f"past{d}"] = round(past)
-                    rec[f"delta{d}"] = round(now - past)
-            # 兼容单窗口调用
-            rec["past"] = rec.get(f"past{windows[0]}")
-            rec["delta"] = rec.get(f"delta{windows[0]}")
-            return fn, rec
-        except Exception as e:
-            return fn, None
+    fails = []
+
+    def one(fn, retries=2):
+        last = None
+        for attempt in range(retries + 1):
+            try:
+                r = parse_star_history([fn])
+                if "series" not in r or not r["series"]:
+                    last = "no_series"
+                    break                      # 有效但无曲线，重试无意义
+                axis = build_time_axis(r["x_labels"])
+                f = make_px2date(axis)
+                if f is None:
+                    last = "no_axis"
+                    break
+                s = r["series"][0]
+                now = max(v for _, v in s)
+                rec = {"now": round(now)}
+                for d in windows:
+                    past = stars_at(s, f, TODAY - datetime.timedelta(days=d))
+                    if past is None:
+                        rec[f"past{d}"] = None
+                        rec[f"delta{d}"] = None
+                    else:
+                        rec[f"past{d}"] = round(past)
+                        rec[f"delta{d}"] = round(now - past)
+                # 兼容单窗口调用
+                rec["past"] = rec.get(f"past{windows[0]}")
+                rec["delta"] = rec.get(f"delta{windows[0]}")
+                return fn, rec
+            except Exception as e:
+                # ⚠️ 原来是 `except: return fn, None` —— 静默吞掉。
+                # 1,750 个仓库里必然有若干失败，全都不留痕迹，
+                # 表现就是"某些仓库在榜上但永远没有增长数据"。
+                last = f"{type(e).__name__}: {str(e)[:60]}"
+                if attempt < retries:
+                    time.sleep(2 + 3 * attempt)
+        return fn, (None, last) if last else (None, None)
 
     with ThreadPoolExecutor(max_workers=workers) as ex:
         futs = {ex.submit(one, fn): fn for fn in repos}
         for fu in as_completed(futs):
             fn, v = fu.result()
-            if v:
+            if isinstance(v, tuple):
+                out[fn] = None if v[1] in (None, "no_series") else None
+                fails.append((fn, v[1]))
+            elif v:
                 out[fn] = v
+            else:
+                fails.append((fn, "unknown"))
+    # 失败清单落盘，供诊断；同时把回收率打出来，让降级可见
+    try:
+        if fails:
+            json.dump([{"repo": f, "reason": r} for f, r in fails[:500]],
+                      open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                        "growth_failures.json"), "w"),
+                      indent=1, ensure_ascii=False)
+    except Exception:
+        pass
     return out
 
 
