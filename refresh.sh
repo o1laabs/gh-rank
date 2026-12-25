@@ -86,6 +86,11 @@ nice -n 10 python3 build_html.py >> "$LOG" 2>&1 || {
   exit 1
 }
 
+# 发布到 GitHub Pages（网页 + RSS）；失败只记日志，不改刷新结果
+sh "$DIR/publish_pages.sh" >> "$LOG" 2>&1 || echo "  发布失败（本地产物不受影响）" >> "$LOG"
+
 echo "$(date '+%F %T') 刷新完成 ✓" >> "$LOG"
+
+
 # 日志只留最近 500 行：先落 /tmp，再原地覆写（cp 覆盖不算删除，不会弹框）
 tail -500 "$LOG" > /tmp/ghrank_log.tmp && cp /tmp/ghrank_log.tmp "$LOG"
