@@ -10,6 +10,7 @@
 """
 import json
 import os
+import xml.etree.ElementTree as ET
 import sys
 from datetime import datetime, timezone, timedelta
 from xml.sax.saxutils import escape
@@ -115,6 +116,29 @@ def main():
 
     rfc822 = dt.strftime("%a, %d %b %Y %H:%M:%S %z")
     rfc822 = rfc822[:-2] + ":" + rfc822[-2:] if len(rfc822) >= 5 else rfc822
+
+    # 保留历史：同一天重跑只更新当天条目，最多留 30 天
+    old_items = []
+    out_path = os.path.join(DIR, "feed.xml")
+    if os.path.exists(out_path):
+        try:
+            root = ET.parse(out_path).getroot()
+            for it in root.find("channel").findall("item"):
+                g = it.findtext("guid") or ""
+                if g != f"gh-rank-{day}":
+                    old_items.append(it)
+        except Exception as e:
+            print(f"  ! 旧 feed 解析失败，重建：{e}")
+    old_items = old_items[:29]
+    history = "".join(
+        f"<item><title>{escape(it.findtext('title') or '')}</title>"
+        f"<link>{escape(it.findtext('link') or BASE + '/')}</link>"
+        f'<guid isPermaLink="false">{escape(it.findtext("guid") or "")}</guid>'
+        f"<pubDate>{escape(it.findtext('pubDate') or '')}</pubDate>"
+        f"<description>{escape(it.findtext('description') or '')}</description></item>"
+        for it in old_items
+    )
+
     xml = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
@@ -132,6 +156,7 @@ def main():
     <pubDate>{rfc822}</pubDate>
     <description>{escape(desc)}</description>
   </item>
+  {history}
 </channel>
 </rss>
 """
